@@ -1,0 +1,290 @@
+[
+  {
+    "slug": "gamma",
+    "name": "Gamma",
+    "vendor": "Gamma",
+    "category": "AI Presentations & Documents",
+    "subcategory": "AI Presentation & Deck Generator",
+    "secondary_categories": ["AI Writing & Content", "AI Design & UI/UX"],
+    "tagline": "Fast AI generator for polished slide decks, pitch decks, and interactive one-pagers.",
+    "description": "Transforms a short prompt, pasted notes, or PDF/outline into a structured, modern presentation with clean card layouts ready to customize and export.",
+    "official_url": "https://gamma.app",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free starter credits included with signup and 'Made with Gamma' badge on exports. Check current credit terms on gamma.app.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Converts rough outlines or PDFs into sleek decks in seconds",
+      "Modern flexible card layouts that avoid rigid PowerPoint clutter",
+      "Exports to PDF and PowerPoint (PPTX)"
+    ],
+    "best_for": ["business pitch decks", "academic presentations", "PDF to PPT", "one-pagers", "project proposals"],
+    "keywords": ["presentation", "presentations", "ppt", "powerpoint", "slide", "slides", "deck", "pitch deck", "academic", "pdf to ppt", "document", "gamma", "proposal", "one-pager", "keynote"],
+    "limitations": [
+      "Free credits are limited (one-time/starter pool unless referred or upgraded)",
+      "Complex PPTX animations may flatten slightly during export"
+    ],
+    "prompt_template": "Create a focused 8-slide presentation outline for: {task}. Constraints: {constraints}. Include title, core problem, key insights, visuals/chart cues, and closing takeaway—keeping every slide under 35 words.",
+    "usage_steps": [
+      "Prepare clean bullet notes first so you spend fewer free AI credits.",
+      "Choose 'Generate' or 'Paste in text' at gamma.app.",
+      "Verify all stats, trim wordy slides, and export as PDF or PPTX."
+    ],
+    "verification_note": "Official web application at gamma.app."
+  },
+  {
+    "slug": "canva",
+    "name": "Canva",
+    "vendor": "Canva",
+    "category": "AI Presentations & Documents",
+    "subcategory": "Templates, Presentations & Visual Design",
+    "secondary_categories": ["AI Design & UI/UX", "AI Marketing & Business", "AI Image Generation & Editing"],
+    "tagline": "Accessible visual studio for presentations, posters, resumes, social posts, and docs.",
+    "description": "Drag-and-drop design platform loaded with free templates, Magic Design AI helpers, brand kits, and effortless PNG/PDF/PPTX exports for students and small businesses.",
+    "official_url": "https://www.canva.com",
+    "developer_url": "https://www.canva.dev",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Generous free editor and templates; AI Magic tools and crown-badged Pro elements require Canva Pro.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Very low learning curve with thousands of free presentation and social templates",
+      "Works smoothly for decks, posters, flyers, thumbnails, and pitch graphics",
+      "Easy team sharing and PPTX/PDF/MP4 export"
+    ],
+    "best_for": ["presentation design", "academic slides", "social graphics", "marketing posters", "resumes"],
+    "keywords": ["presentation", "presentations", "ppt", "slides", "deck", "canva", "design", "poster", "flyer", "banner", "thumbnail", "social", "instagram", "linkedin", "infographic", "resume", "marketing", "academic", "logo"],
+    "limitations": [
+      "Crown-marked Pro stock photos and elements block free downloads",
+      "Heavy AI generation features have tight free usage caps"
+    ],
+    "prompt_template": "Design brief for Canva: {task}. Constraints: {constraints}. Define a clean 2-color palette, bold title hierarchy, concise slide or poster copy, and generous whitespace.",
+    "usage_steps": [
+      "Filter specifically for Free templates at canva.com.",
+      "Draft short headlines and key bullets before tweaking layout or icons.",
+      "Check color contrast and readability before exporting PDF/PPTX/PNG."
+    ],
+    "verification_note": "Official web application at canva.com."
+  },
+  {
+    "slug": "beautiful-ai",
+    "name": "Beautiful.ai",
+    "vendor": "Beautiful.ai",
+    "category": "AI Presentations & Documents",
+    "subcategory": "Automated Slide Layout Design",
+    "secondary_categories": ["AI Marketing & Business"],
+    "tagline": "Smart presentation builder that automatically aligns and formats slides as you edit.",
+    "description": "Applies professional designer rules automatically to charts, timelines, comparison tables, and pitch slides so business decks always look cohesive and board-ready.",
+    "official_url": "https://www.beautiful.ai",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Paid",
+    "has_free_tier": false,
+    "free_tier_note": "Paid subscription after a short free trial (verify current trial/cancel policy on beautiful.ai before signing up).",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Auto-adjusting smart slide templates prevent messy alignment",
+      "Clean built-in business charts, funnels, and timeline slides",
+      "Fast team brand styling for consistent pitch decks"
+    ],
+    "best_for": ["business pitch decks", "executive updates", "board presentations", "sales decks"],
+    "keywords": ["presentation", "presentations", "ppt", "slides", "deck", "pitch deck", "business", "beautiful.ai", "corporate", "sales deck", "powerpoint"],
+    "limitations": [
+      "No permanent free tier—paid subscription required after trial",
+      "Smart templates are less freeform than Figma or Canva"
+    ],
+    "prompt_template": "Executive pitch deck structure for Beautiful.ai: {task}. Constraints: {constraints}. Recommend smart slide types (chart, timeline, comparison, KPI callout) and short copy per slide.",
+    "usage_steps": [
+      "Review trial and pricing terms at beautiful.ai first.",
+      "Pick smart slide templates matching each message (KPI, timeline, comparison).",
+      "Export PPTX or PDF once finalized."
+    ],
+    "verification_note": "Official web application at beautiful.ai (paid product)."
+  },
+  {
+    "slug": "napkin-ai",
+    "name": "Napkin AI",
+    "vendor": "Napkin AI",
+    "category": "AI Presentations & Documents",
+    "subcategory": "Text-to-Visual Diagrams & Infographics",
+    "secondary_categories": ["AI Design & UI/UX", "AI Data Analysis & Visualization"],
+    "tagline": "Turns plain text paragraphs into clean, editable visual diagrams, charts, and slide graphics.",
+    "description": "Paste a section of a report, essay, or script and Napkin AI automatically generates visual explainers, flow diagrams, and infographics ready to drop into PPT or docs.",
+    "official_url": "https://www.napkin.ai",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free starter plan offers limited weekly AI visual credits and standard branding options.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Transforms dense bullet lists into presentation-ready visuals in one click",
+      "Editable text, icons, and color palettes inside every generated diagram",
+      "Exports clean SVG, PNG, and PDF graphics"
+    ],
+    "best_for": ["slide visuals", "infographics", "document diagrams", "academic explanations"],
+    "keywords": ["presentation", "diagram", "infographic", "visual", "napkin", "ppt", "slides", "document", "report", "chart", "flowchart", "academic"],
+    "limitations": [
+      "Best for conceptual visuals rather than statistical data charts from CSVs",
+      "Free tier carries weekly generation limits"
+    ],
+    "prompt_template": "Concise structured text to feed into Napkin AI: {task}. Constraints: {constraints}. Write 3–5 clear points or sequential steps with short labels so generated diagrams stay readable.",
+    "usage_steps": [
+      "Paste a clean paragraph or bullet list at napkin.ai.",
+      "Click the spark icon beside a section to pick your favorite visual layout.",
+      "Customize colors and export PNG/SVG directly into Canva, Gamma, or PowerPoint."
+    ],
+    "verification_note": "Official web application at napkin.ai."
+  },
+  {
+    "slug": "grammarly",
+    "name": "Grammarly",
+    "vendor": "Grammarly",
+    "category": "AI Writing & Content",
+    "subcategory": "Editing, Grammar & Clarity",
+    "secondary_categories": ["AI Education & Learning"],
+    "tagline": "Real-time AI writing assistant for grammar, clarity, conciseness, and tone adjustment.",
+    "description": "Works across browsers, email, and document editors to catch errors, sharpen phrasing, adapt tone, and speed up professional correspondence.",
+    "official_url": "https://www.grammarly.com",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free tier covers core grammar, spelling, punctuation, and limited generative AI prompts.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Seamless inline editing inside Gmail, Docs, and web forms",
+      "Strong clarity and conciseness suggestions for busy writers",
+      "Helpful tone detection before sending important emails"
+    ],
+    "best_for": ["emails", "proofreading", "academic essays", "business writing", "tone checks"],
+    "keywords": ["write", "writing", "grammar", "proofread", "edit", "email", "essay", "grammarly", "clarity", "tone", "spell check", "content", "blog"],
+    "limitations": [
+      "Full-sentence rewrites, plagiarism check, and style guides require paid plans",
+      "Always verify technical terms so edits don't alter intended meaning"
+    ],
+    "prompt_template": "Editing goals for Grammarly: {task}. Constraints: {constraints}. Target tone, audience, and clarity priorities to apply during revision.",
+    "usage_steps": [
+      "Open the web editor or browser extension at grammarly.com.",
+      "Set audience, formality, and tone goals for the piece.",
+      "Accept suggestions selectively—preserve your authentic voice."
+    ],
+    "verification_note": "Official web application at grammarly.com."
+  },
+  {
+    "slug": "quillbot",
+    "name": "QuillBot",
+    "vendor": "QuillBot (Learneo)",
+    "category": "AI Writing & Content",
+    "subcategory": "Paraphrasing & Academic Writing",
+    "secondary_categories": ["AI Education & Learning"],
+    "tagline": "Paraphrasing, summarizing, and citation helper tailored for students and researchers.",
+    "description": "Browser-based writing suite offering rewording modes, grammar checks, concise summarizer, and quick citation generator for essays and reports.",
+    "official_url": "https://quillbot.com",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free tier allows paraphrasing short passages (word limit per input) with Standard/Fluency modes.",
+    "requires_signup": false,
+    "runs_locally": false,
+    "strengths": [
+      "Fast rephrasing and clarity tightening for student drafts",
+      "Built-in free citation generator (APA, MLA, Chicago)",
+      "Simple side-by-side comparison of original vs. revised text"
+    ],
+    "best_for": ["paraphrasing", "academic editing", "summarizing short text", "citations"],
+    "keywords": ["write", "writing", "paraphrase", "rewrite", "quillbot", "essay", "academic", "student", "citation", "summarize", "grammar"],
+    "limitations": [
+      "Free tier limits words per paraphrase and locks advanced tone modes",
+      "Always rewrite in your own understanding and cite sources properly"
+    ],
+    "prompt_template": "Revision checklist for QuillBot: {task}. Constraints: {constraints}. Clarify which passages need tighter phrasing and double-check all citations.",
+    "usage_steps": [
+      "Paste a short paragraph at quillbot.com.",
+      "Choose Standard or Fluency mode and review synonym swaps carefully.",
+      "Verify factual accuracy and academic integrity before submitting."
+    ],
+    "verification_note": "Official web application at quillbot.com."
+  },
+  {
+    "slug": "jasper",
+    "name": "Jasper",
+    "vendor": "Jasper AI",
+    "category": "AI Writing & Content",
+    "subcategory": "Brand & Marketing Copywriting",
+    "secondary_categories": ["AI Marketing & Business"],
+    "tagline": "Marketing-focused AI content platform with brand voice controls and campaign workflows.",
+    "description": "Built for marketing teams creating consistent ad copy, product descriptions, landing page messaging, email sequences, and multi-channel brand campaigns.",
+    "official_url": "https://www.jasper.ai",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Paid",
+    "has_free_tier": false,
+    "free_tier_note": "Paid subscription required (usually includes a short trial). Check current pricing on jasper.ai.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Dedicated Brand Voice and campaign consistency features",
+      "Structured templates for ads, landing pages, SEO briefs, and emails",
+      "Team collaboration and marketing workflow focus"
+    ],
+    "best_for": ["marketing campaigns", "brand copywriting", "ad copy", "content teams"],
+    "keywords": ["writing", "content", "marketing", "jasper", "copywriting", "ad copy", "campaign", "seo", "blog", "brand voice", "business", "email campaign"],
+    "limitations": [
+      "No permanent free tier—overkill for occasional solo writers",
+      "General assistants (ChatGPT/Claude) cover similar needs at ₹0"
+    ],
+    "prompt_template": "Campaign copy brief for Jasper: {task}. Constraints: {constraints}. Define target customer, brand voice, core value proposition, proof points, and CTA.",
+    "usage_steps": [
+      "Check trial/plan details at jasper.ai.",
+      "Upload brand voice guidelines before generating campaign copy.",
+      "Edit outputs with concrete customer proof and metrics."
+    ],
+    "verification_note": "Official web application at jasper.ai (paid product)."
+  },
+  {
+    "slug": "copy-ai",
+    "name": "Copy.ai",
+    "vendor": "Copy.ai",
+    "category": "AI Writing & Content",
+    "subcategory": "Marketing Copy & GTM Workflows",
+    "secondary_categories": ["AI Marketing & Business", "AI Automation & Productivity"],
+    "tagline": "AI copywriting and go-to-market workflow platform for blogs, outreach, and social posts.",
+    "description": "Helps small businesses and marketing teams draft social hooks, cold emails, landing page headlines, and repeatable content workflows rapidly.",
+    "official_url": "https://www.copy.ai",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free starter plan offers limited chat words/credits for individuals; automated GTM workflows require paid plans.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Fast brainstorming of ad hooks, product blurbs, and social captions",
+      "Built-in marketing frameworks (AIDA, PAS, value props)",
+      "Expandable into team content and sales workflows"
+    ],
+    "best_for": ["social captions", "ad copy", "email outreach", "product descriptions", "SEO blog drafts"],
+    "keywords": ["write", "writing", "copywriting", "copy.ai", "marketing", "small business", "ad", "promo", "social", "caption", "blog", "seo", "email", "content"],
+    "limitations": [
+      "Free tier word cap fills up quickly on long blog posts",
+      "Needs human editing to avoid generic marketing clichés"
+    ],
+    "prompt_template": "Copy.ai marketing brief for: {task}. Constraints: {constraints}. Generate 3 distinct hooks, concise body copy, and one clear call-to-action tailored to the target audience.",
+    "usage_steps": [
+      "Sign up at copy.ai and supply concrete product details and customer pain points.",
+      "Generate multiple angles and merge the strongest lines.",
+      "Remove fluff and verify claims before publishing ads."
+    ],
+    "verification_note": "Official web application at copy.ai."
+  }
+]

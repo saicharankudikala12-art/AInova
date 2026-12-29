@@ -1,0 +1,434 @@
+[
+  {
+    "slug": "perplexity",
+    "name": "Perplexity",
+    "vendor": "Perplexity AI",
+    "category": "AI Research & Knowledge",
+    "subcategory": "Cited Web Answer Engine",
+    "secondary_categories": ["AI Chatbots & Assistants", "AI Marketing & Business"],
+    "tagline": "AI search and answer engine combining live web research with clickable inline citations.",
+    "description": "Fast research companion for comparing tools, verifying up-to-date facts, checking official documentation, and compiling linked reading lists.",
+    "official_url": "https://www.perplexity.ai",
+    "developer_url": "https://docs.perplexity.ai",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free access includes unlimited standard searches and limited daily Pro searches. No mandatory signup for basic queries.",
+    "requires_signup": false,
+    "runs_locally": false,
+    "strengths": [
+      "Inline clickable citations make fact-checking effortless",
+      "Great for comparing pricing, docs, and recent developments",
+      "Works immediately without forcing account creation"
+    ],
+    "best_for": ["cited research", "fact-checking", "competitor research", "tool comparison", "market research"],
+    "keywords": ["research", "search", "perplexity", "citation", "cite", "source", "sources", "verify", "fact check", "market", "competitor", "compare", "news", "latest", "docs", "literature"],
+    "limitations": [
+      "Always click through primary cited links—summaries can misread fine print",
+      "Pro deep-research searches are capped on the free tier"
+    ],
+    "prompt_template": "Research this question with primary official sources: {task}. Constraints: {constraints}. Separate verified facts from unknowns, cite direct links, and flag items needing manual verification.",
+    "usage_steps": [
+      "Visit perplexity.ai and frame a specific, verifiable question.",
+      "Click cited primary sources to confirm numbers, dates, and pricing.",
+      "Ask follow-up questions to narrow comparisons or risks."
+    ],
+    "verification_note": "Official web application at perplexity.ai."
+  },
+  {
+    "slug": "notebooklm",
+    "name": "NotebookLM",
+    "vendor": "Google",
+    "category": "AI Research & Knowledge",
+    "subcategory": "Source-Grounded Research Notebook",
+    "secondary_categories": ["AI Education & Learning", "AI Presentations & Documents"],
+    "tagline": "Source-grounded AI notebook that answers, summarizes, and teaches strictly from your files.",
+    "description": "Upload PDFs, lecture notes, Google Docs, or URLs and ask focused questions with direct passage citations, study guides, FAQs, and audio overviews.",
+    "official_url": "https://notebook.google.com",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free with a Google account; limits apply to notebooks and sources per notebook. Check current quotas on notebooklm.google.com.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Stays strictly grounded in your uploaded sources with passage citations",
+      "Generates study guides, timelines, FAQs, and audio overviews",
+      "Excellent for PDF synthesis, exam prep, and research review"
+    ],
+    "best_for": ["PDF to notes", "exam study guides", "literature review", "grounded Q&A", "lecture synthesis"],
+    "keywords": ["research", "notebooklm", "pdf", "pdfs", "notes", "study", "exam", "exams", "lecture", "syllabus", "book", "paper", "papers", "document", "summarize", "synthesis", "source", "faq", "audio overview"],
+    "limitations": [
+      "Answers only from provided sources—not a replacement for live web search",
+      "Very large or poorly scanned PDFs may parse imperfectly"
+    ],
+    "prompt_template": "Using only the uploaded sources, help me with: {task}. Constraints: {constraints}. Cite the exact passage for each point and highlight any gaps where the sources lack answers.",
+    "usage_steps": [
+      "Create a notebook at notebooklm.google.com and upload clean PDFs or notes.",
+      "Ask for structured summaries, exam quizzes, or contradictions across docs.",
+      "Click inline citations to inspect original source passages."
+    ],
+    "verification_note": "Official web application at notebooklm.google.com."
+  },
+  {
+    "slug": "elicit",
+    "name": "Elicit",
+    "vendor": "Elicit",
+    "category": "AI Research & Knowledge",
+    "subcategory": "Academic Literature Assistant",
+    "secondary_categories": ["AI Education & Learning"],
+    "tagline": "AI research assistant that finds peer-reviewed papers and extracts findings into structured tables.",
+    "description": "Purpose-built for systematic literature reviews—search academic papers by research question, compare methodology and sample size, and screen PDFs quickly.",
+    "official_url": "https://elicit.com",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free tier includes basic paper discovery and limited PDF/data extraction credits.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Searches academic papers semantically, not just exact keywords",
+      "Builds side-by-side comparison tables of methodology and outcomes",
+      "Speeds up literature review screening for theses and papers"
+    ],
+    "best_for": ["literature reviews", "academic research", "evidence synthesis", "thesis prep"],
+    "keywords": ["research", "elicit", "academic", "paper", "papers", "literature review", "thesis", "citation", "journal", "scientific", "evidence", "systematic review"],
+    "limitations": [
+      "Full-text extraction depends on open-access PDFs or manual uploads",
+      "Always read the original paper before citing conclusions"
+    ],
+    "prompt_template": "Academic literature query for Elicit: {task}. Constraints: {constraints}. Frame as a clear research question and list key table columns to extract (method, sample, key finding, limitations).",
+    "usage_steps": [
+      "Enter a clear research question at elicit.com.",
+      "Filter by year, study type, or open-access availability.",
+      "Download original PDFs to verify exact figures before citing."
+    ],
+    "verification_note": "Official web application at elicit.com."
+  },
+  {
+    "slug": "consensus",
+    "name": "Consensus",
+    "vendor": "Consensus",
+    "category": "AI Research & Knowledge",
+    "subcategory": "Evidence-Based Scientific Search",
+    "secondary_categories": ["AI Education & Learning"],
+    "tagline": "AI search engine that surfaces answers directly from peer-reviewed scientific research.",
+    "description": "Queries millions of academic papers to show consensus meters, key claims, study design filters, and direct paper citations.",
+    "official_url": "https://consensus.app",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free tier allows unlimited basic searches with limited monthly Pro analyses and Copilot summaries.",
+    "requires_signup": false,
+    "runs_locally": false,
+    "strengths": [
+      "Consensus meter summarizes whether studies generally agree or conflict",
+      "Filters by study design (RCT, meta-analysis, human study)",
+      "Direct links to peer-reviewed DOIs and abstracts"
+    ],
+    "best_for": ["science fact-checking", "evidence-based essays", "health/psychology research", "quick paper lookups"],
+    "keywords": ["research", "consensus", "science", "scientific", "paper", "papers", "study", "evidence", "peer reviewed", "academic", "citation", "thesis", "journal"],
+    "limitations": [
+      "Not meant for real-time news, product pricing, or software docs",
+      "Abstract summaries may miss nuances inside full-text methods"
+    ],
+    "prompt_template": "Frame this as a testable scientific question for Consensus: {task}. Constraints: {constraints}. Ask for meta-analyses first and note conflicting study findings.",
+    "usage_steps": [
+      "Ask a yes/no or relationship question at consensus.app.",
+      "Filter to strong study types and recent publication years.",
+      "Open original papers for exact quotes and limitations."
+    ],
+    "verification_note": "Official web application at consensus.app."
+  },
+  {
+    "slug": "semantic-scholar",
+    "name": "Semantic Scholar",
+    "vendor": "Allen Institute for AI (Ai2)",
+    "category": "AI Research & Knowledge",
+    "subcategory": "Free Scholarly Search Engine",
+    "secondary_categories": ["AI Education & Learning"],
+    "tagline": "Free AI-powered academic search engine with TLDR summaries and citation graphs.",
+    "description": "Non-profit scholarly discovery platform indexing over 200M research papers with semantic recommendations, influential citation tracking, and open-access PDF links.",
+    "official_url": "https://www.semanticscholar.org",
+    "developer_url": "https://api.semanticscholar.org",
+    "has_web_interface": true,
+    "pricing_model": "Free",
+    "has_free_tier": true,
+    "free_tier_note": "100% free scholarly search engine maintained by the non-profit Allen Institute for AI.",
+    "requires_signup": false,
+    "runs_locally": false,
+    "strengths": [
+      "Completely free with zero paywalls for search, TLDRs, and citation graphs",
+      "Highlights influential citations rather than raw count alone",
+      "Links straight to open-access PDFs when available"
+    ],
+    "best_for": ["finding research papers", "citation tracking", "computer science & biomed research", "free academic discovery"],
+    "keywords": ["research", "semantic scholar", "paper", "papers", "academic", "free", "citation", "scholar", "science", "literature", "thesis", "journal", "pdf"],
+    "limitations": [
+      "Interface is geared toward discovery rather than interactive chat",
+      "Publisher-paywalled full texts still require institutional access"
+    ],
+    "prompt_template": "Search strategy for Semantic Scholar: {task}. Constraints: {constraints}. Provide 3–5 targeted academic keywords, date filters, and seed-paper selection criteria.",
+    "usage_steps": [
+      "Search topics or author names directly at semanticscholar.org (no account required).",
+      "Skim TLDR snippets and check Influential Citations to find landmark papers.",
+      "Save bibtex/APA citations directly for your bibliography."
+    ],
+    "verification_note": "Official web platform at semanticscholar.org."
+  },
+  {
+    "slug": "connected-papers",
+    "name": "Connected Papers",
+    "vendor": "Connected Papers",
+    "category": "AI Research & Knowledge",
+    "subcategory": "Visual Citation Graph Explorer",
+    "secondary_categories": ["AI Education & Learning"],
+    "tagline": "Visual graph tool that maps related academic papers around any single seed paper.",
+    "description": "Helps researchers and students quickly discover prior foundational work and newer derivative papers using an interactive similarity graph.",
+    "official_url": "https://www.connectedpapers.com",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free tier allows generating a small number of visual graphs per month (no signup needed for initial exploration).",
+    "requires_signup": false,
+    "runs_locally": false,
+    "strengths": [
+      "Intuitive visual map of an entire research subfield",
+      "Quickly identifies foundational prior works and latest derivative studies",
+      "Great companion after finding one strong paper in Semantic Scholar"
+    ],
+    "best_for": ["mapping a research field", "literature discovery", "finding foundational papers"],
+    "keywords": ["research", "connected papers", "citation graph", "paper", "papers", "academic", "literature", "visual", "thesis", "discovery"],
+    "limitations": [
+      "Free monthly graph cap is small",
+      "Requires a good starting seed paper (DOI, title, or URL)"
+    ],
+    "prompt_template": "Literature mapping plan using Connected Papers: {task}. Constraints: {constraints}. Explain how to select the seed paper, identify clusters, and shortlist 5 key works.",
+    "usage_steps": [
+      "Paste one strong paper title or DOI at connectedpapers.com.",
+      "Inspect the brightest clusters and check Prior Works / Derivative Works.",
+      "Export references to your bibliography manager."
+    ],
+    "verification_note": "Official web application at connectedpapers.com."
+  },
+  {
+    "slug": "julius-ai",
+    "name": "Julius AI",
+    "vendor": "Julius AI",
+    "category": "AI Data Analysis & Visualization",
+    "subcategory": "Conversational Spreadsheet & Data Analyst",
+    "secondary_categories": ["AI Research & Knowledge", "AI Automation & Productivity"],
+    "tagline": "AI data analyst that inspects CSV/Excel files, runs Python stats, and builds charts.",
+    "description": "Upload spreadsheets or datasets and ask plain-English questions to clean columns, compute trends, run regressions, and generate downloadable charts without writing code.",
+    "official_url": "https://julius.ai",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free plan includes a modest number of monthly messages; heavier analysis and large datasets require paid plans.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Runs real Python/pandas analysis behind the scenes for reliable math",
+      "Generates clean charts and cleaned CSV downloads",
+      "Low barrier for non-coders working with Excel or CSV reports"
+    ],
+    "best_for": ["CSV & Excel analysis", "business reporting", "sales trends", "statistical summaries", "charts"],
+    "keywords": ["data", "data analysis", "analyze", "analysis", "csv", "excel", "spreadsheet", "chart", "charts", "graph", "julius", "statistics", "stats", "sales", "report", "visualization", "pandas"],
+    "limitations": [
+      "Free monthly message cap runs out quickly on multi-step cleaning",
+      "Avoid uploading confidential PII or unredacted financial records"
+    ],
+    "prompt_template": "Data analysis prompt for Julius AI: {task}. Constraints: {constraints}. First check missing values and column types, compute key metrics, build 2 clear labeled charts, and summarize caveats.",
+    "usage_steps": [
+      "Anonymize sensitive names/IDs before uploading your CSV or XLSX at julius.ai.",
+      "Ask Julius to show the summary stats and data quality checks first.",
+      "Spot-check key totals against Excel before putting charts in a deck."
+    ],
+    "verification_note": "Official web application at julius.ai."
+  },
+  {
+    "slug": "flourish",
+    "name": "Flourish",
+    "vendor": "Canva",
+    "category": "AI Data Analysis & Visualization",
+    "subcategory": "Interactive Charts & Data Storytelling",
+    "secondary_categories": ["AI Presentations & Documents"],
+    "tagline": "No-code data visualization studio for interactive charts, maps, and animated stories.",
+    "description": "Upload clean CSV/Excel data to build publication-quality bar chart races, maps, scatter plots, and scrollytelling visuals ready to embed or drop into slides.",
+    "official_url": "https://flourish.studio",
+    "developer_url": "https://developers.flourish.studio",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free plan lets you create and publish public visualizations; private projects require paid plans.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Beautiful interactive charts with zero coding required",
+      "Great animated storytelling templates (bar races, maps, hierarchies)",
+      "Embeds cleanly into websites, articles, and Canva decks"
+    ],
+    "best_for": ["interactive charts", "data storytelling", "maps", "report visuals", "journalism graphics"],
+    "keywords": ["data", "visualization", "chart", "charts", "graph", "flourish", "interactive", "storytelling", "map", "csv", "excel", "dashboard", "report", "infographic"],
+    "limitations": [
+      "Visualizations published on the free tier are publicly visible",
+      "Data should be cleaned first (pair with Julius AI or Excel)"
+    ],
+    "prompt_template": "Visualization plan for Flourish: {task}. Constraints: {constraints}. Recommend the clearest chart type, required CSV columns, title/subtitle insight, and annotation cues.",
+    "usage_steps": [
+      "Clean and reshape your CSV/spreadsheet columns first.",
+      "Pick a chart template at flourish.studio and map columns to axes/labels.",
+      "Write an insight-driven headline and avoid publishing private data on free plans."
+    ],
+    "verification_note": "Official web application at flourish.studio."
+  },
+  {
+    "slug": "datawrapper",
+    "name": "Datawrapper",
+    "vendor": "Datawrapper",
+    "category": "AI Data Analysis & Visualization",
+    "subcategory": "Clean Publication Charts & Maps",
+    "secondary_categories": ["AI Presentations & Documents"],
+    "tagline": "Fast, accessible chart, map, and table builder trusted by newsrooms and analysts.",
+    "description": "Paste data straight from spreadsheets to produce crisp, mobile-friendly charts, choropleth maps, and sortable tables with strong readability defaults.",
+    "official_url": "https://www.datawrapper.de",
+    "developer_url": "https://developer.datawrapper.de",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Generous free tier allows unlimited charts, maps, and tables with small attribution and PNG/embed export.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Exceptionally crisp typography, colorblind-safe palettes, and mobile legibility",
+      "Built-in regional/world map templates for geographic data",
+      "Fast paste-from-Excel workflow with zero clutter"
+    ],
+    "best_for": ["clean charts", "maps", "report tables", "academic & news visuals"],
+    "keywords": ["data", "visualization", "chart", "charts", "map", "table", "datawrapper", "csv", "excel", "report", "analytics", "publication", "graph"],
+    "limitations": [
+      "Designed for static/lightly interactive editorial charts rather than live BI dashboards",
+      "Exports include Datawrapper attribution on the free plan"
+    ],
+    "prompt_template": "Datawrapper chart brief for: {task}. Constraints: {constraints}. Suggest optimal chart/map type, clean column headers, accessible colors, and concise takeaway headline.",
+    "usage_steps": [
+      "Paste table rows directly from Google Sheets or Excel at datawrapper.de.",
+      "Check automatic number formatting, units, and source credit.",
+      "Export PNG/SVG for presentations or copy responsive embed code."
+    ],
+    "verification_note": "Official web application at datawrapper.de."
+  },
+  {
+    "slug": "khanmigo",
+    "name": "Khanmigo",
+    "vendor": "Khan Academy",
+    "category": "AI Education & Learning",
+    "subcategory": "Socratic AI Tutor",
+    "secondary_categories": [],
+    "tagline": "Guided Socratic AI tutor built by Khan Academy to help students learn instead of copying answers.",
+    "description": "Designed around safe pedagogy—coaches learners step by step through math, science, coding, and writing while also providing free tools for teachers.",
+    "official_url": "https://www.khanmigo.ai",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free for eligible teachers (check region availability); learners typically require a low-cost subscription/donation. Verify on khanmigo.ai.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Asks guiding questions so students genuinely understand concepts",
+      "Directly grounded inside Khan Academy's vetted curriculum",
+      "Dedicated lesson-planning tools for educators"
+    ],
+    "best_for": ["math tutoring", "exam coaching", "teaching lesson plans", "guided learning"],
+    "keywords": ["education", "learn", "learning", "tutor", "khanmigo", "khan academy", "study", "math", "science", "student", "teacher", "exam", "homework", "coaching"],
+    "limitations": [
+      "Regional availability varies outside the US/select countries",
+      "Learner access is generally paid—free primarily for verified teachers"
+    ],
+    "prompt_template": "Socratic study session plan for Khanmigo: {task}. Constraints: {constraints}. List the prerequisite topics to confirm, practice problem types, and common misconceptions to check.",
+    "usage_steps": [
+      "Check regional eligibility and current pricing at khanmigo.ai.",
+      "Bring a specific concept or practice problem rather than asking for final answers.",
+      "Explain each step in your own words to lock in retention."
+    ],
+    "verification_note": "Official product site at khanmigo.ai."
+  },
+  {
+    "slug": "quizlet",
+    "name": "Quizlet",
+    "vendor": "Quizlet",
+    "category": "AI Education & Learning",
+    "subcategory": "Flashcards & Active Recall",
+    "secondary_categories": [],
+    "tagline": "Study platform turning notes into interactive flashcards, practice quizzes, and spaced repetition.",
+    "description": "Popular among students preparing for exams—create or explore flashcard sets, test yourself with active recall modes, and turn lecture notes into study quizzes.",
+    "official_url": "https://quizlet.com",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Core flashcards are free; unlimited AI Learn/Test rounds and ad-free study require Quizlet Plus.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Fast active-recall study loops across web and mobile",
+      "Huge library of existing community decks for common exams",
+      "Helps memorize definitions, terms, and formulas efficiently"
+    ],
+    "best_for": ["exam memorization", "flashcards", "vocabulary", "practice tests"],
+    "keywords": ["education", "learn", "study", "exam", "exams", "flashcard", "flashcards", "quiz", "quizlet", "memorize", "revision", "student", "test prep"],
+    "limitations": [
+      "AI-generated Learn/Test rounds are capped tightly on free accounts",
+      "Community decks can contain errors—double-check against your syllabus"
+    ],
+    "prompt_template": "Flashcard deck outline for Quizlet: {task}. Constraints: {constraints}. Create concise Term → Definition pairs focused on high-yield exam concepts and tricky distinctions.",
+    "usage_steps": [
+      "Generate a clean term/definition list from your notes (e.g., via NotebookLM).",
+      "Import into a new set at quizlet.com.",
+      "Practice in short spaced sessions instead of cramming once."
+    ],
+    "verification_note": "Official web application at quizlet.com."
+  },
+  {
+    "slug": "duolingo",
+    "name": "Duolingo",
+    "vendor": "Duolingo",
+    "category": "AI Education & Learning",
+    "subcategory": "Gamified Language Learning",
+    "secondary_categories": [],
+    "tagline": "Habit-driven language learning app offering bite-sized daily lessons and optional AI practice.",
+    "description": "Accessible web and mobile platform teaching 40+ languages (plus math and music) through short interactive drills, streak mechanics, and spaced review.",
+    "official_url": "https://www.duolingo.com",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Core courses are free with ads and energy/heart limits; AI Roleplay/Video Call features require Duolingo Max (paid).",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Low-friction 5-minute daily practice builds strong consistency",
+      "Free access to dozens of language courses",
+      "Clear audio, reading, and speaking drills on web and phone"
+    ],
+    "best_for": ["learning a new language", "daily vocabulary habit", "beginner speaking practice"],
+    "keywords": ["education", "learn", "language", "duolingo", "spanish", "french", "german", "japanese", "english", "vocabulary", "speaking", "beginner", "habit"],
+    "limitations": [
+      "Advanced AI conversation practice sits behind the paid Max tier",
+      "Best paired with real listening/speaking practice for fluency"
+    ],
+    "prompt_template": "Language learning routine pairing Duolingo with real practice: {task}. Constraints: {constraints}. Outline daily drills, grammar checkpoints, and speaking practice goals.",
+    "usage_steps": [
+      "Choose your target language and daily goal at duolingo.com.",
+      "Pair short Duolingo lessons with real podcasts or short writing prompts.",
+      "Review weak vocabulary regularly instead of chasing streaks alone."
+    ],
+    "verification_note": "Official web application at duolingo.com."
+  }
+]

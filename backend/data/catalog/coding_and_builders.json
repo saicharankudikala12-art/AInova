@@ -1,0 +1,362 @@
+[
+  {
+    "slug": "github-copilot",
+    "name": "GitHub Copilot",
+    "vendor": "GitHub",
+    "category": "AI Coding & Development",
+    "subcategory": "IDE Coding Assistant",
+    "secondary_categories": [],
+    "tagline": "IDE-integrated AI assistant for autocomplete, chat, explanations, and unit tests.",
+    "description": "Works inside VS Code, JetBrains, and other editors to accelerate boilerplate, explain unfamiliar codebases, write tests, and assist with debugging.",
+    "official_url": "https://github.com/features/copilot",
+    "developer_url": "https://docs.github.com/en/copilot",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Copilot Free plan offers limited monthly completions and chat requests. Confirm eligibility on GitHub.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Tight integration inside VS Code and GitHub workflows",
+      "Fast inline completions, test generation, and refactoring help",
+      "Understands open workspace context directly"
+    ],
+    "best_for": ["IDE autocomplete", "unit tests", "debugging", "boilerplate", "explaining code"],
+    "keywords": ["code", "coding", "programming", "developer", "vscode", "ide", "autocomplete", "debug", "bug", "test", "python", "javascript", "typescript", "react", "fastapi", "java", "sql", "api", "github", "copilot"],
+    "limitations": [
+      "Free plan has strict monthly completion and chat limits",
+      "Generated code always requires human review and testing"
+    ],
+    "prompt_template": "Help me implement this in my existing repository: {task}. Constraints: {constraints}. Keep changes minimal, modular, well-typed, and explain how to test them locally.",
+    "usage_steps": [
+      "Sign up for Copilot Free and install the extension in your editor.",
+      "Open the relevant files so Copilot reads accurate project context.",
+      "Review diffs carefully and run tests after every accepted edit."
+    ],
+    "verification_note": "Official GitHub Copilot product page (not a source code repository)."
+  },
+  {
+    "slug": "cursor",
+    "name": "Cursor",
+    "vendor": "Anysphere",
+    "category": "AI Coding & Development",
+    "subcategory": "AI-Native Code Editor",
+    "secondary_categories": ["AI Website & App Builders"],
+    "tagline": "AI-native code editor built for multi-file edits, codebase chat, and fast shipping.",
+    "description": "Fork of VS Code designed around AI pair programming, letting developers query whole repositories, apply coordinated multi-file changes, and iterate rapidly.",
+    "official_url": "https://cursor.com",
+    "developer_url": "https://docs.cursor.com",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Hobby plan includes limited free AI requests and completions; heavier usage requires a paid subscription.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Strong multi-file refactoring and repository-aware edits",
+      "Familiar VS Code interface and extension compatibility",
+      "Inline diff review keeps you in control of changes"
+    ],
+    "best_for": ["multi-file refactors", "full-stack development", "codebase Q&A", "debugging complex apps"],
+    "keywords": ["code", "coding", "editor", "ide", "cursor", "vscode", "refactor", "fullstack", "full-stack", "developer", "bug", "debug", "app", "website", "api", "react", "python", "typescript"],
+    "limitations": [
+      "Desktop editor download required (not purely browser-based)",
+      "Free Hobby request allowance can run out quickly on active projects"
+    ],
+    "prompt_template": "Inside my codebase, implement: {task}. Constraints: {constraints}. Inspect existing patterns first, propose minimal file edits, and list verification commands.",
+    "usage_steps": [
+      "Download Cursor from cursor.com and open your project folder.",
+      "Reference specific files in chat so edits match your conventions.",
+      "Inspect every diff and run build/tests before committing."
+    ],
+    "verification_note": "Official product website at cursor.com."
+  },
+  {
+    "slug": "windsurf",
+    "name": "Windsurf (Devin Desktop)",
+    "vendor": "Cognition AI",
+    "category": "AI Coding & Development",
+    "subcategory": "Agentic Code Editor",
+    "secondary_categories": [],
+    "tagline": "AI-powered IDE (now Devin Desktop) with agentic flows for multi-step coding and refactoring.",
+    "description": "Developer editor combining autocomplete, repository understanding, and guided multi-step agent edits to build features across frontend and backend files. Formerly Windsurf; redirects to Devin Desktop.",
+    "official_url": "https://devin.ai/desktop",
+    "developer_url": "https://docs.windsurf.com",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Offers a free plan with starter AI credits and fast autocomplete; verify current credit allocations on windsurf.com.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Guided multi-step editing across related files",
+      "Smooth VS Code-compatible workflow",
+      "Responsive inline completions and terminal command help"
+    ],
+    "best_for": ["agentic coding", "feature implementation", "codebase exploration", "debugging"],
+    "keywords": ["code", "coding", "windsurf", "codeium", "ide", "editor", "agent", "developer", "refactor", "debug", "frontend", "backend", "api", "typescript", "python"],
+    "limitations": [
+      "Desktop installation required",
+      "Premium models consume monthly free credits quickly"
+    ],
+    "prompt_template": "Plan and execute this coding task safely: {task}. Constraints: {constraints}. Keep architecture clean, avoid unnecessary dependencies, and confirm how to verify the result.",
+    "usage_steps": [
+      "Install Windsurf from windsurf.com and sign in.",
+      "Start with a clear task brief naming the files or modules involved.",
+      "Review generated edits and run local tests to confirm behavior."
+    ],
+    "verification_note": "Official product page at devin.ai/desktop (windsurf.com redirects here following transition to Devin Desktop)."
+  },
+  {
+    "slug": "tabnine",
+    "name": "Tabnine (Tricentis)",
+    "vendor": "Tricentis (formerly Tabnine)",
+    "category": "AI Coding & Development",
+    "subcategory": "Privacy-Focused Code Assistant",
+    "secondary_categories": [],
+    "tagline": "Enterprise privacy-first AI coding assistant now offered under Tricentis.",
+    "description": "Enterprise-oriented coding assistant supporting autocomplete, chat, and unit test assistance with strict privacy controls. Note: tabnine.com currently redirects to Tricentis's products hub.",
+    "official_url": "https://www.tricentis.com/products",
+    "developer_url": "https://docs.tabnine.com",
+    "has_web_interface": true,
+    "pricing_model": "Paid",
+    "has_free_tier": false,
+    "free_tier_note": "Primarily paid plans (often with a short trial); verify current pricing and trial availability on tabnine.com.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Strong code privacy and zero-retention posture for teams",
+      "Broad IDE support (VS Code, JetBrains, Eclipse, Vim)",
+      "Consistent style-matched completions"
+    ],
+    "best_for": ["enterprise teams", "privacy-sensitive code", "IDE autocomplete"],
+    "keywords": ["code", "coding", "tabnine", "privacy", "enterprise", "ide", "jetbrains", "vscode", "autocomplete", "security", "developer"],
+    "limitations": [
+      "No permanent full-featured free tier for most individual users",
+      "Less focused on autonomous full-app generation"
+    ],
+    "prompt_template": "Assist with this secure coding task: {task}. Constraints: {constraints}. Follow repository conventions, avoid leaking secrets, and suggest unit tests.",
+    "usage_steps": [
+      "Check current trial/plan options on tabnine.com.",
+      "Install the IDE plugin matching your editor.",
+      "Review privacy settings and verify generated code with tests."
+    ],
+    "verification_note": "Official destination at tricentis.com/products (tabnine.com redirects there)."
+  },
+  {
+    "slug": "aider",
+    "name": "Aider",
+    "vendor": "Aider",
+    "category": "AI Coding & Development",
+    "subcategory": "Terminal AI Pair Programmer",
+    "secondary_categories": ["Local AI & Privacy"],
+    "tagline": "Open-source terminal pair programmer that edits local git repos with clear diffs.",
+    "description": "CLI coding tool that integrates directly with Git and supports local Ollama models or user-supplied API keys for reviewable, commit-friendly edits.",
+    "official_url": "https://aider.chat",
+    "developer_url": "https://github.com/Aider-AI/aider",
+    "has_web_interface": false,
+    "pricing_model": "Free & Open Source",
+    "has_free_tier": true,
+    "free_tier_note": "Tool is free and open-source; costs ₹0 with local Ollama models or depends on your own API key if using cloud LLMs.",
+    "requires_signup": false,
+    "runs_locally": true,
+    "strengths": [
+      "Automatic clean Git commits with easy undo",
+      "Works with local models (Ollama) for ₹0 offline coding",
+      "Strong multi-file diff editing right from the terminal"
+    ],
+    "best_for": ["terminal workflows", "git-tracked refactoring", "open-source local coding"],
+    "keywords": ["code", "coding", "cli", "terminal", "aider", "git", "ollama", "local", "open source", "opensource", "private", "python", "refactor"],
+    "limitations": [
+      "No hosted web interface—requires Python/CLI setup and terminal comfort",
+      "Quality depends heavily on the connected local or API model"
+    ],
+    "prompt_template": "Refactor or implement in this git repository: {task}. Constraints: {constraints}. Make minimal scoped edits and run tests before committing.",
+    "usage_steps": [
+      "Install Aider following the instructions at aider.chat.",
+      "Point it to a local Ollama model (₹0) or your own API key.",
+      "Run inside your git repo, review diffs, and test after each commit."
+    ],
+    "verification_note": "Official product site at aider.chat (no hosted web app; CLI tool)."
+  },
+  {
+    "slug": "opencode",
+    "name": "OpenCode",
+    "vendor": "OpenCode",
+    "category": "AI Coding & Development",
+    "subcategory": "Open-Source Coding Agent",
+    "secondary_categories": ["Local AI & Privacy"],
+    "tagline": "Open-source terminal coding agent flexible across local and cloud AI providers.",
+    "description": "Developer-focused CLI coding agent that helps inspect repositories, plan edits, and execute tasks using the model provider of your choice.",
+    "official_url": "https://opencode.ai",
+    "developer_url": "https://github.com/sst/opencode",
+    "has_web_interface": false,
+    "pricing_model": "Free & Open Source",
+    "has_free_tier": true,
+    "free_tier_note": "Open-source software; model cost depends on whether you use a local runtime (₹0) or your own provider key.",
+    "requires_signup": false,
+    "runs_locally": true,
+    "strengths": [
+      "Provider-agnostic architecture for local or API models",
+      "Fast terminal-native codebase workflow",
+      "Open-source and transparent execution"
+    ],
+    "best_for": ["terminal coding agents", "open-source workflows", "custom LLM setups"],
+    "keywords": ["code", "coding", "opencode", "cli", "terminal", "agent", "open source", "opensource", "local", "developer", "automation"],
+    "limitations": [
+      "No hosted web app—requires terminal installation and a configured model",
+      "Less beginner-friendly than browser-based builders"
+    ],
+    "prompt_template": "Task for terminal coding agent: {task}. Constraints: {constraints}. Inspect existing files before changing code and provide verification steps.",
+    "usage_steps": [
+      "Follow setup docs at opencode.ai.",
+      "Connect your preferred local or API model provider.",
+      "Review all edits and git diffs before accepting changes."
+    ],
+    "verification_note": "Official website at opencode.ai (terminal tool, no hosted web UI)."
+  },
+  {
+    "slug": "lovable",
+    "name": "Lovable",
+    "vendor": "Lovable",
+    "category": "AI Website & App Builders",
+    "subcategory": "Full-Stack App Builder",
+    "secondary_categories": ["AI Coding & Development", "AI Design & UI/UX"],
+    "tagline": "Prompt-to-web-app builder that generates polished React UIs and full-stack prototypes.",
+    "description": "Browser-based platform turning natural-language descriptions into live, editable web apps with instant preview, visual tweaks, and optional GitHub export.",
+    "official_url": "https://lovable.dev",
+    "developer_url": "https://docs.lovable.dev",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Includes limited daily/monthly free generation credits; production apps or higher limits require paid plans.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Generates modern responsive web apps from plain English prompts",
+      "Live interactive browser preview for quick iteration",
+      "Clean React/Tailwind code export options"
+    ],
+    "best_for": ["MVP prototypes", "SaaS landing pages", "non-coder web apps", "interactive demos"],
+    "keywords": ["website", "web app", "app builder", "builder", "lovable", "saas", "landing page", "prototype", "mvp", "no-code", "nocode", "react", "frontend", "portfolio", "startup"],
+    "limitations": [
+      "Free credits run out fast during heavy iterative editing",
+      "Complex backend logic and security rules still require manual review"
+    ],
+    "prompt_template": "Build a clean, responsive web app for: {task}. Constraints: {constraints}. Define key sections, navigation, sample empty states, and accessibility essentials.",
+    "usage_steps": [
+      "Describe the app purpose, target users, and main screens clearly.",
+      "Test every button and mobile viewport inside the live preview.",
+      "Export or inspect generated code before deploying publicly."
+    ],
+    "verification_note": "Official web application at lovable.dev."
+  },
+  {
+    "slug": "bolt-new",
+    "name": "Bolt.new",
+    "vendor": "StackBlitz",
+    "category": "AI Website & App Builders",
+    "subcategory": "Browser Full-Stack Sandbox",
+    "secondary_categories": ["AI Coding & Development"],
+    "tagline": "Browser IDE that prompts, runs, installs packages, and previews full-stack apps live.",
+    "description": "Powered by WebContainers in the browser, Bolt.new lets you generate web applications, edit code directly, run terminals, and share live prototypes with zero local setup.",
+    "official_url": "https://bolt.new",
+    "developer_url": "https://support.bolt.new",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free starter token allowance available; larger apps typically require paid token plans. Check current limits on bolt.new.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Instant zero-setup dev server running directly in the browser",
+      "Direct access to generated source code and package terminal",
+      "Great for rapid full-stack hackathon and MVP builds"
+    ],
+    "best_for": ["rapid web prototypes", "browser full-stack apps", "landing pages", "hackathons"],
+    "keywords": ["website", "web app", "app builder", "builder", "bolt", "bolt.new", "stackblitz", "prototype", "mvp", "landing page", "portfolio", "react", "vite", "nextjs", "frontend"],
+    "limitations": [
+      "Free tokens can be consumed quickly by large refactors or debug loops",
+      "Review dependencies and security before production launch"
+    ],
+    "prompt_template": "Generate a responsive web application for: {task}. Constraints: {constraints}. Use clean component architecture, sensible defaults, and clear loading/error states.",
+    "usage_steps": [
+      "Enter a scoped prompt outlining screens, style, and core features.",
+      "Make small targeted follow-up edits to conserve free tokens.",
+      "Download/export the code and test locally before deploying."
+    ],
+    "verification_note": "Official web application at bolt.new."
+  },
+  {
+    "slug": "v0",
+    "name": "v0",
+    "vendor": "Vercel",
+    "category": "AI Website & App Builders",
+    "subcategory": "UI Component & App Generator",
+    "secondary_categories": ["AI Design & UI/UX", "AI Coding & Development"],
+    "tagline": "Vercel's AI UI generator for turning prompts or screenshots into React/Tailwind code.",
+    "description": "Fast web tool specializing in clean, accessible UI sections, dashboards, landing pages, and starter React/Next.js applications with instant previews.",
+    "official_url": "https://v0.app",
+    "developer_url": "https://vercel.com/docs",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free starter credits available with Vercel account; verify current monthly allowance on v0.app.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Very strong modern UI polish using Tailwind and clean components",
+      "Accepts screenshots or wireframes to recreate layouts",
+      "Easy copy/export into React and Next.js projects"
+    ],
+    "best_for": ["UI components", "SaaS dashboards", "landing pages", "React/Tailwind prototypes"],
+    "keywords": ["website", "web app", "v0", "vercel", "ui", "ux", "component", "landing page", "dashboard", "tailwind", "react", "nextjs", "frontend", "prototype", "builder"],
+    "limitations": [
+      "Output leans heavily toward Next.js/shadcn conventions",
+      "Free monthly message/credit limits apply"
+    ],
+    "prompt_template": "Design and build a polished UI for: {task}. Constraints: {constraints}. Prioritize responsive layout, strong hierarchy, keyboard accessibility, and clean React components.",
+    "usage_steps": [
+      "Sign in with Vercel at v0.app and describe the screen or upload a sketch.",
+      "Preview desktop and mobile layouts right in the workspace.",
+      "Copy or export the generated component code into your project."
+    ],
+    "verification_note": "Official web application at v0.app (formerly v0.dev)."
+  },
+  {
+    "slug": "replit",
+    "name": "Replit",
+    "vendor": "Replit",
+    "category": "AI Website & App Builders",
+    "subcategory": "Cloud Coding & Deployment Platform",
+    "secondary_categories": ["AI Coding & Development", "AI Education & Learning"],
+    "tagline": "Cloud workspace and AI Agent for building, running, and hosting apps from the browser.",
+    "description": "All-in-one browser coding platform combining editor, terminal, databases, hosting, and AI Agent assistance for students, beginners, and solo makers.",
+    "official_url": "https://replit.com",
+    "developer_url": "https://docs.replit.com",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free starter plan allows creating basic projects with limited AI Agent access; always-on hosting requires paid plans.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Zero local installation—code, run, and preview from any laptop",
+      "Supports dozens of languages beyond JavaScript (Python, Go, etc.)",
+      "Good for classroom demos and beginner full-stack projects"
+    ],
+    "best_for": ["learning to code", "quick cloud apps", "Python web demos", "beginners"],
+    "keywords": ["website", "web app", "app builder", "replit", "cloud ide", "python", "coding", "beginner", "student", "deploy", "host", "agent", "prototype"],
+    "limitations": [
+      "Public free projects sleep when idle and have compute/AI limits",
+      "Production apps often migrate to dedicated hosting for cost control"
+    ],
+    "prompt_template": "Build a beginner-friendly project in Replit for: {task}. Constraints: {constraints}. Structure the files clearly and include simple instructions for running it.",
+    "usage_steps": [
+      "Create a free account at replit.com and pick a template or Agent prompt.",
+      "Test your app in the live webview as you iterate.",
+      "Check deployment tier limits before sharing publicly."
+    ],
+    "verification_note": "Official web application at replit.com."
+  }
+]

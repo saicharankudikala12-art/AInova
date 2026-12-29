@@ -1,0 +1,434 @@
+[
+  {
+    "slug": "midjourney",
+    "name": "Midjourney",
+    "vendor": "Midjourney",
+    "category": "AI Image Generation & Editing",
+    "subcategory": "Artistic Image Generation",
+    "secondary_categories": ["AI Design & UI/UX", "AI Marketing & Business"],
+    "tagline": "Leading AI image generator known for cinematic lighting, editorial style, and art quality.",
+    "description": "Web-based image generation studio prized by designers, marketers, and creators for highly aesthetic illustrations, concept art, product moodboards, and visual storytelling.",
+    "official_url": "https://www.midjourney.com",
+    "developer_url": "https://docs.midjourney.com",
+    "has_web_interface": true,
+    "pricing_model": "Paid",
+    "has_free_tier": false,
+    "free_tier_note": "Paid subscription required for regular generation. Verify current plan tiers directly on midjourney.com.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Top-tier artistic coherence, lighting, and visual polish",
+      "Rich style references, aspect-ratio controls, and inpainting editor",
+      "Strong community inspiration gallery"
+    ],
+    "best_for": ["concept art", "editorial visuals", "campaign imagery", "moodboards", "posters"],
+    "keywords": ["image", "images", "image generation", "text-to-image", "art", "illustration", "midjourney", "cinematic", "concept art", "poster", "visual", "photo", "branding", "creative"],
+    "limitations": [
+      "No permanent free tier—requires a paid subscription",
+      "Less suited for exact editable vector logos or dense embedded typography"
+    ],
+    "prompt_template": "Midjourney image direction for: {task}. Constraints: {constraints}. Describe subject, composition, camera lens, lighting mood, color palette, and aspect ratio cleanly (avoid bloated buzzwords).",
+    "usage_steps": [
+      "Confirm your active plan at midjourney.com.",
+      "Draft concise visual prompts specifying subject, lighting, style, and aspect ratio.",
+      "Refine your favorite output using Vary, Pan, or Editor tools."
+    ],
+    "verification_note": "Official web application at midjourney.com (paid service)."
+  },
+  {
+    "slug": "adobe-firefly",
+    "name": "Adobe Firefly",
+    "vendor": "Adobe",
+    "category": "AI Image Generation & Editing",
+    "subcategory": "Commercially Safe Generation & Editing",
+    "secondary_categories": ["AI Design & UI/UX", "AI Marketing & Business"],
+    "tagline": "Generative AI image studio designed with commercial safety and photo editing tools.",
+    "description": "Browser-based creative AI platform offering text-to-image, generative fill, object removal, text effects, and seamless workflows alongside Adobe Creative Cloud.",
+    "official_url": "https://firefly.adobe.com",
+    "developer_url": "https://helpx.adobe.com/firefly.html",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free Adobe account includes limited monthly generative credits; exports may include Content Credentials or plan caps.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Trained on licensed Adobe Stock & public domain content for safer commercial use",
+      "Built-in Generative Fill to edit/expand existing photos",
+      "Consistent style and composition reference controls"
+    ],
+    "best_for": ["commercial marketing visuals", "photo editing", "generative fill", "product mockups"],
+    "keywords": ["image", "photo editing", "generative fill", "adobe", "firefly", "commercial", "marketing", "retouch", "remove object", "design", "poster", "text-to-image", "background"],
+    "limitations": [
+      "Monthly free generative credits are modest",
+      "High-resolution commercial workflows often push users toward paid Adobe plans"
+    ],
+    "prompt_template": "Adobe Firefly creative brief: {task}. Constraints: {constraints}. Specify visual subject, photo vs. illustration style, lighting, framing, and safe negative space for marketing text.",
+    "usage_steps": [
+      "Sign in with a free Adobe ID at firefly.adobe.com.",
+      "Use Text to Image for fresh concepts or Generative Fill for photo edits.",
+      "Export cleanly and add crisp headlines in Canva or Figma."
+    ],
+    "verification_note": "Official web application at firefly.adobe.com."
+  },
+  {
+    "slug": "leonardo-ai",
+    "name": "Leonardo.Ai",
+    "vendor": "Leonardo Interactive (Canva)",
+    "category": "AI Image Generation & Editing",
+    "subcategory": "Image Generation & Creative Studio",
+    "secondary_categories": ["AI Design & UI/UX", "AI Video Generation & Editing"],
+    "tagline": "Feature-rich AI image studio with fine-tuned styles, daily free tokens, and canvas editing.",
+    "description": "Popular creative generation suite offering diverse visual models, style presets, image-to-image control, upscaling, and game/marketing asset creation.",
+    "official_url": "https://leonardo.ai",
+    "developer_url": "https://docs.leonardo.ai",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free tier provides daily regenerating generation tokens; outputs on free plans may be public.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Daily free token allowance great for regular experimentation",
+      "Multiple curated visual styles (photoreal, game art, product shots)",
+      "Built-in upscaling and image editing tools"
+    ],
+    "best_for": ["marketing assets", "game art", "product photography concepts", "illustrations"],
+    "keywords": ["image", "image generation", "leonardo", "text-to-image", "art", "illustration", "game asset", "upscale", "design", "thumbnail", "product photo", "free tokens"],
+    "limitations": [
+      "Free-tier generations are typically visible in the public community feed",
+      "Private generation and faster queues require paid plans"
+    ],
+    "prompt_template": "Leonardo.Ai image prompt for: {task}. Constraints: {constraints}. Include clear subject details, visual style, lighting, background simplicity, and exact aspect ratio.",
+    "usage_steps": [
+      "Sign up at leonardo.ai and pick a preset suited to your aesthetic.",
+      "Generate 2–4 drafts first before spending tokens on upscaling.",
+      "Avoid uploading private client images on public free plans."
+    ],
+    "verification_note": "Official web application at leonardo.ai."
+  },
+  {
+    "slug": "ideogram",
+    "name": "Ideogram",
+    "vendor": "Ideogram AI",
+    "category": "AI Image Generation & Editing",
+    "subcategory": "Typography & Poster Generation",
+    "secondary_categories": ["AI Design & UI/UX", "AI Marketing & Business"],
+    "tagline": "AI image generator renowned for accurate, legible text inside posters, logos, and graphics.",
+    "description": "Excels where many image generators struggle—rendering clean spelling, stylish typography, social banners, t-shirt designs, and graphic layouts directly in generated images.",
+    "official_url": "https://ideogram.ai",
+    "developer_url": "https://docs.ideogram.ai",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free plan includes limited weekly credits with slower queues and public creations. Check current caps on ideogram.ai.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Industry-leading text rendering accuracy inside generated images",
+      "Strong poster, flyer, logo concept, and social graphic layouts",
+      "Built-in Magic Prompt helps refine simple ideas"
+    ],
+    "best_for": ["posters with text", "logo concepts", "YouTube thumbnails", "social banners", "flyers"],
+    "keywords": ["image", "logo", "typography", "text", "poster", "flyer", "thumbnail", "banner", "ideogram", "branding", "graphic", "t-shirt", "text-to-image", "social"],
+    "limitations": [
+      "Outputs are raster images, not editable vector SVGs",
+      "Free-tier images are public and queue more slowly"
+    ],
+    "prompt_template": "Ideogram visual layout prompt: {task}. Constraints: {constraints}. Put exact text inside quotation marks, specify typography style, color palette, layout balance, and aspect ratio.",
+    "usage_steps": [
+      "Wrap any exact headline or brand name in double quotes inside your prompt.",
+      "Choose an aspect ratio matching your target channel (e.g., 16:9 thumbnail or 1:1 post).",
+      "Inspect every letter for typos and recreate final brand logos as clean vectors."
+    ],
+    "verification_note": "Official web application at ideogram.ai."
+  },
+  {
+    "slug": "recraft",
+    "name": "Recraft",
+    "vendor": "Recraft",
+    "category": "AI Image Generation & Editing",
+    "subcategory": "Vector, Icon & Brand Graphics",
+    "secondary_categories": ["AI Design & UI/UX", "AI Marketing & Business"],
+    "tagline": "AI design generator built for consistent brand styles, icons, illustrations, and SVG vectors.",
+    "description": "Tailored to designers needing editable vector graphics, matching icon sets, brand-consistent illustrations, and clean product mockups rather than one-off art images.",
+    "official_url": "https://www.recraft.ai",
+    "developer_url": "https://www.recraft.ai/docs",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free plan provides daily credits; commercial ownership of free-tier outputs may differ from paid tiers—verify terms on recraft.ai.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Generates true scalable SVG vectors and matching icon sets",
+      "Consistent brand color palette and style locking across assets",
+      "Clean mockups and minimal editorial illustration styles"
+    ],
+    "best_for": ["logos & branding", "vector icons", "consistent web illustrations", "product mockups"],
+    "keywords": ["image", "logo", "branding", "vector", "svg", "icon", "icons", "illustration", "recraft", "brand kit", "design", "mockup", "graphic"],
+    "limitations": [
+      "Check license/ownership terms on free-plan images before commercial trademark use",
+      "Daily free credits limit bulk asset batches"
+    ],
+    "prompt_template": "Recraft vector/brand brief for: {task}. Constraints: {constraints}. Specify style (minimal flat vector / line icon / editorial), exact brand hex colors, and clean background.",
+    "usage_steps": [
+      "Select Vector Art or Icon style at recraft.ai.",
+      "Set a consistent 2–3 color palette so multiple assets match.",
+      "Export SVG files directly into Figma, Canva, or your website."
+    ],
+    "verification_note": "Official web application at recraft.ai."
+  },
+  {
+    "slug": "krea-ai",
+    "name": "Krea AI",
+    "vendor": "Krea",
+    "category": "AI Image Generation & Editing",
+    "subcategory": "Real-Time Canvas & Image Enhancement",
+    "secondary_categories": ["AI Video Generation & Editing", "AI Design & UI/UX"],
+    "tagline": "Creative AI suite for real-time image generation, upscaling, and visual enhancement.",
+    "description": "Combines a live drawing-to-image canvas, AI image upscaler/enhancer for sharper details, logo illusion tools, and quick video generation in one browser workspace.",
+    "official_url": "https://www.krea.ai",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free account offers limited daily compute/generations; high-resolution batch upscaling requires paid plans.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Excellent image enhancer/upscaler for rescuing soft or low-res visuals",
+      "Real-time visual feedback while sketching layouts",
+      "Clean browser UI combining image and short video experiments"
+    ],
+    "best_for": ["image enhancement", "upscaling", "real-time concepting", "creative visuals"],
+    "keywords": ["image", "enhance", "enhancement", "upscale", "upscaler", "sharpen", "restore", "krea", "photo editing", "real-time", "sketch", "canvas", "creative"],
+    "limitations": [
+      "Heavy upscaling quickly consumes free daily allowance",
+      "Over-enhancing faces or text can introduce subtle AI artifacts"
+    ],
+    "prompt_template": "Krea AI enhancement/generation direction for: {task}. Constraints: {constraints}. Keep textures natural, preserve original structure, and describe desired resolution and lighting.",
+    "usage_steps": [
+      "Sign in at krea.ai and open Enhancer (for upscaling) or Realtime/Flux.",
+      "Adjust AI Strength conservatively to keep details faithful.",
+      "Compare before/after side-by-side before downloading."
+    ],
+    "verification_note": "Official web application at krea.ai."
+  },
+  {
+    "slug": "photopea",
+    "name": "Photopea",
+    "vendor": "Ivan Kutskir",
+    "category": "AI Image Generation & Editing",
+    "subcategory": "Browser Photo Editor",
+    "secondary_categories": ["AI Design & UI/UX"],
+    "tagline": "Free browser-based Photoshop alternative with layers, masks, PSD support, and smart edits.",
+    "description": "Powerful client-side image editor running right in your browser without installation—great for refining AI-generated images, removing backgrounds, and fixing layouts.",
+    "official_url": "https://www.photopea.com",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Core editor is completely free with ads (no signup required); optional paid plan removes ads.",
+    "requires_signup": false,
+    "runs_locally": false,
+    "strengths": [
+      "Zero signup and zero install—works directly in the browser",
+      "Opens and exports PSD, PNG, JPG, SVG, and PDF files",
+      "Essential precision touch-ups after generating AI images"
+    ],
+    "best_for": ["photo editing", "removing backgrounds", "polishing AI images", "fixing text on graphics", "free Photoshop alternative"],
+    "keywords": ["image", "photo", "photo editing", "editor", "photopea", "photoshop", "psd", "layers", "retouch", "crop", "resize", "background", "remove background", "free", "no signup"],
+    "limitations": [
+      "Ad-supported sidebar on the free version",
+      "Primarily a manual pro editor with lighter AI features than dedicated generators"
+    ],
+    "prompt_template": "Manual photo-editing plan for Photopea: {task}. Constraints: {constraints}. List layer setup, adjustment steps, clean export dimensions, and file format (PNG/JPG/WebP).",
+    "usage_steps": [
+      "Open photopea.com directly (no account needed).",
+      "Drag in your image or AI-generated draft to edit layers, masks, or text.",
+      "Use File → Export As to download optimized PNG/JPG/WebP output."
+    ],
+    "verification_note": "Official web application at photopea.com."
+  },
+  {
+    "slug": "upscale-media",
+    "name": "Upscale.media",
+    "vendor": "PixelBin",
+    "category": "AI Image Generation & Editing",
+    "subcategory": "AI Image Upscaling",
+    "secondary_categories": [],
+    "tagline": "Simple one-click AI image upscaler to enlarge and sharpen blurry photos in the browser.",
+    "description": "Quick browser utility for increasing image resolution (up to 4×), reducing compression artifacts, and preparing crisp visuals for slides, websites, or print.",
+    "official_url": "https://www.upscale.media",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free starter credits for personal upscaling; bulk API/high-volume processing requires paid credits.",
+    "requires_signup": false,
+    "runs_locally": false,
+    "strengths": [
+      "Instant drag-and-drop workflow with zero learning curve",
+      "Clean side-by-side comparison slider",
+      "Useful for sharpening low-res product photos or slide graphics"
+    ],
+    "best_for": ["image enhancement", "upscaling blurry photos", "preparing print/slide images"],
+    "keywords": ["image", "upscale", "enhance", "enhancement", "sharpen", "blurry", "resolution", "photo editing", "hd", "4k", "upscale.media"],
+    "limitations": [
+      "Limited free credits per account/session",
+      "Cannot recreate true photographic details absent from tiny originals"
+    ],
+    "prompt_template": "Image enhancement checklist for Upscale.media: {task}. Constraints: {constraints}. Recommend target scale (2x or 4x), enhance-quality toggle, and final export format.",
+    "usage_steps": [
+      "Upload your low-resolution JPG/PNG at upscale.media.",
+      "Select 2× or 4× upscale and compare the preview carefully.",
+      "Download and inspect text/faces closely for artifacts."
+    ],
+    "verification_note": "Official web application at upscale.media."
+  },
+  {
+    "slug": "figma",
+    "name": "Figma",
+    "vendor": "Figma",
+    "category": "AI Design & UI/UX",
+    "subcategory": "Interface Design & Prototyping",
+    "secondary_categories": ["AI Website & App Builders", "AI Presentations & Documents"],
+    "tagline": "Collaborative UI/UX design tool for wireframes, design systems, and interactive prototypes.",
+    "description": "Industry-standard browser workspace for designing websites, mobile apps, reusable component libraries, and clickable user flows before writing code.",
+    "official_url": "https://www.figma.com",
+    "developer_url": "https://help.figma.com",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free Starter plan covers personal files and learning with limits on active team files and dev mode.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Precision Auto Layout for responsive web and mobile screens",
+      "Clickable prototypes and easy share links for feedback",
+      "Massive community library of free UI kits and plugins"
+    ],
+    "best_for": ["UI wireframes", "app mockups", "design systems", "prototypes", "handoff"],
+    "keywords": ["design", "ui", "ux", "figma", "wireframe", "mockup", "prototype", "website", "app", "interface", "layout", "design system", "homepage", "landing page", "component"],
+    "limitations": [
+      "Starter plan limits number of editable team project files",
+      "Learning curve for beginners compared with template tools like Canva"
+    ],
+    "prompt_template": "UI/UX design plan for Figma: {task}. Constraints: {constraints}. List key screens, desktop/mobile grid, typography/color tokens, and primary user flow.",
+    "usage_steps": [
+      "Create a free Starter account at figma.com.",
+      "Draft low-fidelity greyscale frames first to lock hierarchy and flow.",
+      "Apply Auto Layout and link buttons in Prototype mode to test usability."
+    ],
+    "verification_note": "Official web application at figma.com."
+  },
+  {
+    "slug": "framer",
+    "name": "Framer",
+    "vendor": "Framer",
+    "category": "AI Design & UI/UX",
+    "subcategory": "Visual Website Design & Publishing",
+    "secondary_categories": ["AI Website & App Builders", "AI Marketing & Business"],
+    "tagline": "No-code web design canvas to build, animate, and publish modern marketing websites.",
+    "description": "Combines a Figma-like visual editor with responsive breakpoints, smooth animations, CMS support, and one-click hosting for portfolios and startup landing pages.",
+    "official_url": "https://www.framer.com",
+    "developer_url": "https://www.framer.com/developers/",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free plan lets you design and publish on a Framer subdomain with branding; custom domains require paid plans.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "High visual craft with responsive breakpoints and smooth motion",
+      "Familiar layout controls for Figma designers",
+      "Instant publishing and built-in SEO settings"
+    ],
+    "best_for": ["startup landing pages", "portfolios", "animated marketing sites", "no-code design"],
+    "keywords": ["design", "website", "framer", "landing page", "portfolio", "no-code", "nocode", "ui", "ux", "animation", "web design", "marketing site"],
+    "limitations": [
+      "Custom domain and removing Framer badge require paid plans",
+      "Not designed for complex backend web applications"
+    ],
+    "prompt_template": "Website layout brief for Framer: {task}. Constraints: {constraints}. Define hero headline, sections, responsive mobile rules, subtle motion cues, and primary CTA.",
+    "usage_steps": [
+      "Start with a blank canvas or free Framer template at framer.com.",
+      "Configure desktop, tablet, and phone breakpoints early.",
+      "Publish on the free preview link to test performance on real phones."
+    ],
+    "verification_note": "Official web application at framer.com."
+  },
+  {
+    "slug": "uizard",
+    "name": "Uizard",
+    "vendor": "Uizard (Miro)",
+    "category": "AI Design & UI/UX",
+    "subcategory": "AI Wireframing & Mockups",
+    "secondary_categories": [],
+    "tagline": "Beginner-friendly AI wireframing tool that turns text prompts or sketches into UI mockups.",
+    "description": "Designed for founders, PMs, and non-designers to quickly visualize app concepts, convert hand-drawn sketches into digital screens, and iterate on clickable flows.",
+    "official_url": "https://uizard.io",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free tier includes limited projects and AI generations; team exports and full libraries require paid plans.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Turns rough paper sketches or screenshots into editable wireframes",
+      "Fast learning curve for non-designers",
+      "Helpful for validating app ideas before engineering"
+    ],
+    "best_for": ["early wireframes", "sketch-to-UI", "founder mockups", "quick app concepts"],
+    "keywords": ["design", "ui", "ux", "uizard", "wireframe", "mockup", "sketch", "prototype", "app idea", "no-code", "product manager"],
+    "limitations": [
+      "Less design precision and control than Figma",
+      "Free tier caps project count and AI generations"
+    ],
+    "prompt_template": "Uizard UI wireframe brief for: {task}. Constraints: {constraints}. Describe target platform (mobile/web), core screens, visual vibe, and essential actions per screen.",
+    "usage_steps": [
+      "Create an account at uizard.io and launch Autodesigner or upload a sketch.",
+      "Trim unnecessary widgets so the core user flow stays simple.",
+      "Share a preview link for stakeholder feedback before coding."
+    ],
+    "verification_note": "Official web application at uizard.io."
+  },
+  {
+    "slug": "whimsical",
+    "name": "Whimsical",
+    "vendor": "Whimsical",
+    "category": "AI Design & UI/UX",
+    "subcategory": "Diagrams, Flowcharts & Wireframes",
+    "secondary_categories": ["AI Automation & Productivity", "AI Presentations & Documents"],
+    "tagline": "Fast collaborative workspace for flowcharts, mind maps, sequence diagrams, and wireframes.",
+    "description": "Lightweight visual thinking app featuring AI-assisted diagram generation for product specs, system architectures, user journeys, and brainstorming boards.",
+    "official_url": "https://whimsical.com",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free workspace allows a small number of shared boards and starter AI actions.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Exceptionally clean flowcharts, mind maps, and architecture diagrams",
+      "Quick AI diagram scaffolding from short prompts",
+      "Easy embedding inside docs and project presentations"
+    ],
+    "best_for": ["user flows", "mind maps", "system diagrams", "early wireframes", "product planning"],
+    "keywords": ["design", "diagram", "flowchart", "mind map", "whimsical", "wireframe", "architecture", "ux", "user flow", "brainstorm", "planning", "visual"],
+    "limitations": [
+      "Free plan limits total board items",
+      "Not meant for high-fidelity final UI graphics"
+    ],
+    "prompt_template": "Diagram outline for Whimsical: {task}. Constraints: {constraints}. Break into labeled nodes, decision branches, and concise labels suitable for a clean flowchart.",
+    "usage_steps": [
+      "Open a new board at whimsical.com and pick Flowchart or Wireframe.",
+      "Generate an initial skeleton with concise labels.",
+      "Export PNG/SVG to drop directly into your docs or slides."
+    ],
+    "verification_note": "Official web application at whimsical.com."
+  }
+]

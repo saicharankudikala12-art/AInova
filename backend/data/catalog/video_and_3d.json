@@ -1,0 +1,434 @@
+[
+  {
+    "slug": "runway",
+    "name": "Runway",
+    "vendor": "Runway AI",
+    "category": "AI Video Generation & Editing",
+    "subcategory": "AI Video Generation & VFX",
+    "secondary_categories": ["AI 3D & Animation", "AI Marketing & Business"],
+    "tagline": "AI filmmaking and video generation studio for text-to-video, image-to-video, and VFX.",
+    "description": "Creative video platform offering cinematic text-to-video and image-to-video models, motion brush controls, background removal, and browser-based timeline editing.",
+    "official_url": "https://runway.com",
+    "developer_url": "https://docs.dev.runwayml.com",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free account grants limited one-time starter credits (with watermarks on some exports). Ongoing generation requires paid plans.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "High-quality cinematic text-to-video and image-to-video clips",
+      "Built-in creative tools like background removal and inpainting",
+      "Camera motion controls tailored for promotional shots"
+    ],
+    "best_for": ["promotional video clips", "AI video generation", "creative b-roll", "short film scenes"],
+    "keywords": ["video", "video generation", "runway", "text-to-video", "image-to-video", "promo", "promotional", "commercial", "ad", "b-roll", "film", "cinematic", "vfx", "animation", "reel", "shorts"],
+    "limitations": [
+      "Free starter credits do not renew monthly and run out fast",
+      "Best suited for short clips assembled in an editor like CapCut or Descript"
+    ],
+    "prompt_template": "Runway video shot prompt for: {task}. Constraints: {constraints}. Describe single clear camera move, subject action, lighting mood, environment, and 5–10 second pacing.",
+    "usage_steps": [
+      "Sign up at runwayml.com and plan a shot list of short 5-second clips.",
+      "Generate key images first if you want consistent brand visuals before image-to-video.",
+      "Download clips and assemble with music/voiceover in CapCut or Descript."
+    ],
+    "verification_note": "Official product website at runwayml.com."
+  },
+  {
+    "slug": "kling-ai",
+    "name": "Kling AI",
+    "vendor": "Kuaishou",
+    "category": "AI Video Generation & Editing",
+    "subcategory": "AI Video Generation",
+    "secondary_categories": ["AI 3D & Animation", "AI Marketing & Business"],
+    "tagline": "AI video generator producing smooth, realistic motion for product ads and storytelling.",
+    "description": "Web platform supporting text-to-video and image-to-video with natural physics, camera movement controls, and strong visual consistency for marketing clips.",
+    "official_url": "https://kling.ai",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Offers limited free generation credits with slower queues and watermarks; verify current allowances on klingai.com.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Smooth realistic physics and natural human/object motion",
+      "Supports both text-to-video and product image-to-video",
+      "Good visual quality for social ads and creative teasers"
+    ],
+    "best_for": ["realistic AI video", "product promos", "social reels", "image-to-video"],
+    "keywords": ["video", "video generation", "kling", "text-to-video", "image-to-video", "promo", "promotional", "product video", "ad", "realistic", "motion", "reel", "shorts"],
+    "limitations": [
+      "Free queues can be slow during high traffic",
+      "Free exports include watermarking and resolution limits"
+    ],
+    "prompt_template": "Kling AI video prompt for: {task}. Constraints: {constraints}. Keep one focal subject, specify smooth camera angle, physical motion, lighting, and vertical or landscape framing.",
+    "usage_steps": [
+      "Open klingai.com and pick Image-to-Video for higher product consistency.",
+      "Keep prompts concise and focused on one action per clip.",
+      "Export clips and edit together with narration and captions."
+    ],
+    "verification_note": "Official product website at klingai.com."
+  },
+  {
+    "slug": "pika",
+    "name": "Pika",
+    "vendor": "Pika Labs",
+    "category": "AI Video Generation & Editing",
+    "subcategory": "Stylized Video & Effects",
+    "secondary_categories": ["AI 3D & Animation"],
+    "tagline": "Playful AI video creator for animated clips, stylized effects, and quick social visuals.",
+    "description": "Browser-based video generator built for rapid creative iteration, stylized animations, scene modifications, and fun social-ready effects.",
+    "official_url": "https://pika.art",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free starter credits available with lower resolution and watermarks; verify current limits on pika.art.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Fast turnaround for creative short clips and effects",
+      "Intuitive controls for modifying objects or styles in video",
+      "Great for playful reels, memes, and animated teasers"
+    ],
+    "best_for": ["animated shorts", "social effects", "stylized promos", "quick video experiments"],
+    "keywords": ["video", "video generation", "pika", "animation", "shorts", "reels", "creative", "effects", "text-to-video", "image-to-video", "social"],
+    "limitations": [
+      "Less suited for long-form polished corporate videos",
+      "Free plan carries watermarks and strict monthly credits"
+    ],
+    "prompt_template": "Pika creative video brief for: {task}. Constraints: {constraints}. Specify visual style, single dynamic action, framing, and mood for a short social-ready clip.",
+    "usage_steps": [
+      "Sign in at pika.art and upload a reference frame or write a short prompt.",
+      "Use effect presets carefully so output fits your brand tone.",
+      "Combine multiple short clips in CapCut with captions and audio."
+    ],
+    "verification_note": "Official web application at pika.art."
+  },
+  {
+    "slug": "capcut",
+    "name": "CapCut",
+    "vendor": "ByteDance",
+    "category": "AI Video Generation & Editing",
+    "subcategory": "Social Video Editing & Captions",
+    "secondary_categories": ["AI Marketing & Business", "AI Transcription & Translation"],
+    "tagline": "Accessible video editor with AI auto-captions, templates, and reels/shorts tools.",
+    "description": "Popular web, desktop, and mobile editor designed for small businesses and creators assembling promotional videos, TikTok/Reels/Shorts, subtitles, and voiceovers quickly.",
+    "official_url": "https://www.capcut.com",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Core editor is free; many Pro templates, effects, and auto-caption exports increasingly require CapCut Pro.",
+    "requires_signup": false,
+    "runs_locally": false,
+    "strengths": [
+      "Fast vertical (9:16) and widescreen (16:9) editing for promos and reels",
+      "Built-in auto-captions, text-to-speech, and background removal",
+      "Beginner-friendly templates for small business ads"
+    ],
+    "best_for": ["promotional videos", "reels and shorts", "video editing", "social ads", "auto-captions"],
+    "keywords": ["video", "video editing", "editor", "capcut", "reels", "shorts", "tiktok", "instagram", "youtube", "promo", "promotional", "small business", "ad", "commercial", "captions", "subtitles", "edit"],
+    "limitations": [
+      "Pro-badged effects/assets block free export unless swapped out",
+      "Check commercial music licensing before running paid ads"
+    ],
+    "prompt_template": "CapCut video editing blueprint for: {task}. Constraints: {constraints}. Provide a 30–60s storyboard with hook (0–3s), scene cuts, on-screen text overlays, caption style, and CTA.",
+    "usage_steps": [
+      "Open capcut.com (or desktop app) and select 9:16 for Reels/Shorts or 16:9 for YouTube.",
+      "Filter for Free-only assets/templates before assembling clips and voiceover.",
+      "Review auto-captions for typos and export in 1080p MP4."
+    ],
+    "verification_note": "Official product website at capcut.com."
+  },
+  {
+    "slug": "descript",
+    "name": "Descript",
+    "vendor": "Descript",
+    "category": "AI Video Generation & Editing",
+    "subcategory": "Transcript-Based Video & Podcast Editing",
+    "secondary_categories": ["AI Audio, Music & Voice", "AI Transcription & Translation"],
+    "tagline": "Edit videos and podcasts like a text document—with Studio Sound and filler removal.",
+    "description": "Innovative editor that transcribes footage so you can cut video by deleting words, remove filler words, enhance audio quality, and repurpose long videos into clips.",
+    "official_url": "https://www.descript.com",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free tier includes limited monthly media/transcription hours and 720p watermarked exports on some plans.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Edit talking-head videos and podcasts simply by editing text",
+      "One-click filler word ('um', 'uh') removal and Studio Sound audio polish",
+      "Creates short social clips and burned-in captions quickly"
+    ],
+    "best_for": ["talking-head video editing", "podcasts", "tutorials", "product demos", "repurposing clips"],
+    "keywords": ["video", "video editing", "podcast", "descript", "transcript", "audio", "studio sound", "filler words", "youtube", "tutorial", "demo", "captions", "edit"],
+    "limitations": [
+      "Free tier export resolution and monthly media minutes are capped",
+      "Less suited for heavy VFX or cinematic timeline compositing"
+    ],
+    "prompt_template": "Video editing & script polish plan for Descript: {task}. Constraints: {constraints}. Structure the talking points, cuts to remove fluff, caption callouts, and short clip highlights.",
+    "usage_steps": [
+      "Upload your recorded footage or screen demo at descript.com.",
+      "Delete rambling phrases directly from the generated transcript.",
+      "Run Studio Sound and export horizontal or vertical highlight clips."
+    ],
+    "verification_note": "Official product website at descript.com."
+  },
+  {
+    "slug": "heygen",
+    "name": "HeyGen",
+    "vendor": "HeyGen",
+    "category": "AI Video Generation & Editing",
+    "subcategory": "AI Avatar & Spokesperson Video",
+    "secondary_categories": ["AI Marketing & Business", "AI Transcription & Translation"],
+    "tagline": "Create spokesperson, product explainer, and translated videos with realistic AI avatars.",
+    "description": "Web platform converting written scripts into presenter-led promotional, onboarding, and multilingual marketing videos without cameras or studio lighting.",
+    "official_url": "https://www.heygen.com",
+    "developer_url": "https://docs.heygen.com",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free tier allows a very small number of short watermarked videos per month; regular business usage requires paid plans.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Turns marketing or training scripts into presenter videos in minutes",
+      "Strong multilingual video translation and lip-sync",
+      "No camera, lighting, or recording studio needed"
+    ],
+    "best_for": ["small business promo videos", "product explainers", "onboarding videos", "multilingual ads"],
+    "keywords": ["video", "avatar", "spokesperson", "heygen", "promo", "promotional", "business", "marketing", "explainer", "presenter", "translate", "lip sync", "commercial", "ad"],
+    "limitations": [
+      "Free tier is tightly capped with HeyGen watermark",
+      "Overly polished AI avatars should be disclosed transparently where appropriate"
+    ],
+    "prompt_template": "Write a natural 45–60 second spokesperson script for HeyGen: {task}. Constraints: {constraints}. Use short conversational sentences, a clear opening hook, value proof, and one crisp CTA.",
+    "usage_steps": [
+      "Draft and tighten your spoken script first to avoid wasting free video minutes.",
+      "Pick a stock avatar and clean background layout at heygen.com.",
+      "Preview pronunciation carefully before rendering the final video."
+    ],
+    "verification_note": "Official web application at heygen.com."
+  },
+  {
+    "slug": "synthesia",
+    "name": "Synthesia",
+    "vendor": "Synthesia",
+    "category": "AI Video Generation & Editing",
+    "subcategory": "Corporate Training & Presenter Video",
+    "secondary_categories": ["AI Education & Learning", "AI Marketing & Business"],
+    "tagline": "AI video platform for training modules, SOP walkthroughs, and business explainers.",
+    "description": "Browser studio combining AI presenters, slide-like layouts, screen recordings, and localization across dozens of languages for teams and educators.",
+    "official_url": "https://www.synthesia.io",
+    "developer_url": "https://docs.synthesia.io",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Offers a limited free plan with a few minutes of monthly video generation; business features require paid plans.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Clean slide + presenter format great for tutorials and onboarding",
+      "Supports easy script edits without re-filming",
+      "Strong multi-language narration options"
+    ],
+    "best_for": ["training videos", "SOP tutorials", "product explainers", "course lessons"],
+    "keywords": ["video", "synthesia", "training", "corporate", "explainer", "avatar", "presenter", "course", "education", "tutorial", "business", "onboarding"],
+    "limitations": [
+      "Free allowance covers only a couple minutes of video",
+      "Formal corporate tone—less flexible for dynamic viral reels"
+    ],
+    "prompt_template": "Synthesia explainer video storyboard for: {task}. Constraints: {constraints}. Break into 4–5 short scenes with slide text (under 15 words) and natural presenter narration.",
+    "usage_steps": [
+      "Write concise scene scripts and pick matching visuals at synthesia.io.",
+      "Keep on-screen text short so viewers focus on narration.",
+      "Review pacing and pronunciation before generating final output."
+    ],
+    "verification_note": "Official web application at synthesia.io."
+  },
+  {
+    "slug": "luma-dream-machine",
+    "name": "Luma Dream Machine",
+    "vendor": "Luma AI",
+    "category": "AI Video Generation & Editing",
+    "subcategory": "Cinematic Video & Keyframes",
+    "secondary_categories": ["AI 3D & Animation"],
+    "tagline": "Fast AI video creator for cinematic motion, camera transitions, and keyframe loops.",
+    "description": "Web platform turning text descriptions or start/end keyframe images into smooth, realistic video shots ideal for storytelling, moodboards, and visual promos.",
+    "official_url": "https://lumalabs.ai/dream-machine",
+    "developer_url": "https://docs.lumalabs.ai",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free access offers limited monthly/queued generations; commercial watermark-free use requires paid tiers.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Start and end keyframe control creates seamless transitions",
+      "Smooth realistic camera sweeps and product reveals",
+      "Simple browser UI for quick creative tests"
+    ],
+    "best_for": ["cinematic transitions", "product reveal clips", "video moodboards", "short promos"],
+    "keywords": ["video", "video generation", "luma", "dream machine", "keyframe", "cinematic", "transition", "animation", "product reveal", "promo", "b-roll"],
+    "limitations": [
+      "Free tier is queued and may include watermarks",
+      "Short clips only—combine scenes in a video editor"
+    ],
+    "prompt_template": "Luma Dream Machine shot description for: {task}. Constraints: {constraints}. Detail start frame, camera sweep, lighting shift, and realistic motion.",
+    "usage_steps": [
+      "Sign in at lumalabs.ai/dream-machine.",
+      "Supply a clean starting image (or start + end frames) for stronger control.",
+      "Download selected takes and sequence them with audio in an editor."
+    ],
+    "verification_note": "Official product page at lumalabs.ai/dream-machine."
+  },
+  {
+    "slug": "meshy",
+    "name": "Meshy",
+    "vendor": "Meshy",
+    "category": "AI 3D & Animation",
+    "subcategory": "Text/Image to 3D Models",
+    "secondary_categories": ["AI Design & UI/UX"],
+    "tagline": "AI 3D generator turning text prompts or reference images into textured 3D assets.",
+    "description": "Browser-based 3D workspace helping indie game developers, designers, and educators create draft 3D props, characters, and textures exported as GLB/OBJ/FBX.",
+    "official_url": "https://www.meshy.ai",
+    "developer_url": "https://docs.meshy.ai",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free plan provides limited monthly generation credits and download restrictions; verify license terms on meshy.ai.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Fast text-to-3D and image-to-3D mesh creation in the browser",
+      "Automatic PBR texturing and standard exports (GLB, FBX, OBJ)",
+      "Includes basic auto-rigging features for simple characters"
+    ],
+    "best_for": ["3D game props", "rapid 3D prototyping", "textured concept assets", "product mockups"],
+    "keywords": ["3d", "3d model", "meshy", "text-to-3d", "image-to-3d", "animation", "game asset", "glb", "fbx", "obj", "texture", "rigging"],
+    "limitations": [
+      "Generated topology often needs cleanup in Blender for hero assets",
+      "Free monthly credits restrict high-poly downloads"
+    ],
+    "prompt_template": "3D asset brief for Meshy: {task}. Constraints: {constraints}. Describe object silhouette, style (low-poly / stylized / realistic), material finishes, and clean symmetry.",
+    "usage_steps": [
+      "Sign in at meshy.ai and choose Text to 3D or Image to 3D.",
+      "Review the untextured preview mesh before spending credits on texturing.",
+      "Export GLB/OBJ and refine topology or lighting in Blender or Spline."
+    ],
+    "verification_note": "Official web application at meshy.ai."
+  },
+  {
+    "slug": "tripo3d",
+    "name": "Tripo3D",
+    "vendor": "Tripo AI",
+    "category": "AI 3D & Animation",
+    "subcategory": "Fast 3D Asset Generation",
+    "secondary_categories": [],
+    "tagline": "Fast AI 3D studio for turning single images or text into ready-to-preview 3D models.",
+    "description": "Specializes in rapid generation of clean 3D meshes from images or prompts, useful for AR demos, interactive web embeds, and concept visualizations.",
+    "official_url": "https://www.tripo3d.ai",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Offers free starter credits with export limits; check current usage terms on tripo3d.ai.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Very quick turnaround from 2D concept image to 3D preview",
+      "Clean browser viewer for inspecting angles and materials",
+      "Supports standard 3D file exports for game engines and web"
+    ],
+    "best_for": ["image-to-3D assets", "AR/VR drafts", "indie game prototyping", "3D product mockups"],
+    "keywords": ["3d", "3d model", "tripo", "tripo3d", "image-to-3d", "text-to-3d", "game", "ar", "vr", "mesh", "animation", "modeling"],
+    "limitations": [
+      "Complex mechanical parts or fine faces require manual cleanup",
+      "Free credits cap downloads and HD textures"
+    ],
+    "prompt_template": "Tripo3D generation brief for: {task}. Constraints: {constraints}. Specify clean neutral pose, main materials, polygon style, and intended use (web, game, or print).",
+    "usage_steps": [
+      "Upload a clear front-facing concept image or write a short prompt at tripo3d.ai.",
+      "Inspect mesh geometry from all angles in the 3D viewer.",
+      "Export and polish inside Blender or Spline."
+    ],
+    "verification_note": "Official web application at tripo3d.ai."
+  },
+  {
+    "slug": "spline",
+    "name": "Spline",
+    "vendor": "Spline",
+    "category": "AI 3D & Animation",
+    "subcategory": "Interactive Web 3D Design",
+    "secondary_categories": ["AI Design & UI/UX", "AI Website & App Builders"],
+    "tagline": "Browser-based 3D design tool for interactive website scenes, animations, and embeds.",
+    "description": "Allows designers and frontend developers to build lightweight 3D scenes, hover interactions, and AI-assisted textures that embed cleanly into modern websites.",
+    "official_url": "https://spline.design",
+    "developer_url": "https://docs.spline.design",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free plan supports personal files and public web embeds (with Spline branding); watermark removal requires paid plans.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Friendly Figma-like 3D workspace right in the browser",
+      "Direct React/HTML embed codes for interactive hero visuals",
+      "Smooth state animations and camera events"
+    ],
+    "best_for": ["interactive 3D websites", "product hero animations", "UI motion scenes"],
+    "keywords": ["3d", "animation", "spline", "interactive 3d", "website", "webgl", "design", "hero visual", "react", "motion", "scene"],
+    "limitations": [
+      "Heavy 3D scenes can slow down low-end mobile devices if unoptimized",
+      "Removing branding and unlocking advanced AI features requires paid plans"
+    ],
+    "prompt_template": "Interactive 3D scene plan for Spline: {task}. Constraints: {constraints}. Define minimal geometry, 2–3 brand lights, hover/scroll motion, and mobile performance budget.",
+    "usage_steps": [
+      "Start from a lightweight template at spline.design.",
+      "Limit polygon count and heavy blur effects for smooth browser FPS.",
+      "Export as viewer embed or React component and test on mobile."
+    ],
+    "verification_note": "Official web application at spline.design."
+  },
+  {
+    "slug": "blender",
+    "name": "Blender",
+    "vendor": "Blender Foundation",
+    "category": "AI 3D & Animation",
+    "subcategory": "Open-Source 3D Creation Suite",
+    "secondary_categories": ["AI Video Generation & Editing", "Local AI & Privacy"],
+    "tagline": "Free, open-source 3D suite for modeling, animation, rendering, and video editing.",
+    "description": "Full professional desktop studio for refining AI-generated 3D assets, animating scenes, compositing VFX, and rendering unlimited watermark-free output locally.",
+    "official_url": "https://www.blender.org",
+    "developer_url": "https://docs.blender.org",
+    "has_web_interface": false,
+    "pricing_model": "Free & Open Source",
+    "has_free_tier": true,
+    "free_tier_note": "100% free and open-source (GPL) for personal and commercial work. Runs locally on your computer.",
+    "requires_signup": false,
+    "runs_locally": true,
+    "strengths": [
+      "Completely free with zero watermarks, quotas, or licensing fees",
+      "Industry-grade modeling, rigging, animation, rendering, and compositing",
+      "Ideal companion for cleaning up meshes from Meshy or Tripo3D"
+    ],
+    "best_for": ["3D animation", "cleaning AI 3D models", "product rendering", "local VFX"],
+    "keywords": ["3d", "animation", "blender", "render", "modeling", "rigging", "vfx", "free", "open source", "opensource", "local", "offline", "product render", "video"],
+    "limitations": [
+      "Desktop install required (no browser editor); steeper learning curve",
+      "Rendering speed depends heavily on local GPU/CPU hardware"
+    ],
+    "prompt_template": "Blender workflow plan for: {task}. Constraints: {constraints}. Outline scene setup, lighting rig, animation keyframes, and fast Eevee/Cycles render settings.",
+    "usage_steps": [
+      "Download Blender free from blender.org.",
+      "Import generated GLB/OBJ meshes or start from basic primitives.",
+      "Use Eevee for quick real-time previews before final rendering."
+    ],
+    "verification_note": "Official product site at blender.org (desktop software, no browser app)."
+  }
+]

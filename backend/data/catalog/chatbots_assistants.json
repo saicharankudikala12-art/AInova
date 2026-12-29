@@ -1,0 +1,218 @@
+[
+  {
+    "slug": "chatgpt",
+    "name": "ChatGPT",
+    "vendor": "OpenAI",
+    "category": "AI Chatbots & Assistants",
+    "subcategory": "General-Purpose Assistant",
+    "secondary_categories": ["AI Writing & Content", "AI Coding & Development", "AI Research & Knowledge"],
+    "tagline": "General-purpose AI assistant for brainstorming, drafting, problem-solving, and coding.",
+    "description": "Versatile conversational AI platform for outlining projects, writing and revising content, generating code, analyzing uploaded files, and iterating on structured ideas.",
+    "official_url": "https://chatgpt.com",
+    "developer_url": "https://platform.openai.com/docs",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free account includes limited access to flagship models, web search, and file uploads. Verify current limits on chatgpt.com.",
+    "requires_signup": false,
+    "runs_locally": false,
+    "strengths": [
+      "Broad reasoning across writing, strategy, planning, and coding",
+      "Strong iterative drafting, formatting, and prompt refinement",
+      "Supports text, image input, and structured data questions"
+    ],
+    "best_for": ["brainstorming", "drafting", "explaining concepts", "general coding", "planning", "scripts"],
+    "keywords": ["chatbot", "assistant", "chatgpt", "openai", "write", "brainstorm", "idea", "explain", "plan", "script", "email", "code", "debug", "summary", "marketing", "strategy", "prompt", "qa", "help"],
+    "limitations": [
+      "Free-tier message caps and file upload quotas rotate periodically",
+      "Can occasionally hallucinate factual details; verify claims from primary sources"
+    ],
+    "prompt_template": "Act as a senior specialist helping me with: {task}. Constraints: {constraints}. Provide a clear, structured response with concrete deliverables, assumptions, and a short checklist to verify the final result.",
+    "usage_steps": [
+      "Open ChatGPT and state your objective, audience, and preferred output format.",
+      "Include constraints like budget, tone, length, or target platform.",
+      "Ask for one focused critique and revision pass to tighten clarity."
+    ],
+    "verification_note": "Official web application at chatgpt.com. Confirm current free-plan limits directly on the site."
+  },
+  {
+    "slug": "claude",
+    "name": "Claude",
+    "vendor": "Anthropic",
+    "category": "AI Chatbots & Assistants",
+    "subcategory": "Long-Context Reasoning & Writing",
+    "secondary_categories": ["AI Writing & Content", "AI Coding & Development", "AI Research & Knowledge"],
+    "tagline": "Thoughtful AI assistant for nuanced writing, long document review, and careful coding.",
+    "description": "Strong at reading lengthy documents, writing natural prose, refactoring codebases, drafting product specifications, and breaking down complex reasoning cleanly.",
+    "official_url": "https://claude.ai",
+    "developer_url": "https://docs.anthropic.com",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free tier offers dynamic message allowances depending on prompt size and demand. Check current caps on claude.ai.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Clear, natural writing tone with minimal robotic filler",
+      "Handles long documents, specs, and multi-file code context cleanly",
+      "Structured step-by-step analysis and careful refactoring"
+    ],
+    "best_for": ["long-form writing", "editing", "document review", "code architecture", "technical specs"],
+    "keywords": ["chatbot", "assistant", "claude", "anthropic", "write", "edit", "rewrite", "document", "pdf", "report", "spec", "architecture", "refactor", "code", "review", "analyze", "analysis", "reasoning"],
+    "limitations": [
+      "Free-plan message caps shrink quickly when uploading very large documents",
+      "No built-in image or video generation"
+    ],
+    "prompt_template": "Help me complete this task: {task}. Constraints: {constraints}. Start with a concise plan, produce the complete draft or solution, and finish with 3 concrete quality checks.",
+    "usage_steps": [
+      "Paste or attach relevant reference context so Claude keeps your voice and facts.",
+      "Specify output structure (headings, table, checklist, or code block).",
+      "Request a critical review to catch weak assumptions or missing edge cases."
+    ],
+    "verification_note": "Official web application at claude.ai. Check current free-tier limits on Anthropic's website."
+  },
+  {
+    "slug": "google-gemini",
+    "name": "Google Gemini",
+    "vendor": "Google",
+    "category": "AI Chatbots & Assistants",
+    "subcategory": "Multimodal Ecosystem Assistant",
+    "secondary_categories": ["AI Research & Knowledge", "AI Education & Learning", "AI Writing & Content"],
+    "tagline": "Multimodal AI assistant for learning, research framing, writing, and Google workflows.",
+    "description": "Accessible directly with a Google account for breaking down topics, drafting emails or study guides, analyzing images, and working across everyday tasks.",
+    "official_url": "https://gemini.google.com",
+    "developer_url": "https://ai.google.dev/gemini-api/docs",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free access with a Google account; advanced models and Workspace features vary by region and plan.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Seamless access with an existing Google account",
+      "Multimodal input handling across text, images, and code",
+      "Helpful for guided study plans and topic breakdowns"
+    ],
+    "best_for": ["learning", "study guides", "multimodal queries", "drafting", "brainstorming"],
+    "keywords": ["chatbot", "assistant", "gemini", "google", "learn", "study", "tutor", "explain", "notes", "compare", "write", "code", "multimodal", "quiz", "roadmap", "summarize"],
+    "limitations": [
+      "Feature availability varies by country and account type",
+      "Verify factual claims against primary documentation"
+    ],
+    "prompt_template": "Guide me through this objective: {task}. Constraints: {constraints}. Break it into simple milestones, explain any unfamiliar terms plainly, and suggest how to verify the output.",
+    "usage_steps": [
+      "Sign in with your Google account at gemini.google.com.",
+      "State your current skill level so the depth matches your needs.",
+      "Ask for concrete examples or quizzes when learning something new."
+    ],
+    "verification_note": "Official web app at gemini.google.com. API access is separate via Google AI Studio."
+  },
+  {
+    "slug": "deepseek",
+    "name": "DeepSeek",
+    "vendor": "DeepSeek",
+    "category": "AI Chatbots & Assistants",
+    "subcategory": "Reasoning & Math Assistant",
+    "secondary_categories": ["AI Coding & Development", "AI Research & Knowledge"],
+    "tagline": "Fast conversational and deep-reasoning AI assistant strong in math, logic, and coding.",
+    "description": "Offers transparent step-by-step reasoning useful for debugging tricky code, solving analytical problems, exploring STEM topics, and structuring technical plans.",
+    "official_url": "https://chat.deepseek.com",
+    "developer_url": "https://api-docs.deepseek.com",
+    "has_web_interface": true,
+    "pricing_model": "Free",
+    "has_free_tier": true,
+    "free_tier_note": "Web chat is currently free to use with account sign-in; availability and rate limits can change during peak traffic.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Strong step-by-step reasoning for math, algorithms, and debugging",
+      "Free web interface with reasoning mode",
+      "Clear breakdown of intermediate thinking steps"
+    ],
+    "best_for": ["math & logic", "algorithm debugging", "technical explanations", "free reasoning chat"],
+    "keywords": ["chatbot", "assistant", "deepseek", "reasoning", "math", "logic", "algorithm", "code", "debug", "stem", "free", "solve", "problem"],
+    "limitations": [
+      "Peak-hour server congestion can slow responses",
+      "Review data privacy policies before submitting confidential company material"
+    ],
+    "prompt_template": "Solve this task with clear step-by-step reasoning: {task}. Constraints: {constraints}. Show key assumptions, alternative approaches, and the final verified answer.",
+    "usage_steps": [
+      "Sign in at chat.deepseek.com and enable reasoning mode for complex problems.",
+      "Provide exact error logs, constraints, or formulas in your prompt.",
+      "Test generated code or math derivations independently before shipping."
+    ],
+    "verification_note": "Official web chat at chat.deepseek.com (main site: deepseek.com)."
+  },
+  {
+    "slug": "mistral-le-chat",
+    "name": "Mistral Le Chat",
+    "vendor": "Mistral AI",
+    "category": "AI Chatbots & Assistants",
+    "subcategory": "Fast European AI Assistant",
+    "secondary_categories": ["AI Writing & Content", "AI Coding & Development"],
+    "tagline": "Fast, lightweight AI assistant from Mistral AI for writing, web search, and coding.",
+    "description": "Responsive conversational platform built around Mistral models with quick web lookups, document Q&A, code assistance, and multilingual fluency.",
+    "official_url": "https://chat.mistral.ai",
+    "developer_url": "https://docs.mistral.ai",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free tier available with generous everyday chat speed and rate limits. Verify current limits on mistral.ai.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Very fast response generation",
+      "Strong multilingual support across European and global languages",
+      "Built-in web search and document upload capabilities"
+    ],
+    "best_for": ["fast everyday Q&A", "multilingual drafting", "quick code checks", "alternative assistant"],
+    "keywords": ["chatbot", "assistant", "mistral", "le chat", "fast", "multilingual", "french", "europe", "write", "translate", "code", "search"],
+    "limitations": [
+      "Smaller ecosystem of third-party plugins than ChatGPT or Gemini",
+      "Advanced enterprise features require paid plans"
+    ],
+    "prompt_template": "Help me accomplish: {task}. Constraints: {constraints}. Respond concisely with actionable steps and a ready-to-use output.",
+    "usage_steps": [
+      "Visit chat.mistral.ai and start a chat or enable web search for current topics.",
+      "Specify output language, tone, and structure clearly.",
+      "Iterate with short follow-up requests to polish the final draft."
+    ],
+    "verification_note": "Official web app at chat.mistral.ai (company site: mistral.ai)."
+  },
+  {
+    "slug": "grok",
+    "name": "Grok",
+    "vendor": "xAI",
+    "category": "AI Chatbots & Assistants",
+    "subcategory": "Real-Time Web & Social Assistant",
+    "secondary_categories": ["AI Research & Knowledge", "AI Writing & Content"],
+    "tagline": "Conversational AI assistant with real-time web lookup and current-events awareness.",
+    "description": "Designed for quick synthesis of live web discussions, brainstorming, reasoning queries, and drafting concise social or analytical responses.",
+    "official_url": "https://grok.com",
+    "developer_url": "https://docs.x.ai",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free access available with usage caps; higher quotas require paid plans. Check current limits on grok.com.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Strong awareness of trending topics and live discussions",
+      "Fast brainstorming and direct conversational style",
+      "Supports reasoning mode and quick web synthesis"
+    ],
+    "best_for": ["trending topics", "live news synthesis", "brainstorming", "social media hooks"],
+    "keywords": ["chatbot", "assistant", "grok", "xai", "news", "trending", "realtime", "real-time", "social", "twitter", "x", "current events", "brainstorm"],
+    "limitations": [
+      "Social-platform discussions may include unverified claims—cross-check facts",
+      "Free-tier usage caps apply"
+    ],
+    "prompt_template": "Analyze this task with current context: {task}. Constraints: {constraints}. Highlight key facts, separate confirmed sources from speculation, and suggest practical next steps.",
+    "usage_steps": [
+      "Sign in at grok.com and frame a clear question or content goal.",
+      "Ask it to separate confirmed news facts from community opinions.",
+      "Double-check cited primary sources before publishing anything."
+    ],
+    "verification_note": "Official web application at grok.com."
+  }
+]

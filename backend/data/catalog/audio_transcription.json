@@ -1,0 +1,290 @@
+[
+  {
+    "slug": "elevenlabs",
+    "name": "ElevenLabs",
+    "vendor": "ElevenLabs",
+    "category": "AI Audio, Music & Voice",
+    "subcategory": "Voiceover & Speech Synthesis",
+    "secondary_categories": ["AI Marketing & Business", "AI Video Generation & Editing"],
+    "tagline": "Natural, expressive AI voice generator for narration, promos, podcasts, and sound effects.",
+    "description": "Studio-quality text-to-speech platform producing lifelike human narration across dozens of languages, ideal for business promo videos, explainers, and audiobooks.",
+    "official_url": "https://elevenlabs.io",
+    "developer_url": "https://elevenlabs.io/docs",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free tier offers limited monthly characters for non-commercial use with attribution. Commercial licensing requires a paid plan.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Remarkably natural pacing, emotion, and pronunciation",
+      "Supports dozens of languages and voice styles",
+      "Includes AI sound effects generation alongside speech"
+    ],
+    "best_for": ["promo video voiceovers", "narrations", "explainer videos", "audiobooks", "sound effects"],
+    "keywords": ["audio", "voice", "voiceover", "narration", "tts", "text-to-speech", "elevenlabs", "promo", "promotional", "video", "commercial", "speech", "podcast", "sound effects", "dubbing"],
+    "limitations": [
+      "Free tier is non-commercial and requires attribution",
+      "Character quota resets monthly and drains quickly on long scripts"
+    ],
+    "prompt_template": "Prepare a voiceover script formatted for ElevenLabs: {task}. Constraints: {constraints}. Use natural punctuation, brief pauses, clear pronunciation hints, and a 30–60s target duration.",
+    "usage_steps": [
+      "Tighten your script before generating so you conserve free characters.",
+      "Select a voice matching your brand tone at elevenlabs.io.",
+      "Export MP3 and sync with video visuals in CapCut or Descript."
+    ],
+    "verification_note": "Official web application at elevenlabs.io."
+  },
+  {
+    "slug": "suno",
+    "name": "Suno",
+    "vendor": "Suno",
+    "category": "AI Audio, Music & Voice",
+    "subcategory": "AI Music Generation",
+    "secondary_categories": ["AI Video Generation & Editing", "AI Marketing & Business"],
+    "tagline": "Create original songs, background music, and jingles from simple text prompts.",
+    "description": "Browser-based AI music studio generating full tracks with instruments, melodies, and vocals—great for video soundtracks, brand jingles, and creative demos.",
+    "official_url": "https://suno.com",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free plan provides daily renewing credits for non-commercial tracks. Commercial ownership requires a paid plan.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Produces cohesive full songs and instrumental loops in under a minute",
+      "Supports custom lyrics or instrumental-only background tracks",
+      "Simple style tags make mood matching effortless"
+    ],
+    "best_for": ["background music", "jingles", "songwriting demos", "video soundtracks"],
+    "keywords": ["audio", "music", "song", "jingle", "soundtrack", "suno", "instrumental", "background music", "beat", "lyrics", "video", "promo", "podcast intro"],
+    "limitations": [
+      "Free-tier tracks are strictly non-commercial (check licensing before ads/YouTube monetization)",
+      "Limited stem-level control compared with a full DAW"
+    ],
+    "prompt_template": "Suno music prompt for: {task}. Constraints: {constraints}. Specify genre, mood, tempo (BPM), lead instruments, instrumental vs. vocal, and energy arc.",
+    "usage_steps": [
+      "Sign in at suno.com and toggle Instrumental if making background music.",
+      "Enter concise style descriptors (e.g., upbeat acoustic corporate, warm synth).",
+      "Confirm license rights on your plan before using in commercial promos."
+    ],
+    "verification_note": "Official web application at suno.com."
+  },
+  {
+    "slug": "udio",
+    "name": "Udio",
+    "vendor": "Udio",
+    "category": "AI Audio, Music & Voice",
+    "subcategory": "AI Music & Soundtracks",
+    "secondary_categories": [],
+    "tagline": "Expressive AI music creator for building custom songs, intros, and atmospheric scores.",
+    "description": "Web platform letting creators compose, extend, and remix musical ideas across genres with high audio fidelity and section-by-section control.",
+    "official_url": "https://www.udio.com",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Offers limited free monthly/daily generation credits with non-commercial terms; verify current plan details on udio.com.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "High audio clarity and genre versatility",
+      "Extend and remix clips section by section",
+      "Useful for podcast intros, ambient loops, and creative demos"
+    ],
+    "best_for": ["music composition", "podcast intros", "ambient scores", "remixes"],
+    "keywords": ["audio", "music", "udio", "song", "soundtrack", "ambient", "intro", "compose", "remix", "instrumental"],
+    "limitations": [
+      "Verify commercial rights before distributing or monetizing generated tracks",
+      "Output edits are slower than simple template audio libraries"
+    ],
+    "prompt_template": "Udio track direction for: {task}. Constraints: {constraints}. Describe genre blend, instruments, mood, tempo, and whether lyrics are needed.",
+    "usage_steps": [
+      "Create an account at udio.com and pick Manual or Prompt mode.",
+      "Generate a short starter section, then extend only takes you like.",
+      "Download and level volume in your video editor."
+    ],
+    "verification_note": "Official web application at udio.com."
+  },
+  {
+    "slug": "murf-ai",
+    "name": "Murf AI",
+    "vendor": "Murf",
+    "category": "AI Audio, Music & Voice",
+    "subcategory": "Business Voiceover Studio",
+    "secondary_categories": ["AI Presentations & Documents", "AI Marketing & Business"],
+    "tagline": "Studio-style AI voiceover platform built for business videos, slides, and e-learning.",
+    "description": "Browser voice studio combining professional narration voices, pitch/speed controls, timing alignment with slides, and team review features.",
+    "official_url": "https://murf.ai",
+    "developer_url": "https://murf.ai/api/docs",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free plan is mainly for testing with limited voice generation minutes and restricted downloads; paid plan required for production downloads.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Clear pitch, speed, pause, and emphasis controls",
+      "Easy pairing of narration with presentation slides and images",
+      "Built-in library of corporate and explainer voices"
+    ],
+    "best_for": ["e-learning narration", "presentation voiceovers", "product demos", "explainer ads"],
+    "keywords": ["audio", "voice", "voiceover", "murf", "narration", "e-learning", "presentation", "explainer", "corporate", "text-to-speech", "tts", "promo"],
+    "limitations": [
+      "Free tier restricts downloads—mostly suitable for previewing before upgrading",
+      "Less emotional range than ElevenLabs for dramatic storytelling"
+    ],
+    "prompt_template": "Murf AI narration script for: {task}. Constraints: {constraints}. Break into scene-aligned paragraphs with clear emphasis words and pause cues.",
+    "usage_steps": [
+      "Paste scene-by-scene narration inside Murf Studio at murf.ai.",
+      "Adjust speaking rate and pauses to match slide or video timing.",
+      "Confirm download allowance on your plan before finalizing."
+    ],
+    "verification_note": "Official web application at murf.ai."
+  },
+  {
+    "slug": "turboscribe",
+    "name": "TurboScribe",
+    "vendor": "TurboScribe",
+    "category": "AI Transcription & Translation",
+    "subcategory": "Fast Audio & Video Transcription",
+    "secondary_categories": ["AI Audio, Music & Voice"],
+    "tagline": "Whisper-powered web transcription app offering fast subtitles and transcripts in 98+ languages.",
+    "description": "Easy browser interface running Whisper speech recognition in the cloud—no Python setup needed—to transcribe lectures, podcasts, and interviews and export TXT/SRT/PDF.",
+    "official_url": "https://turboscribe.ai",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free tier includes up to 3 transcripts per day (up to 30 minutes each, lower queue priority). Verify current limits on turboscribe.ai.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Brings high-accuracy Whisper transcription to a simple web interface",
+      "Exports clean SRT/VTT subtitles, DOCX, PDF, and TXT",
+      "Supports built-in translation of transcripts into English and 98+ languages"
+    ],
+    "best_for": ["podcast transcription", "lecture notes", "YouTube subtitles", "interviews", "multilingual transcription"],
+    "keywords": ["transcribe", "transcription", "subtitle", "subtitles", "captions", "turboscribe", "audio", "podcast", "interview", "lecture", "recording", "mp3", "mp4", "srt", "translate", "speech to text"],
+    "limitations": [
+      "Daily cap and 30-minute per-file limit on free tier",
+      "Requires uploading audio to the cloud (not suitable for strict offline privacy)"
+    ],
+    "prompt_template": "Post-processing prompt after transcribing with TurboScribe: {task}. Constraints: {constraints}. Clean filler words, group by speaker/topic, and extract concise action items or key quotes.",
+    "usage_steps": [
+      "Upload your audio/video file at turboscribe.ai and select language + accuracy mode.",
+      "Review speaker labels and spot-check technical terms or proper nouns.",
+      "Export as SRT (subtitles) or TXT/DOCX to summarize in NotebookLM or Claude."
+    ],
+    "verification_note": "Official web application at turboscribe.ai."
+  },
+  {
+    "slug": "otter-ai",
+    "name": "Otter.ai",
+    "vendor": "Otter.ai",
+    "category": "AI Transcription & Translation",
+    "subcategory": "Meeting Notes & Live Transcription",
+    "secondary_categories": ["AI Automation & Productivity"],
+    "tagline": "AI meeting assistant for live transcription, speaker tracking, and automatic action items.",
+    "description": "Captures meetings, classes, and interviews with real-time transcripts, searchable summaries, and automatic key-takeaway lists across web and mobile.",
+    "official_url": "https://otter.ai",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Basic free plan includes limited monthly transcription minutes and per-conversation caps. Verify current allowances on otter.ai.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Real-time meeting notes with automatic summaries and action items",
+      "Easy mobile recording for lectures and in-person interviews",
+      "Integrates with popular calendar and video conferencing tools"
+    ],
+    "best_for": ["meeting minutes", "live lectures", "team call summaries", "interview notes"],
+    "keywords": ["transcribe", "transcription", "meeting", "notes", "otter", "zoom", "google meet", "lecture", "interview", "summary", "action items", "minutes", "audio"],
+    "limitations": [
+      "Strongest in English; fewer language options than TurboScribe or DeepL",
+      "Free tier strictly caps monthly minutes and file imports"
+    ],
+    "prompt_template": "Meeting follow-up structure for Otter.ai notes: {task}. Constraints: {constraints}. Extract key decisions, owners, deadlines, and open questions cleanly.",
+    "usage_steps": [
+      "Record live or upload audio at otter.ai.",
+      "Notify meeting participants before enabling recording bots.",
+      "Review AI-generated action items and names before sharing externally."
+    ],
+    "verification_note": "Official web application at otter.ai."
+  },
+  {
+    "slug": "deepl",
+    "name": "DeepL",
+    "vendor": "DeepL",
+    "category": "AI Transcription & Translation",
+    "subcategory": "High-Accuracy AI Translation",
+    "secondary_categories": ["AI Writing & Content"],
+    "tagline": "Nuanced AI translator and writing assistant supporting documents and natural phrasing.",
+    "description": "Widely trusted for natural, context-aware translations across text and full documents (DOCX/PDF/PPTX) alongside DeepL Write for tone polishing.",
+    "official_url": "https://www.deepl.com",
+    "developer_url": "https://developers.deepl.com/docs",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free web translator handles generous text snippets and limited document translations without mandatory signup.",
+    "requires_signup": false,
+    "runs_locally": false,
+    "strengths": [
+      "Exceptionally natural phrasing compared with literal machine translators",
+      "Translates full documents while preserving layout",
+      "Click-to-swap alternative phrasing right inside sentences"
+    ],
+    "best_for": ["document translation", "localization", "business emails", "multilingual research"],
+    "keywords": ["translate", "translation", "translator", "deepl", "language", "multilingual", "localize", "localization", "document", "pdf", "writing", "tone"],
+    "limitations": [
+      "Smaller language roster than Google Translate for some regional dialects",
+      "Free document translations are non-editable and capped monthly"
+    ],
+    "prompt_template": "Translation & tone checklist for DeepL: {task}. Constraints: {constraints}. Confirm source/target language, formal vs. casual register, and glossary terms that must remain unchanged.",
+    "usage_steps": [
+      "Paste text or drop a document at deepl.com.",
+      "Click individual translated phrases to pick more natural alternatives.",
+      "Review technical jargon or cultural idioms manually before publishing."
+    ],
+    "verification_note": "Official web application at deepl.com."
+  },
+  {
+    "slug": "whisper",
+    "name": "OpenAI Whisper",
+    "vendor": "OpenAI (Open Source)",
+    "category": "AI Transcription & Translation",
+    "subcategory": "Open-Source Offline Speech Model",
+    "secondary_categories": ["Local AI & Privacy"],
+    "tagline": "Open-source speech-to-text model for offline local transcription and subtitles.",
+    "description": "MIT-licensed speech recognition model released by OpenAI. Has no official hosted consumer web interface—best for developers or privacy-conscious users installing locally via Python.",
+    "official_url": "https://openai.com/research/whisper",
+    "developer_url": "https://github.com/openai/whisper",
+    "has_web_interface": false,
+    "pricing_model": "Free & Open Source",
+    "has_free_tier": true,
+    "free_tier_note": "Free and open-source (MIT license) to run locally. Requires Python setup and local CPU/GPU hardware; no hosted web UI.",
+    "requires_signup": false,
+    "runs_locally": true,
+    "strengths": [
+      "Zero per-minute transcription cost once installed locally",
+      "Works 100% offline for sensitive or confidential recordings",
+      "High multilingual accuracy with SRT/VTT/TXT export"
+    ],
+    "best_for": ["offline transcription", "private recordings", "local subtitles", "developer pipelines"],
+    "keywords": ["transcribe", "transcription", "offline", "local", "private", "privacy", "whisper", "speech", "audio", "subtitles", "srt", "open source", "opensource", "recording", "cli", "podcast"],
+    "limitations": [
+      "No official hosted web interface—requires local command-line/Python setup (use TurboScribe for a browser app)",
+      "Processing speed depends heavily on local CPU or NVIDIA GPU"
+    ],
+    "prompt_template": "Local Whisper workflow for: {task}. Constraints: {constraints}. Suggest the lightest accurate model (tiny/base/small), output format (.txt/.srt), and post-cleanup steps.",
+    "usage_steps": [
+      "Use TurboScribe if you prefer a browser app with zero installation.",
+      "For offline use, follow installation instructions via the linked developer repository.",
+      "Run a small model first (tiny/base) on laptop CPUs, then clean up speaker names."
+    ],
+    "verification_note": "Official product/research page at openai.com/research/whisper. No hosted consumer web app; developer repo linked separately."
+  }
+]

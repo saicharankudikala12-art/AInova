@@ -1,0 +1,326 @@
+[
+  {
+    "slug": "zapier",
+    "name": "Zapier",
+    "vendor": "Zapier",
+    "category": "AI Automation & Productivity",
+    "subcategory": "No-Code App Automation",
+    "secondary_categories": ["AI Marketing & Business"],
+    "tagline": "No-code automation hub connecting 7,000+ apps with AI workflow steps and triggers.",
+    "description": "Automates repetitive tasks between Gmail, Slack, Google Sheets, Notion, CRMs, and AI tools without writing code—ideal for small business operations and solo founders.",
+    "official_url": "https://zapier.com",
+    "developer_url": "https://docs.zapier.com",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free plan covers simple 2-step Zaps with limited monthly tasks. Multi-step workflows require paid plans.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Largest catalog of plug-and-play app integrations",
+      "Fastest setup for non-technical users",
+      "Built-in AI formatter/classifier steps inside workflows"
+    ],
+    "best_for": ["email automation", "lead routing", "Slack notifications", "small business workflows"],
+    "keywords": ["automation", "automate", "productivity", "zapier", "workflow", "email", "slack", "sheets", "crm", "no-code", "integration", "trigger", "business", "tasks"],
+    "limitations": [
+      "Free tier allows only 2-step Zaps and low task volume",
+      "Task-based pricing grows quickly at high automation scale"
+    ],
+    "prompt_template": "Zapier automation blueprint for: {task}. Constraints: {constraints}. Define Trigger app + event, filter rules, Action steps, error fallback, and test checklist.",
+    "usage_steps": [
+      "Sketch your trigger → action flow clearly before opening zapier.com.",
+      "Test each step with sample data so duplicate emails or rows never fire.",
+      "Compare Make or n8n if you need multi-step branching on a ₹0 budget."
+    ],
+    "verification_note": "Official web application at zapier.com."
+  },
+  {
+    "slug": "make",
+    "name": "Make",
+    "vendor": "Make (Celonis)",
+    "category": "AI Automation & Productivity",
+    "subcategory": "Visual Workflow Automation",
+    "secondary_categories": ["AI Marketing & Business"],
+    "tagline": "Visual drag-and-drop automation builder for multi-step workflows, routers, and APIs.",
+    "description": "Flexible alternative to Zapier allowing branching logic, loops, HTTP requests, and multi-app AI pipelines on a clean visual canvas.",
+    "official_url": "https://www.make.com",
+    "developer_url": "https://www.make.com/en/help",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free plan includes generous monthly operations and multi-step visual scenarios (with a cap on active scenarios).",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "More flexible branching, error handling, and multi-step logic on the free tier",
+      "Visual canvas makes complex workflows easy to debug",
+      "Direct HTTP/JSON modules for connecting custom APIs"
+    ],
+    "best_for": ["multi-step automation", "content pipelines", "CRM sync", "budget-friendly workflows"],
+    "keywords": ["automation", "automate", "productivity", "make", "integromat", "workflow", "visual", "api", "webhook", "slack", "email", "sheets", "no-code", "pipeline"],
+    "limitations": [
+      "Steeper initial learning curve than Zapier for simple 2-step flows",
+      "Free tier limits number of concurrently active scenarios"
+    ],
+    "prompt_template": "Make.com scenario design for: {task}. Constraints: {constraints}. Detail trigger module, routers/filters, data transformations, and error-handling branches.",
+    "usage_steps": [
+      "Create a free account at make.com and build one scenario step by step.",
+      "Use 'Run once' with test payloads before scheduling automatically.",
+      "Monitor operation count so heavy loops don't exhaust free credits."
+    ],
+    "verification_note": "Official web application at make.com."
+  },
+  {
+    "slug": "n8n",
+    "name": "n8n",
+    "vendor": "n8n",
+    "category": "AI Automation & Productivity",
+    "subcategory": "Open-Source AI Agent & Workflow Automation",
+    "secondary_categories": ["AI Coding & Development", "Local AI & Privacy"],
+    "tagline": "Fair-code workflow automation and AI agent builder you can self-host free locally.",
+    "description": "Developer-friendly node automation platform supporting custom JS/Python, webhooks, LangChain-style AI nodes, and Ollama integration with zero per-task cloud fees when self-hosted.",
+    "official_url": "https://n8n.io",
+    "developer_url": "https://docs.n8n.io",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Self-hosted Community Edition is free on your own machine/server; managed n8n Cloud is paid after trial.",
+    "requires_signup": false,
+    "runs_locally": true,
+    "strengths": [
+      "Self-host locally with unlimited workflow executions and zero subscription",
+      "Strong native AI agent, webhook, HTTP, and local Ollama nodes",
+      "Full control over sensitive business data"
+    ],
+    "best_for": ["AI agent workflows", "self-hosted automation", "developer pipelines", "privacy-first automation"],
+    "keywords": ["automation", "automate", "n8n", "workflow", "ai agent", "self-host", "local", "open source", "webhook", "ollama", "api", "productivity", "pipeline", "developer"],
+    "limitations": [
+      "Self-hosting requires basic Docker or Node.js knowledge",
+      "Managed n8n Cloud does not include a permanent free tier"
+    ],
+    "prompt_template": "n8n workflow architecture for: {task}. Constraints: {constraints}. List trigger node, processing/AI nodes, JSON schema mapping, retry handling, and local test plan.",
+    "usage_steps": [
+      "Explore templates at n8n.io or install the Community Edition locally.",
+      "Keep credentials strictly in n8n's encrypted credential vault.",
+      "Pin sample test data while debugging nodes before activating."
+    ],
+    "verification_note": "Official product site at n8n.io (supports both Cloud and free self-hosted web UI)."
+  },
+  {
+    "slug": "notion",
+    "name": "Notion",
+    "vendor": "Notion Labs",
+    "category": "AI Automation & Productivity",
+    "subcategory": "All-in-One Workspace & Knowledge Base",
+    "secondary_categories": ["AI Research & Knowledge", "AI Writing & Content"],
+    "tagline": "Flexible workspace for notes, docs, task boards, wikis, and AI-assisted planning.",
+    "description": "Combines documents, relational databases, project trackers, and built-in Notion AI helpers to organize personal studies, startup ops, and content calendars.",
+    "official_url": "https://www.notion.com",
+    "developer_url": "https://developers.notion.com",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Core workspace is free for individuals with generous pages; full Notion AI add-on requires a paid plan after trial uses.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Unified hub for notes, roadmaps, databases, and content calendars",
+      "Massive library of free student, founder, and project templates",
+      "Easy sharing via clean public web pages"
+    ],
+    "best_for": ["project management", "knowledge base", "content calendars", "study organizers"],
+    "keywords": ["productivity", "notion", "notes", "workspace", "wiki", "database", "planner", "calendar", "project", "tasks", "organization", "knowledge", "kanban", "content calendar"],
+    "limitations": [
+      "Unlimited Notion AI usage is a paid feature beyond limited trial prompts",
+      "Over-building complex databases can slow simple note-taking"
+    ],
+    "prompt_template": "Notion workspace structure for: {task}. Constraints: {constraints}. Define minimal databases, key properties, views (board/table/calendar), and a weekly review checklist.",
+    "usage_steps": [
+      "Start from one simple template at notion.so instead of building complex systems day one.",
+      "Keep database properties lean so updates stay effortless.",
+      "Use Notion AI sparingly on free trial—or pair with free chat assistants."
+    ],
+    "verification_note": "Official web application at notion.so."
+  },
+  {
+    "slug": "adcreative-ai",
+    "name": "AdCreative.ai",
+    "vendor": "AdCreative.ai",
+    "category": "AI Marketing & Business",
+    "subcategory": "Ad Creative & Banner Generation",
+    "secondary_categories": ["AI Image Generation & Editing"],
+    "tagline": "AI ad generator focused on conversion-oriented banners, social ads, and ad copy.",
+    "description": "Tailored for small businesses and marketers needing rapid variations of branded ad creatives, product showcase images, and scoring hints for campaigns.",
+    "official_url": "https://www.adcreative.ai",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Paid",
+    "has_free_tier": false,
+    "free_tier_note": "Paid subscription after a short trial (verify cancellation terms carefully on adcreative.ai before signing up).",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Generates sized ad variations for Instagram, Facebook, LinkedIn, and display fast",
+      "Applies brand logo and colors consistently across batches",
+      "Pairs visuals with headline and CTA suggestions"
+    ],
+    "best_for": ["paid social ads", "e-commerce promos", "banner A/B testing", "campaign launches"],
+    "keywords": ["marketing", "ad", "ads", "adcreative", "banner", "social ad", "business", "small business", "ecommerce", "promo", "campaign", "facebook", "instagram", "conversion"],
+    "limitations": [
+      "No permanent free tier—Canva + Ideogram are better ₹0 alternatives",
+      "Predictive creative scores are directional estimates, not guaranteed ROAS"
+    ],
+    "prompt_template": "Paid ad creative brief for AdCreative.ai: {task}. Constraints: {constraints}. Specify target audience, single offer/hook, ad placement sizes, brand colors, and measurable CTA.",
+    "usage_steps": [
+      "Check current trial and billing terms on adcreative.ai before committing.",
+      "Upload clean product photos and verified brand colors.",
+      "A/B test 2–3 distinct hooks with real audience data."
+    ],
+    "verification_note": "Official web application at adcreative.ai (paid product)."
+  },
+  {
+    "slug": "hubspot",
+    "name": "HubSpot",
+    "vendor": "HubSpot",
+    "category": "AI Marketing & Business",
+    "subcategory": "CRM, Email & Marketing Suite",
+    "secondary_categories": ["AI Automation & Productivity", "AI Writing & Content"],
+    "tagline": "Business CRM and marketing platform with free contact tracking and AI content assistants.",
+    "description": "Helps small businesses organize leads, manage email newsletters, build basic landing pages, and draft customer outreach inside one connected platform.",
+    "official_url": "https://www.hubspot.com",
+    "developer_url": "https://developers.hubspot.com",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Generous free CRM with contact management, forms, and limited email sends (with HubSpot branding). Advanced automation is paid.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Solid free CRM foundation for startups and small businesses",
+      "Built-in Breeze AI writing help for emails, subjects, and blog outlines",
+      "Unified view of contacts, deals, forms, and email campaigns"
+    ],
+    "best_for": ["small business CRM", "lead tracking", "email marketing", "sales pipeline"],
+    "keywords": ["marketing", "business", "small business", "crm", "hubspot", "leads", "sales", "email", "newsletter", "landing page", "customers", "outreach", "growth"],
+    "limitations": [
+      "Paid tiers scale steeply as contact lists and automation needs grow",
+      "Full feature set can feel heavy if you only need simple email lists"
+    ],
+    "prompt_template": "CRM & launch marketing plan for HubSpot: {task}. Constraints: {constraints}. Define target lead segment, capture form fields, 3-email welcome sequence, and follow-up stage.",
+    "usage_steps": [
+      "Start with free CRM tools at hubspot.com before touching paid tiers.",
+      "Keep pipeline stages minimal (Lead → Contacted → Proposal → Won).",
+      "Personalize automated email sequences with real customer value."
+    ],
+    "verification_note": "Official web application at hubspot.com."
+  },
+  {
+    "slug": "mailchimp",
+    "name": "Mailchimp",
+    "vendor": "Intuit Mailchimp",
+    "category": "AI Marketing & Business",
+    "subcategory": "Email Marketing & Newsletters",
+    "secondary_categories": ["AI Writing & Content"],
+    "tagline": "Email marketing studio with drag-and-drop newsletters, signup forms, and AI copy helpers.",
+    "description": "Widely used by creators and small businesses to grow subscriber lists, send promotional campaigns, test subject lines, and track open/click performance.",
+    "official_url": "https://mailchimp.com",
+    "developer_url": "https://mailchimp.com/developer/",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free plan supports small starter audiences with monthly email caps and Mailchimp branding.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Easy visual newsletter editor and pre-built promo templates",
+      "Built-in subject line and email copy optimization",
+      "Clear open-rate and click-through analytics"
+    ],
+    "best_for": ["email newsletters", "small business promos", "product launch emails", "audience building"],
+    "keywords": ["marketing", "email", "newsletter", "mailchimp", "business", "small business", "promo", "campaign", "launch", "subscribers", "automation"],
+    "limitations": [
+      "Free tier contact limit is modest and carries branding footer",
+      "Multi-step customer journeys require paid upgrades"
+    ],
+    "prompt_template": "Email campaign brief for Mailchimp: {task}. Constraints: {constraints}. Write 3 subject lines, concise preview text, mobile-friendly body copy, and one clear CTA.",
+    "usage_steps": [
+      "Set up a signup form and clean welcome email at mailchimp.com.",
+      "Send a test email to your own phone first to check formatting.",
+      "Review click rates rather than open rates alone."
+    ],
+    "verification_note": "Official web application at mailchimp.com."
+  },
+  {
+    "slug": "ollama",
+    "name": "Ollama",
+    "vendor": "Ollama",
+    "category": "AI Chatbots & Assistants",
+    "subcategory": "Local Open-Weight Model Runner",
+    "secondary_categories": ["AI Coding & Development", "Local AI & Privacy"],
+    "tagline": "Run open-weight AI models locally on your own computer—offline, private, and ₹0 API cost.",
+    "description": "Free, open-source runtime allowing developers and privacy-conscious users to download and chat with compact language models locally without cloud bills or API keys.",
+    "official_url": "https://ollama.com",
+    "developer_url": "https://github.com/ollama/ollama",
+    "has_web_interface": false,
+    "pricing_model": "Free & Open Source",
+    "has_free_tier": true,
+    "free_tier_note": "Free and open-source to run locally. Only requires existing computer hardware (RAM/GPU/disk).",
+    "requires_signup": false,
+    "runs_locally": true,
+    "strengths": [
+      "Zero API fees, rate limits, or mandatory cloud accounts",
+      "Keeps private drafts and confidential notes strictly on your machine",
+      "Simple local API pairs cleanly with Aider, n8n, and custom apps"
+    ],
+    "best_for": ["offline AI chat", "privacy-sensitive tasks", "local coding helper", "zero-cost experimentation"],
+    "keywords": ["local", "offline", "private", "privacy", "ollama", "llama", "open source", "opensource", "no api", "self-host", "free", "confidential", "chatbot", "coding"],
+    "limitations": [
+      "Desktop/CLI installation required—no hosted browser chat app",
+      "Response speed and model quality depend heavily on laptop RAM/GPU"
+    ],
+    "prompt_template": "Local model prompt optimized for Ollama: {task}. Constraints: {constraints}. Respond concisely, step by step, and avoid unnecessary filler.",
+    "usage_steps": [
+      "Check available RAM/GPU before picking a model size (e.g., 3B–8B for typical laptops).",
+      "Download Ollama from ollama.com and pull one compact model.",
+      "Run locally offline or connect to Aider/n8n for local workflows."
+    ],
+    "verification_note": "Official product website at ollama.com (desktop/CLI local runtime)."
+  },
+  {
+    "slug": "hugging-face",
+    "name": "Hugging Face",
+    "vendor": "Hugging Face",
+    "category": "AI Research & Knowledge",
+    "subcategory": "Open Models, Datasets & Demos",
+    "secondary_categories": ["AI Coding & Development", "Local AI & Privacy"],
+    "tagline": "Open platform hosting thousands of AI models, datasets, and free interactive web demos.",
+    "description": "Central community hub for exploring open-source text, image, audio, and video models—plus trying public browser Spaces without local hardware.",
+    "official_url": "https://huggingface.co",
+    "developer_url": "https://huggingface.co/docs",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Browsing models/datasets and trying public Spaces is free with community GPU queue limits.",
+    "requires_signup": false,
+    "runs_locally": false,
+    "strengths": [
+      "Vast open-source directory across text, vision, audio, and 3D tasks",
+      "Try live model demos directly in browser Spaces",
+      "Transparent model cards detailing licenses and limitations"
+    ],
+    "best_for": ["open-source AI discovery", "testing model demos", "datasets", "ML learning"],
+    "keywords": ["open source", "opensource", "huggingface", "hugging face", "model", "models", "dataset", "datasets", "demo", "spaces", "machine learning", "ml", "research", "free"],
+    "limitations": [
+      "Public Spaces can queue slowly or sleep when idle",
+      "Always inspect individual model licenses before commercial use"
+    ],
+    "prompt_template": "Open-source model evaluation checklist for Hugging Face: {task}. Constraints: {constraints}. Compare candidates by task fit, license, hardware needs, and known caveats.",
+    "usage_steps": [
+      "Browse huggingface.co/spaces to test live browser demos with zero setup.",
+      "Filter models by task and permissive license for commercial projects.",
+      "Read model cards carefully for RAM/VRAM requirements and limitations."
+    ],
+    "verification_note": "Official web platform at huggingface.co."
+  }
+]

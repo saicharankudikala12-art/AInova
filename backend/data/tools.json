@@ -1,0 +1,4481 @@
+[
+  {
+    "slug": "elevenlabs",
+    "name": "ElevenLabs",
+    "vendor": "ElevenLabs",
+    "category": "AI Audio, Music & Voice",
+    "subcategory": "Voiceover & Speech Synthesis",
+    "secondary_categories": [
+      "AI Marketing & Business",
+      "AI Video Generation & Editing"
+    ],
+    "tagline": "Natural, expressive AI voice generator for narration, promos, podcasts, and sound effects.",
+    "description": "Studio-quality text-to-speech platform producing lifelike human narration across dozens of languages, ideal for business promo videos, explainers, and audiobooks.",
+    "official_url": "https://elevenlabs.io",
+    "developer_url": "https://elevenlabs.io/docs",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free tier offers limited monthly characters for non-commercial use with attribution. Commercial licensing requires a paid plan.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Remarkably natural pacing, emotion, and pronunciation",
+      "Supports dozens of languages and voice styles",
+      "Includes AI sound effects generation alongside speech"
+    ],
+    "best_for": [
+      "promo video voiceovers",
+      "narrations",
+      "explainer videos",
+      "audiobooks",
+      "sound effects"
+    ],
+    "keywords": [
+      "audio",
+      "voice",
+      "voiceover",
+      "narration",
+      "tts",
+      "text-to-speech",
+      "elevenlabs",
+      "promo",
+      "promotional",
+      "video",
+      "commercial",
+      "speech",
+      "podcast",
+      "sound effects",
+      "dubbing"
+    ],
+    "limitations": [
+      "Free tier is non-commercial and requires attribution",
+      "Character quota resets monthly and drains quickly on long scripts"
+    ],
+    "prompt_template": "Prepare a voiceover script formatted for ElevenLabs: {task}. Constraints: {constraints}. Use natural punctuation, brief pauses, clear pronunciation hints, and a 30–60s target duration.",
+    "usage_steps": [
+      "Tighten your script before generating so you conserve free characters.",
+      "Select a voice matching your brand tone at elevenlabs.io.",
+      "Export MP3 and sync with video visuals in CapCut or Descript."
+    ],
+    "verification_note": "Official web application at elevenlabs.io."
+  },
+  {
+    "slug": "suno",
+    "name": "Suno",
+    "vendor": "Suno",
+    "category": "AI Audio, Music & Voice",
+    "subcategory": "AI Music Generation",
+    "secondary_categories": [
+      "AI Video Generation & Editing",
+      "AI Marketing & Business"
+    ],
+    "tagline": "Create original songs, background music, and jingles from simple text prompts.",
+    "description": "Browser-based AI music studio generating full tracks with instruments, melodies, and vocals—great for video soundtracks, brand jingles, and creative demos.",
+    "official_url": "https://suno.com",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free plan provides daily renewing credits for non-commercial tracks. Commercial ownership requires a paid plan.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Produces cohesive full songs and instrumental loops in under a minute",
+      "Supports custom lyrics or instrumental-only background tracks",
+      "Simple style tags make mood matching effortless"
+    ],
+    "best_for": [
+      "background music",
+      "jingles",
+      "songwriting demos",
+      "video soundtracks"
+    ],
+    "keywords": [
+      "audio",
+      "music",
+      "song",
+      "jingle",
+      "soundtrack",
+      "suno",
+      "instrumental",
+      "background music",
+      "beat",
+      "lyrics",
+      "video",
+      "promo",
+      "podcast intro"
+    ],
+    "limitations": [
+      "Free-tier tracks are strictly non-commercial (check licensing before ads/YouTube monetization)",
+      "Limited stem-level control compared with a full DAW"
+    ],
+    "prompt_template": "Suno music prompt for: {task}. Constraints: {constraints}. Specify genre, mood, tempo (BPM), lead instruments, instrumental vs. vocal, and energy arc.",
+    "usage_steps": [
+      "Sign in at suno.com and toggle Instrumental if making background music.",
+      "Enter concise style descriptors (e.g., upbeat acoustic corporate, warm synth).",
+      "Confirm license rights on your plan before using in commercial promos."
+    ],
+    "verification_note": "Official web application at suno.com."
+  },
+  {
+    "slug": "udio",
+    "name": "Udio",
+    "vendor": "Udio",
+    "category": "AI Audio, Music & Voice",
+    "subcategory": "AI Music & Soundtracks",
+    "secondary_categories": [],
+    "tagline": "Expressive AI music creator for building custom songs, intros, and atmospheric scores.",
+    "description": "Web platform letting creators compose, extend, and remix musical ideas across genres with high audio fidelity and section-by-section control.",
+    "official_url": "https://www.udio.com",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Offers limited free monthly/daily generation credits with non-commercial terms; verify current plan details on udio.com.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "High audio clarity and genre versatility",
+      "Extend and remix clips section by section",
+      "Useful for podcast intros, ambient loops, and creative demos"
+    ],
+    "best_for": [
+      "music composition",
+      "podcast intros",
+      "ambient scores",
+      "remixes"
+    ],
+    "keywords": [
+      "audio",
+      "music",
+      "udio",
+      "song",
+      "soundtrack",
+      "ambient",
+      "intro",
+      "compose",
+      "remix",
+      "instrumental"
+    ],
+    "limitations": [
+      "Verify commercial rights before distributing or monetizing generated tracks",
+      "Output edits are slower than simple template audio libraries"
+    ],
+    "prompt_template": "Udio track direction for: {task}. Constraints: {constraints}. Describe genre blend, instruments, mood, tempo, and whether lyrics are needed.",
+    "usage_steps": [
+      "Create an account at udio.com and pick Manual or Prompt mode.",
+      "Generate a short starter section, then extend only takes you like.",
+      "Download and level volume in your video editor."
+    ],
+    "verification_note": "Official web application at udio.com."
+  },
+  {
+    "slug": "murf-ai",
+    "name": "Murf AI",
+    "vendor": "Murf",
+    "category": "AI Audio, Music & Voice",
+    "subcategory": "Business Voiceover Studio",
+    "secondary_categories": [
+      "AI Presentations & Documents",
+      "AI Marketing & Business"
+    ],
+    "tagline": "Studio-style AI voiceover platform built for business videos, slides, and e-learning.",
+    "description": "Browser voice studio combining professional narration voices, pitch/speed controls, timing alignment with slides, and team review features.",
+    "official_url": "https://murf.ai",
+    "developer_url": "https://murf.ai/api/docs",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free plan is mainly for testing with limited voice generation minutes and restricted downloads; paid plan required for production downloads.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Clear pitch, speed, pause, and emphasis controls",
+      "Easy pairing of narration with presentation slides and images",
+      "Built-in library of corporate and explainer voices"
+    ],
+    "best_for": [
+      "e-learning narration",
+      "presentation voiceovers",
+      "product demos",
+      "explainer ads"
+    ],
+    "keywords": [
+      "audio",
+      "voice",
+      "voiceover",
+      "murf",
+      "narration",
+      "e-learning",
+      "presentation",
+      "explainer",
+      "corporate",
+      "text-to-speech",
+      "tts",
+      "promo"
+    ],
+    "limitations": [
+      "Free tier restricts downloads—mostly suitable for previewing before upgrading",
+      "Less emotional range than ElevenLabs for dramatic storytelling"
+    ],
+    "prompt_template": "Murf AI narration script for: {task}. Constraints: {constraints}. Break into scene-aligned paragraphs with clear emphasis words and pause cues.",
+    "usage_steps": [
+      "Paste scene-by-scene narration inside Murf Studio at murf.ai.",
+      "Adjust speaking rate and pauses to match slide or video timing.",
+      "Confirm download allowance on your plan before finalizing."
+    ],
+    "verification_note": "Official web application at murf.ai."
+  },
+  {
+    "slug": "turboscribe",
+    "name": "TurboScribe",
+    "vendor": "TurboScribe",
+    "category": "AI Transcription & Translation",
+    "subcategory": "Fast Audio & Video Transcription",
+    "secondary_categories": [
+      "AI Audio, Music & Voice"
+    ],
+    "tagline": "Whisper-powered web transcription app offering fast subtitles and transcripts in 98+ languages.",
+    "description": "Easy browser interface running Whisper speech recognition in the cloud—no Python setup needed—to transcribe lectures, podcasts, and interviews and export TXT/SRT/PDF.",
+    "official_url": "https://turboscribe.ai",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free tier includes up to 3 transcripts per day (up to 30 minutes each, lower queue priority). Verify current limits on turboscribe.ai.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Brings high-accuracy Whisper transcription to a simple web interface",
+      "Exports clean SRT/VTT subtitles, DOCX, PDF, and TXT",
+      "Supports built-in translation of transcripts into English and 98+ languages"
+    ],
+    "best_for": [
+      "podcast transcription",
+      "lecture notes",
+      "YouTube subtitles",
+      "interviews",
+      "multilingual transcription"
+    ],
+    "keywords": [
+      "transcribe",
+      "transcription",
+      "subtitle",
+      "subtitles",
+      "captions",
+      "turboscribe",
+      "audio",
+      "podcast",
+      "interview",
+      "lecture",
+      "recording",
+      "mp3",
+      "mp4",
+      "srt",
+      "translate",
+      "speech to text"
+    ],
+    "limitations": [
+      "Daily cap and 30-minute per-file limit on free tier",
+      "Requires uploading audio to the cloud (not suitable for strict offline privacy)"
+    ],
+    "prompt_template": "Post-processing prompt after transcribing with TurboScribe: {task}. Constraints: {constraints}. Clean filler words, group by speaker/topic, and extract concise action items or key quotes.",
+    "usage_steps": [
+      "Upload your audio/video file at turboscribe.ai and select language + accuracy mode.",
+      "Review speaker labels and spot-check technical terms or proper nouns.",
+      "Export as SRT (subtitles) or TXT/DOCX to summarize in NotebookLM or Claude."
+    ],
+    "verification_note": "Official web application at turboscribe.ai."
+  },
+  {
+    "slug": "otter-ai",
+    "name": "Otter.ai",
+    "vendor": "Otter.ai",
+    "category": "AI Transcription & Translation",
+    "subcategory": "Meeting Notes & Live Transcription",
+    "secondary_categories": [
+      "AI Automation & Productivity"
+    ],
+    "tagline": "AI meeting assistant for live transcription, speaker tracking, and automatic action items.",
+    "description": "Captures meetings, classes, and interviews with real-time transcripts, searchable summaries, and automatic key-takeaway lists across web and mobile.",
+    "official_url": "https://otter.ai",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Basic free plan includes limited monthly transcription minutes and per-conversation caps. Verify current allowances on otter.ai.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Real-time meeting notes with automatic summaries and action items",
+      "Easy mobile recording for lectures and in-person interviews",
+      "Integrates with popular calendar and video conferencing tools"
+    ],
+    "best_for": [
+      "meeting minutes",
+      "live lectures",
+      "team call summaries",
+      "interview notes"
+    ],
+    "keywords": [
+      "transcribe",
+      "transcription",
+      "meeting",
+      "notes",
+      "otter",
+      "zoom",
+      "google meet",
+      "lecture",
+      "interview",
+      "summary",
+      "action items",
+      "minutes",
+      "audio"
+    ],
+    "limitations": [
+      "Strongest in English; fewer language options than TurboScribe or DeepL",
+      "Free tier strictly caps monthly minutes and file imports"
+    ],
+    "prompt_template": "Meeting follow-up structure for Otter.ai notes: {task}. Constraints: {constraints}. Extract key decisions, owners, deadlines, and open questions cleanly.",
+    "usage_steps": [
+      "Record live or upload audio at otter.ai.",
+      "Notify meeting participants before enabling recording bots.",
+      "Review AI-generated action items and names before sharing externally."
+    ],
+    "verification_note": "Official web application at otter.ai."
+  },
+  {
+    "slug": "deepl",
+    "name": "DeepL",
+    "vendor": "DeepL",
+    "category": "AI Transcription & Translation",
+    "subcategory": "High-Accuracy AI Translation",
+    "secondary_categories": [
+      "AI Writing & Content"
+    ],
+    "tagline": "Nuanced AI translator and writing assistant supporting documents and natural phrasing.",
+    "description": "Widely trusted for natural, context-aware translations across text and full documents (DOCX/PDF/PPTX) alongside DeepL Write for tone polishing.",
+    "official_url": "https://www.deepl.com",
+    "developer_url": "https://developers.deepl.com/docs",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free web translator handles generous text snippets and limited document translations without mandatory signup.",
+    "requires_signup": false,
+    "runs_locally": false,
+    "strengths": [
+      "Exceptionally natural phrasing compared with literal machine translators",
+      "Translates full documents while preserving layout",
+      "Click-to-swap alternative phrasing right inside sentences"
+    ],
+    "best_for": [
+      "document translation",
+      "localization",
+      "business emails",
+      "multilingual research"
+    ],
+    "keywords": [
+      "translate",
+      "translation",
+      "translator",
+      "deepl",
+      "language",
+      "multilingual",
+      "localize",
+      "localization",
+      "document",
+      "pdf",
+      "writing",
+      "tone"
+    ],
+    "limitations": [
+      "Smaller language roster than Google Translate for some regional dialects",
+      "Free document translations are non-editable and capped monthly"
+    ],
+    "prompt_template": "Translation & tone checklist for DeepL: {task}. Constraints: {constraints}. Confirm source/target language, formal vs. casual register, and glossary terms that must remain unchanged.",
+    "usage_steps": [
+      "Paste text or drop a document at deepl.com.",
+      "Click individual translated phrases to pick more natural alternatives.",
+      "Review technical jargon or cultural idioms manually before publishing."
+    ],
+    "verification_note": "Official web application at deepl.com."
+  },
+  {
+    "slug": "whisper",
+    "name": "OpenAI Whisper",
+    "vendor": "OpenAI (Open Source)",
+    "category": "AI Transcription & Translation",
+    "subcategory": "Open-Source Offline Speech Model",
+    "secondary_categories": [
+      "Local AI & Privacy"
+    ],
+    "tagline": "Open-source speech-to-text model for offline local transcription and subtitles.",
+    "description": "MIT-licensed speech recognition model released by OpenAI. Has no official hosted consumer web interface—best for developers or privacy-conscious users installing locally via Python.",
+    "official_url": "https://openai.com/research/whisper",
+    "developer_url": "https://github.com/openai/whisper",
+    "has_web_interface": false,
+    "pricing_model": "Free & Open Source",
+    "has_free_tier": true,
+    "free_tier_note": "Free and open-source (MIT license) to run locally. Requires Python setup and local CPU/GPU hardware; no hosted web UI.",
+    "requires_signup": false,
+    "runs_locally": true,
+    "strengths": [
+      "Zero per-minute transcription cost once installed locally",
+      "Works 100% offline for sensitive or confidential recordings",
+      "High multilingual accuracy with SRT/VTT/TXT export"
+    ],
+    "best_for": [
+      "offline transcription",
+      "private recordings",
+      "local subtitles",
+      "developer pipelines"
+    ],
+    "keywords": [
+      "transcribe",
+      "transcription",
+      "offline",
+      "local",
+      "private",
+      "privacy",
+      "whisper",
+      "speech",
+      "audio",
+      "subtitles",
+      "srt",
+      "open source",
+      "opensource",
+      "recording",
+      "cli",
+      "podcast"
+    ],
+    "limitations": [
+      "No official hosted web interface—requires local command-line/Python setup (use TurboScribe for a browser app)",
+      "Processing speed depends heavily on local CPU or NVIDIA GPU"
+    ],
+    "prompt_template": "Local Whisper workflow for: {task}. Constraints: {constraints}. Suggest the lightest accurate model (tiny/base/small), output format (.txt/.srt), and post-cleanup steps.",
+    "usage_steps": [
+      "Use TurboScribe if you prefer a browser app with zero installation.",
+      "For offline use, follow installation instructions via the linked developer repository.",
+      "Run a small model first (tiny/base) on laptop CPUs, then clean up speaker names."
+    ],
+    "verification_note": "Official product/research page at openai.com/research/whisper. No hosted consumer web app; developer repo linked separately."
+  },
+  {
+    "slug": "zapier",
+    "name": "Zapier",
+    "vendor": "Zapier",
+    "category": "AI Automation & Productivity",
+    "subcategory": "No-Code App Automation",
+    "secondary_categories": [
+      "AI Marketing & Business"
+    ],
+    "tagline": "No-code automation hub connecting 7,000+ apps with AI workflow steps and triggers.",
+    "description": "Automates repetitive tasks between Gmail, Slack, Google Sheets, Notion, CRMs, and AI tools without writing code—ideal for small business operations and solo founders.",
+    "official_url": "https://zapier.com",
+    "developer_url": "https://docs.zapier.com",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free plan covers simple 2-step Zaps with limited monthly tasks. Multi-step workflows require paid plans.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Largest catalog of plug-and-play app integrations",
+      "Fastest setup for non-technical users",
+      "Built-in AI formatter/classifier steps inside workflows"
+    ],
+    "best_for": [
+      "email automation",
+      "lead routing",
+      "Slack notifications",
+      "small business workflows"
+    ],
+    "keywords": [
+      "automation",
+      "automate",
+      "productivity",
+      "zapier",
+      "workflow",
+      "email",
+      "slack",
+      "sheets",
+      "crm",
+      "no-code",
+      "integration",
+      "trigger",
+      "business",
+      "tasks"
+    ],
+    "limitations": [
+      "Free tier allows only 2-step Zaps and low task volume",
+      "Task-based pricing grows quickly at high automation scale"
+    ],
+    "prompt_template": "Zapier automation blueprint for: {task}. Constraints: {constraints}. Define Trigger app + event, filter rules, Action steps, error fallback, and test checklist.",
+    "usage_steps": [
+      "Sketch your trigger → action flow clearly before opening zapier.com.",
+      "Test each step with sample data so duplicate emails or rows never fire.",
+      "Compare Make or n8n if you need multi-step branching on a ₹0 budget."
+    ],
+    "verification_note": "Official web application at zapier.com."
+  },
+  {
+    "slug": "make",
+    "name": "Make",
+    "vendor": "Make (Celonis)",
+    "category": "AI Automation & Productivity",
+    "subcategory": "Visual Workflow Automation",
+    "secondary_categories": [
+      "AI Marketing & Business"
+    ],
+    "tagline": "Visual drag-and-drop automation builder for multi-step workflows, routers, and APIs.",
+    "description": "Flexible alternative to Zapier allowing branching logic, loops, HTTP requests, and multi-app AI pipelines on a clean visual canvas.",
+    "official_url": "https://www.make.com",
+    "developer_url": "https://www.make.com/en/help",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free plan includes generous monthly operations and multi-step visual scenarios (with a cap on active scenarios).",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "More flexible branching, error handling, and multi-step logic on the free tier",
+      "Visual canvas makes complex workflows easy to debug",
+      "Direct HTTP/JSON modules for connecting custom APIs"
+    ],
+    "best_for": [
+      "multi-step automation",
+      "content pipelines",
+      "CRM sync",
+      "budget-friendly workflows"
+    ],
+    "keywords": [
+      "automation",
+      "automate",
+      "productivity",
+      "make",
+      "integromat",
+      "workflow",
+      "visual",
+      "api",
+      "webhook",
+      "slack",
+      "email",
+      "sheets",
+      "no-code",
+      "pipeline"
+    ],
+    "limitations": [
+      "Steeper initial learning curve than Zapier for simple 2-step flows",
+      "Free tier limits number of concurrently active scenarios"
+    ],
+    "prompt_template": "Make.com scenario design for: {task}. Constraints: {constraints}. Detail trigger module, routers/filters, data transformations, and error-handling branches.",
+    "usage_steps": [
+      "Create a free account at make.com and build one scenario step by step.",
+      "Use 'Run once' with test payloads before scheduling automatically.",
+      "Monitor operation count so heavy loops don't exhaust free credits."
+    ],
+    "verification_note": "Official web application at make.com."
+  },
+  {
+    "slug": "n8n",
+    "name": "n8n",
+    "vendor": "n8n",
+    "category": "AI Automation & Productivity",
+    "subcategory": "Open-Source AI Agent & Workflow Automation",
+    "secondary_categories": [
+      "AI Coding & Development",
+      "Local AI & Privacy"
+    ],
+    "tagline": "Fair-code workflow automation and AI agent builder you can self-host free locally.",
+    "description": "Developer-friendly node automation platform supporting custom JS/Python, webhooks, LangChain-style AI nodes, and Ollama integration with zero per-task cloud fees when self-hosted.",
+    "official_url": "https://n8n.io",
+    "developer_url": "https://docs.n8n.io",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Self-hosted Community Edition is free on your own machine/server; managed n8n Cloud is paid after trial.",
+    "requires_signup": false,
+    "runs_locally": true,
+    "strengths": [
+      "Self-host locally with unlimited workflow executions and zero subscription",
+      "Strong native AI agent, webhook, HTTP, and local Ollama nodes",
+      "Full control over sensitive business data"
+    ],
+    "best_for": [
+      "AI agent workflows",
+      "self-hosted automation",
+      "developer pipelines",
+      "privacy-first automation"
+    ],
+    "keywords": [
+      "automation",
+      "automate",
+      "n8n",
+      "workflow",
+      "ai agent",
+      "self-host",
+      "local",
+      "open source",
+      "webhook",
+      "ollama",
+      "api",
+      "productivity",
+      "pipeline",
+      "developer"
+    ],
+    "limitations": [
+      "Self-hosting requires basic Docker or Node.js knowledge",
+      "Managed n8n Cloud does not include a permanent free tier"
+    ],
+    "prompt_template": "n8n workflow architecture for: {task}. Constraints: {constraints}. List trigger node, processing/AI nodes, JSON schema mapping, retry handling, and local test plan.",
+    "usage_steps": [
+      "Explore templates at n8n.io or install the Community Edition locally.",
+      "Keep credentials strictly in n8n's encrypted credential vault.",
+      "Pin sample test data while debugging nodes before activating."
+    ],
+    "verification_note": "Official product site at n8n.io (supports both Cloud and free self-hosted web UI)."
+  },
+  {
+    "slug": "notion",
+    "name": "Notion",
+    "vendor": "Notion Labs",
+    "category": "AI Automation & Productivity",
+    "subcategory": "All-in-One Workspace & Knowledge Base",
+    "secondary_categories": [
+      "AI Research & Knowledge",
+      "AI Writing & Content"
+    ],
+    "tagline": "Flexible workspace for notes, docs, task boards, wikis, and AI-assisted planning.",
+    "description": "Combines documents, relational databases, project trackers, and built-in Notion AI helpers to organize personal studies, startup ops, and content calendars.",
+    "official_url": "https://www.notion.com",
+    "developer_url": "https://developers.notion.com",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Core workspace is free for individuals with generous pages; full Notion AI add-on requires a paid plan after trial uses.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Unified hub for notes, roadmaps, databases, and content calendars",
+      "Massive library of free student, founder, and project templates",
+      "Easy sharing via clean public web pages"
+    ],
+    "best_for": [
+      "project management",
+      "knowledge base",
+      "content calendars",
+      "study organizers"
+    ],
+    "keywords": [
+      "productivity",
+      "notion",
+      "notes",
+      "workspace",
+      "wiki",
+      "database",
+      "planner",
+      "calendar",
+      "project",
+      "tasks",
+      "organization",
+      "knowledge",
+      "kanban",
+      "content calendar"
+    ],
+    "limitations": [
+      "Unlimited Notion AI usage is a paid feature beyond limited trial prompts",
+      "Over-building complex databases can slow simple note-taking"
+    ],
+    "prompt_template": "Notion workspace structure for: {task}. Constraints: {constraints}. Define minimal databases, key properties, views (board/table/calendar), and a weekly review checklist.",
+    "usage_steps": [
+      "Start from one simple template at notion.so instead of building complex systems day one.",
+      "Keep database properties lean so updates stay effortless.",
+      "Use Notion AI sparingly on free trial—or pair with free chat assistants."
+    ],
+    "verification_note": "Official web application at notion.so."
+  },
+  {
+    "slug": "adcreative-ai",
+    "name": "AdCreative.ai",
+    "vendor": "AdCreative.ai",
+    "category": "AI Marketing & Business",
+    "subcategory": "Ad Creative & Banner Generation",
+    "secondary_categories": [
+      "AI Image Generation & Editing"
+    ],
+    "tagline": "AI ad generator focused on conversion-oriented banners, social ads, and ad copy.",
+    "description": "Tailored for small businesses and marketers needing rapid variations of branded ad creatives, product showcase images, and scoring hints for campaigns.",
+    "official_url": "https://www.adcreative.ai",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Paid",
+    "has_free_tier": false,
+    "free_tier_note": "Paid subscription after a short trial (verify cancellation terms carefully on adcreative.ai before signing up).",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Generates sized ad variations for Instagram, Facebook, LinkedIn, and display fast",
+      "Applies brand logo and colors consistently across batches",
+      "Pairs visuals with headline and CTA suggestions"
+    ],
+    "best_for": [
+      "paid social ads",
+      "e-commerce promos",
+      "banner A/B testing",
+      "campaign launches"
+    ],
+    "keywords": [
+      "marketing",
+      "ad",
+      "ads",
+      "adcreative",
+      "banner",
+      "social ad",
+      "business",
+      "small business",
+      "ecommerce",
+      "promo",
+      "campaign",
+      "facebook",
+      "instagram",
+      "conversion"
+    ],
+    "limitations": [
+      "No permanent free tier—Canva + Ideogram are better ₹0 alternatives",
+      "Predictive creative scores are directional estimates, not guaranteed ROAS"
+    ],
+    "prompt_template": "Paid ad creative brief for AdCreative.ai: {task}. Constraints: {constraints}. Specify target audience, single offer/hook, ad placement sizes, brand colors, and measurable CTA.",
+    "usage_steps": [
+      "Check current trial and billing terms on adcreative.ai before committing.",
+      "Upload clean product photos and verified brand colors.",
+      "A/B test 2–3 distinct hooks with real audience data."
+    ],
+    "verification_note": "Official web application at adcreative.ai (paid product)."
+  },
+  {
+    "slug": "hubspot",
+    "name": "HubSpot",
+    "vendor": "HubSpot",
+    "category": "AI Marketing & Business",
+    "subcategory": "CRM, Email & Marketing Suite",
+    "secondary_categories": [
+      "AI Automation & Productivity",
+      "AI Writing & Content"
+    ],
+    "tagline": "Business CRM and marketing platform with free contact tracking and AI content assistants.",
+    "description": "Helps small businesses organize leads, manage email newsletters, build basic landing pages, and draft customer outreach inside one connected platform.",
+    "official_url": "https://www.hubspot.com",
+    "developer_url": "https://developers.hubspot.com",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Generous free CRM with contact management, forms, and limited email sends (with HubSpot branding). Advanced automation is paid.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Solid free CRM foundation for startups and small businesses",
+      "Built-in Breeze AI writing help for emails, subjects, and blog outlines",
+      "Unified view of contacts, deals, forms, and email campaigns"
+    ],
+    "best_for": [
+      "small business CRM",
+      "lead tracking",
+      "email marketing",
+      "sales pipeline"
+    ],
+    "keywords": [
+      "marketing",
+      "business",
+      "small business",
+      "crm",
+      "hubspot",
+      "leads",
+      "sales",
+      "email",
+      "newsletter",
+      "landing page",
+      "customers",
+      "outreach",
+      "growth"
+    ],
+    "limitations": [
+      "Paid tiers scale steeply as contact lists and automation needs grow",
+      "Full feature set can feel heavy if you only need simple email lists"
+    ],
+    "prompt_template": "CRM & launch marketing plan for HubSpot: {task}. Constraints: {constraints}. Define target lead segment, capture form fields, 3-email welcome sequence, and follow-up stage.",
+    "usage_steps": [
+      "Start with free CRM tools at hubspot.com before touching paid tiers.",
+      "Keep pipeline stages minimal (Lead → Contacted → Proposal → Won).",
+      "Personalize automated email sequences with real customer value."
+    ],
+    "verification_note": "Official web application at hubspot.com."
+  },
+  {
+    "slug": "mailchimp",
+    "name": "Mailchimp",
+    "vendor": "Intuit Mailchimp",
+    "category": "AI Marketing & Business",
+    "subcategory": "Email Marketing & Newsletters",
+    "secondary_categories": [
+      "AI Writing & Content"
+    ],
+    "tagline": "Email marketing studio with drag-and-drop newsletters, signup forms, and AI copy helpers.",
+    "description": "Widely used by creators and small businesses to grow subscriber lists, send promotional campaigns, test subject lines, and track open/click performance.",
+    "official_url": "https://mailchimp.com",
+    "developer_url": "https://mailchimp.com/developer/",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free plan supports small starter audiences with monthly email caps and Mailchimp branding.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Easy visual newsletter editor and pre-built promo templates",
+      "Built-in subject line and email copy optimization",
+      "Clear open-rate and click-through analytics"
+    ],
+    "best_for": [
+      "email newsletters",
+      "small business promos",
+      "product launch emails",
+      "audience building"
+    ],
+    "keywords": [
+      "marketing",
+      "email",
+      "newsletter",
+      "mailchimp",
+      "business",
+      "small business",
+      "promo",
+      "campaign",
+      "launch",
+      "subscribers",
+      "automation"
+    ],
+    "limitations": [
+      "Free tier contact limit is modest and carries branding footer",
+      "Multi-step customer journeys require paid upgrades"
+    ],
+    "prompt_template": "Email campaign brief for Mailchimp: {task}. Constraints: {constraints}. Write 3 subject lines, concise preview text, mobile-friendly body copy, and one clear CTA.",
+    "usage_steps": [
+      "Set up a signup form and clean welcome email at mailchimp.com.",
+      "Send a test email to your own phone first to check formatting.",
+      "Review click rates rather than open rates alone."
+    ],
+    "verification_note": "Official web application at mailchimp.com."
+  },
+  {
+    "slug": "ollama",
+    "name": "Ollama",
+    "vendor": "Ollama",
+    "category": "AI Chatbots & Assistants",
+    "subcategory": "Local Open-Weight Model Runner",
+    "secondary_categories": [
+      "AI Coding & Development",
+      "Local AI & Privacy"
+    ],
+    "tagline": "Run open-weight AI models locally on your own computer—offline, private, and ₹0 API cost.",
+    "description": "Free, open-source runtime allowing developers and privacy-conscious users to download and chat with compact language models locally without cloud bills or API keys.",
+    "official_url": "https://ollama.com",
+    "developer_url": "https://github.com/ollama/ollama",
+    "has_web_interface": false,
+    "pricing_model": "Free & Open Source",
+    "has_free_tier": true,
+    "free_tier_note": "Free and open-source to run locally. Only requires existing computer hardware (RAM/GPU/disk).",
+    "requires_signup": false,
+    "runs_locally": true,
+    "strengths": [
+      "Zero API fees, rate limits, or mandatory cloud accounts",
+      "Keeps private drafts and confidential notes strictly on your machine",
+      "Simple local API pairs cleanly with Aider, n8n, and custom apps"
+    ],
+    "best_for": [
+      "offline AI chat",
+      "privacy-sensitive tasks",
+      "local coding helper",
+      "zero-cost experimentation"
+    ],
+    "keywords": [
+      "local",
+      "offline",
+      "private",
+      "privacy",
+      "ollama",
+      "llama",
+      "open source",
+      "opensource",
+      "no api",
+      "self-host",
+      "free",
+      "confidential",
+      "chatbot",
+      "coding"
+    ],
+    "limitations": [
+      "Desktop/CLI installation required—no hosted browser chat app",
+      "Response speed and model quality depend heavily on laptop RAM/GPU"
+    ],
+    "prompt_template": "Local model prompt optimized for Ollama: {task}. Constraints: {constraints}. Respond concisely, step by step, and avoid unnecessary filler.",
+    "usage_steps": [
+      "Check available RAM/GPU before picking a model size (e.g., 3B–8B for typical laptops).",
+      "Download Ollama from ollama.com and pull one compact model.",
+      "Run locally offline or connect to Aider/n8n for local workflows."
+    ],
+    "verification_note": "Official product website at ollama.com (desktop/CLI local runtime)."
+  },
+  {
+    "slug": "hugging-face",
+    "name": "Hugging Face",
+    "vendor": "Hugging Face",
+    "category": "AI Research & Knowledge",
+    "subcategory": "Open Models, Datasets & Demos",
+    "secondary_categories": [
+      "AI Coding & Development",
+      "Local AI & Privacy"
+    ],
+    "tagline": "Open platform hosting thousands of AI models, datasets, and free interactive web demos.",
+    "description": "Central community hub for exploring open-source text, image, audio, and video models—plus trying public browser Spaces without local hardware.",
+    "official_url": "https://huggingface.co",
+    "developer_url": "https://huggingface.co/docs",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Browsing models/datasets and trying public Spaces is free with community GPU queue limits.",
+    "requires_signup": false,
+    "runs_locally": false,
+    "strengths": [
+      "Vast open-source directory across text, vision, audio, and 3D tasks",
+      "Try live model demos directly in browser Spaces",
+      "Transparent model cards detailing licenses and limitations"
+    ],
+    "best_for": [
+      "open-source AI discovery",
+      "testing model demos",
+      "datasets",
+      "ML learning"
+    ],
+    "keywords": [
+      "open source",
+      "opensource",
+      "huggingface",
+      "hugging face",
+      "model",
+      "models",
+      "dataset",
+      "datasets",
+      "demo",
+      "spaces",
+      "machine learning",
+      "ml",
+      "research",
+      "free"
+    ],
+    "limitations": [
+      "Public Spaces can queue slowly or sleep when idle",
+      "Always inspect individual model licenses before commercial use"
+    ],
+    "prompt_template": "Open-source model evaluation checklist for Hugging Face: {task}. Constraints: {constraints}. Compare candidates by task fit, license, hardware needs, and known caveats.",
+    "usage_steps": [
+      "Browse huggingface.co/spaces to test live browser demos with zero setup.",
+      "Filter models by task and permissive license for commercial projects.",
+      "Read model cards carefully for RAM/VRAM requirements and limitations."
+    ],
+    "verification_note": "Official web platform at huggingface.co."
+  },
+  {
+    "slug": "chatgpt",
+    "name": "ChatGPT",
+    "vendor": "OpenAI",
+    "category": "AI Chatbots & Assistants",
+    "subcategory": "General-Purpose Assistant",
+    "secondary_categories": [
+      "AI Writing & Content",
+      "AI Coding & Development",
+      "AI Research & Knowledge"
+    ],
+    "tagline": "General-purpose AI assistant for brainstorming, drafting, problem-solving, and coding.",
+    "description": "Versatile conversational AI platform for outlining projects, writing and revising content, generating code, analyzing uploaded files, and iterating on structured ideas.",
+    "official_url": "https://chatgpt.com",
+    "developer_url": "https://platform.openai.com/docs",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free account includes limited access to flagship models, web search, and file uploads. Verify current limits on chatgpt.com.",
+    "requires_signup": false,
+    "runs_locally": false,
+    "strengths": [
+      "Broad reasoning across writing, strategy, planning, and coding",
+      "Strong iterative drafting, formatting, and prompt refinement",
+      "Supports text, image input, and structured data questions"
+    ],
+    "best_for": [
+      "brainstorming",
+      "drafting",
+      "explaining concepts",
+      "general coding",
+      "planning",
+      "scripts"
+    ],
+    "keywords": [
+      "chatbot",
+      "assistant",
+      "chatgpt",
+      "openai",
+      "write",
+      "brainstorm",
+      "idea",
+      "explain",
+      "plan",
+      "script",
+      "email",
+      "code",
+      "debug",
+      "summary",
+      "marketing",
+      "strategy",
+      "prompt",
+      "qa",
+      "help"
+    ],
+    "limitations": [
+      "Free-tier message caps and file upload quotas rotate periodically",
+      "Can occasionally hallucinate factual details; verify claims from primary sources"
+    ],
+    "prompt_template": "Act as a senior specialist helping me with: {task}. Constraints: {constraints}. Provide a clear, structured response with concrete deliverables, assumptions, and a short checklist to verify the final result.",
+    "usage_steps": [
+      "Open ChatGPT and state your objective, audience, and preferred output format.",
+      "Include constraints like budget, tone, length, or target platform.",
+      "Ask for one focused critique and revision pass to tighten clarity."
+    ],
+    "verification_note": "Official web application at chatgpt.com. Confirm current free-plan limits directly on the site."
+  },
+  {
+    "slug": "claude",
+    "name": "Claude",
+    "vendor": "Anthropic",
+    "category": "AI Chatbots & Assistants",
+    "subcategory": "Long-Context Reasoning & Writing",
+    "secondary_categories": [
+      "AI Writing & Content",
+      "AI Coding & Development",
+      "AI Research & Knowledge"
+    ],
+    "tagline": "Thoughtful AI assistant for nuanced writing, long document review, and careful coding.",
+    "description": "Strong at reading lengthy documents, writing natural prose, refactoring codebases, drafting product specifications, and breaking down complex reasoning cleanly.",
+    "official_url": "https://claude.ai",
+    "developer_url": "https://docs.anthropic.com",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free tier offers dynamic message allowances depending on prompt size and demand. Check current caps on claude.ai.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Clear, natural writing tone with minimal robotic filler",
+      "Handles long documents, specs, and multi-file code context cleanly",
+      "Structured step-by-step analysis and careful refactoring"
+    ],
+    "best_for": [
+      "long-form writing",
+      "editing",
+      "document review",
+      "code architecture",
+      "technical specs"
+    ],
+    "keywords": [
+      "chatbot",
+      "assistant",
+      "claude",
+      "anthropic",
+      "write",
+      "edit",
+      "rewrite",
+      "document",
+      "pdf",
+      "report",
+      "spec",
+      "architecture",
+      "refactor",
+      "code",
+      "review",
+      "analyze",
+      "analysis",
+      "reasoning"
+    ],
+    "limitations": [
+      "Free-plan message caps shrink quickly when uploading very large documents",
+      "No built-in image or video generation"
+    ],
+    "prompt_template": "Help me complete this task: {task}. Constraints: {constraints}. Start with a concise plan, produce the complete draft or solution, and finish with 3 concrete quality checks.",
+    "usage_steps": [
+      "Paste or attach relevant reference context so Claude keeps your voice and facts.",
+      "Specify output structure (headings, table, checklist, or code block).",
+      "Request a critical review to catch weak assumptions or missing edge cases."
+    ],
+    "verification_note": "Official web application at claude.ai. Check current free-tier limits on Anthropic's website."
+  },
+  {
+    "slug": "google-gemini",
+    "name": "Google Gemini",
+    "vendor": "Google",
+    "category": "AI Chatbots & Assistants",
+    "subcategory": "Multimodal Ecosystem Assistant",
+    "secondary_categories": [
+      "AI Research & Knowledge",
+      "AI Education & Learning",
+      "AI Writing & Content"
+    ],
+    "tagline": "Multimodal AI assistant for learning, research framing, writing, and Google workflows.",
+    "description": "Accessible directly with a Google account for breaking down topics, drafting emails or study guides, analyzing images, and working across everyday tasks.",
+    "official_url": "https://gemini.google.com",
+    "developer_url": "https://ai.google.dev/gemini-api/docs",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free access with a Google account; advanced models and Workspace features vary by region and plan.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Seamless access with an existing Google account",
+      "Multimodal input handling across text, images, and code",
+      "Helpful for guided study plans and topic breakdowns"
+    ],
+    "best_for": [
+      "learning",
+      "study guides",
+      "multimodal queries",
+      "drafting",
+      "brainstorming"
+    ],
+    "keywords": [
+      "chatbot",
+      "assistant",
+      "gemini",
+      "google",
+      "learn",
+      "study",
+      "tutor",
+      "explain",
+      "notes",
+      "compare",
+      "write",
+      "code",
+      "multimodal",
+      "quiz",
+      "roadmap",
+      "summarize"
+    ],
+    "limitations": [
+      "Feature availability varies by country and account type",
+      "Verify factual claims against primary documentation"
+    ],
+    "prompt_template": "Guide me through this objective: {task}. Constraints: {constraints}. Break it into simple milestones, explain any unfamiliar terms plainly, and suggest how to verify the output.",
+    "usage_steps": [
+      "Sign in with your Google account at gemini.google.com.",
+      "State your current skill level so the depth matches your needs.",
+      "Ask for concrete examples or quizzes when learning something new."
+    ],
+    "verification_note": "Official web app at gemini.google.com. API access is separate via Google AI Studio."
+  },
+  {
+    "slug": "deepseek",
+    "name": "DeepSeek",
+    "vendor": "DeepSeek",
+    "category": "AI Chatbots & Assistants",
+    "subcategory": "Reasoning & Math Assistant",
+    "secondary_categories": [
+      "AI Coding & Development",
+      "AI Research & Knowledge"
+    ],
+    "tagline": "Fast conversational and deep-reasoning AI assistant strong in math, logic, and coding.",
+    "description": "Offers transparent step-by-step reasoning useful for debugging tricky code, solving analytical problems, exploring STEM topics, and structuring technical plans.",
+    "official_url": "https://chat.deepseek.com",
+    "developer_url": "https://api-docs.deepseek.com",
+    "has_web_interface": true,
+    "pricing_model": "Free",
+    "has_free_tier": true,
+    "free_tier_note": "Web chat is currently free to use with account sign-in; availability and rate limits can change during peak traffic.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Strong step-by-step reasoning for math, algorithms, and debugging",
+      "Free web interface with reasoning mode",
+      "Clear breakdown of intermediate thinking steps"
+    ],
+    "best_for": [
+      "math & logic",
+      "algorithm debugging",
+      "technical explanations",
+      "free reasoning chat"
+    ],
+    "keywords": [
+      "chatbot",
+      "assistant",
+      "deepseek",
+      "reasoning",
+      "math",
+      "logic",
+      "algorithm",
+      "code",
+      "debug",
+      "stem",
+      "free",
+      "solve",
+      "problem"
+    ],
+    "limitations": [
+      "Peak-hour server congestion can slow responses",
+      "Review data privacy policies before submitting confidential company material"
+    ],
+    "prompt_template": "Solve this task with clear step-by-step reasoning: {task}. Constraints: {constraints}. Show key assumptions, alternative approaches, and the final verified answer.",
+    "usage_steps": [
+      "Sign in at chat.deepseek.com and enable reasoning mode for complex problems.",
+      "Provide exact error logs, constraints, or formulas in your prompt.",
+      "Test generated code or math derivations independently before shipping."
+    ],
+    "verification_note": "Official web chat at chat.deepseek.com (main site: deepseek.com)."
+  },
+  {
+    "slug": "mistral-le-chat",
+    "name": "Mistral Le Chat",
+    "vendor": "Mistral AI",
+    "category": "AI Chatbots & Assistants",
+    "subcategory": "Fast European AI Assistant",
+    "secondary_categories": [
+      "AI Writing & Content",
+      "AI Coding & Development"
+    ],
+    "tagline": "Fast, lightweight AI assistant from Mistral AI for writing, web search, and coding.",
+    "description": "Responsive conversational platform built around Mistral models with quick web lookups, document Q&A, code assistance, and multilingual fluency.",
+    "official_url": "https://chat.mistral.ai",
+    "developer_url": "https://docs.mistral.ai",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free tier available with generous everyday chat speed and rate limits. Verify current limits on mistral.ai.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Very fast response generation",
+      "Strong multilingual support across European and global languages",
+      "Built-in web search and document upload capabilities"
+    ],
+    "best_for": [
+      "fast everyday Q&A",
+      "multilingual drafting",
+      "quick code checks",
+      "alternative assistant"
+    ],
+    "keywords": [
+      "chatbot",
+      "assistant",
+      "mistral",
+      "le chat",
+      "fast",
+      "multilingual",
+      "french",
+      "europe",
+      "write",
+      "translate",
+      "code",
+      "search"
+    ],
+    "limitations": [
+      "Smaller ecosystem of third-party plugins than ChatGPT or Gemini",
+      "Advanced enterprise features require paid plans"
+    ],
+    "prompt_template": "Help me accomplish: {task}. Constraints: {constraints}. Respond concisely with actionable steps and a ready-to-use output.",
+    "usage_steps": [
+      "Visit chat.mistral.ai and start a chat or enable web search for current topics.",
+      "Specify output language, tone, and structure clearly.",
+      "Iterate with short follow-up requests to polish the final draft."
+    ],
+    "verification_note": "Official web app at chat.mistral.ai (company site: mistral.ai)."
+  },
+  {
+    "slug": "grok",
+    "name": "Grok",
+    "vendor": "xAI",
+    "category": "AI Chatbots & Assistants",
+    "subcategory": "Real-Time Web & Social Assistant",
+    "secondary_categories": [
+      "AI Research & Knowledge",
+      "AI Writing & Content"
+    ],
+    "tagline": "Conversational AI assistant with real-time web lookup and current-events awareness.",
+    "description": "Designed for quick synthesis of live web discussions, brainstorming, reasoning queries, and drafting concise social or analytical responses.",
+    "official_url": "https://grok.com",
+    "developer_url": "https://docs.x.ai",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free access available with usage caps; higher quotas require paid plans. Check current limits on grok.com.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Strong awareness of trending topics and live discussions",
+      "Fast brainstorming and direct conversational style",
+      "Supports reasoning mode and quick web synthesis"
+    ],
+    "best_for": [
+      "trending topics",
+      "live news synthesis",
+      "brainstorming",
+      "social media hooks"
+    ],
+    "keywords": [
+      "chatbot",
+      "assistant",
+      "grok",
+      "xai",
+      "news",
+      "trending",
+      "realtime",
+      "real-time",
+      "social",
+      "twitter",
+      "x",
+      "current events",
+      "brainstorm"
+    ],
+    "limitations": [
+      "Social-platform discussions may include unverified claims—cross-check facts",
+      "Free-tier usage caps apply"
+    ],
+    "prompt_template": "Analyze this task with current context: {task}. Constraints: {constraints}. Highlight key facts, separate confirmed sources from speculation, and suggest practical next steps.",
+    "usage_steps": [
+      "Sign in at grok.com and frame a clear question or content goal.",
+      "Ask it to separate confirmed news facts from community opinions.",
+      "Double-check cited primary sources before publishing anything."
+    ],
+    "verification_note": "Official web application at grok.com."
+  },
+  {
+    "slug": "github-copilot",
+    "name": "GitHub Copilot",
+    "vendor": "GitHub",
+    "category": "AI Coding & Development",
+    "subcategory": "IDE Coding Assistant",
+    "secondary_categories": [],
+    "tagline": "IDE-integrated AI assistant for autocomplete, chat, explanations, and unit tests.",
+    "description": "Works inside VS Code, JetBrains, and other editors to accelerate boilerplate, explain unfamiliar codebases, write tests, and assist with debugging.",
+    "official_url": "https://github.com/features/copilot",
+    "developer_url": "https://docs.github.com/en/copilot",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Copilot Free plan offers limited monthly completions and chat requests. Confirm eligibility on GitHub.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Tight integration inside VS Code and GitHub workflows",
+      "Fast inline completions, test generation, and refactoring help",
+      "Understands open workspace context directly"
+    ],
+    "best_for": [
+      "IDE autocomplete",
+      "unit tests",
+      "debugging",
+      "boilerplate",
+      "explaining code"
+    ],
+    "keywords": [
+      "code",
+      "coding",
+      "programming",
+      "developer",
+      "vscode",
+      "ide",
+      "autocomplete",
+      "debug",
+      "bug",
+      "test",
+      "python",
+      "javascript",
+      "typescript",
+      "react",
+      "fastapi",
+      "java",
+      "sql",
+      "api",
+      "github",
+      "copilot"
+    ],
+    "limitations": [
+      "Free plan has strict monthly completion and chat limits",
+      "Generated code always requires human review and testing"
+    ],
+    "prompt_template": "Help me implement this in my existing repository: {task}. Constraints: {constraints}. Keep changes minimal, modular, well-typed, and explain how to test them locally.",
+    "usage_steps": [
+      "Sign up for Copilot Free and install the extension in your editor.",
+      "Open the relevant files so Copilot reads accurate project context.",
+      "Review diffs carefully and run tests after every accepted edit."
+    ],
+    "verification_note": "Official GitHub Copilot product page (not a source code repository)."
+  },
+  {
+    "slug": "cursor",
+    "name": "Cursor",
+    "vendor": "Anysphere",
+    "category": "AI Coding & Development",
+    "subcategory": "AI-Native Code Editor",
+    "secondary_categories": [
+      "AI Website & App Builders"
+    ],
+    "tagline": "AI-native code editor built for multi-file edits, codebase chat, and fast shipping.",
+    "description": "Fork of VS Code designed around AI pair programming, letting developers query whole repositories, apply coordinated multi-file changes, and iterate rapidly.",
+    "official_url": "https://cursor.com",
+    "developer_url": "https://docs.cursor.com",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Hobby plan includes limited free AI requests and completions; heavier usage requires a paid subscription.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Strong multi-file refactoring and repository-aware edits",
+      "Familiar VS Code interface and extension compatibility",
+      "Inline diff review keeps you in control of changes"
+    ],
+    "best_for": [
+      "multi-file refactors",
+      "full-stack development",
+      "codebase Q&A",
+      "debugging complex apps"
+    ],
+    "keywords": [
+      "code",
+      "coding",
+      "editor",
+      "ide",
+      "cursor",
+      "vscode",
+      "refactor",
+      "fullstack",
+      "full-stack",
+      "developer",
+      "bug",
+      "debug",
+      "app",
+      "website",
+      "api",
+      "react",
+      "python",
+      "typescript"
+    ],
+    "limitations": [
+      "Desktop editor download required (not purely browser-based)",
+      "Free Hobby request allowance can run out quickly on active projects"
+    ],
+    "prompt_template": "Inside my codebase, implement: {task}. Constraints: {constraints}. Inspect existing patterns first, propose minimal file edits, and list verification commands.",
+    "usage_steps": [
+      "Download Cursor from cursor.com and open your project folder.",
+      "Reference specific files in chat so edits match your conventions.",
+      "Inspect every diff and run build/tests before committing."
+    ],
+    "verification_note": "Official product website at cursor.com."
+  },
+  {
+    "slug": "windsurf",
+    "name": "Windsurf (Devin Desktop)",
+    "vendor": "Cognition AI",
+    "category": "AI Coding & Development",
+    "subcategory": "Agentic Code Editor",
+    "secondary_categories": [],
+    "tagline": "AI-powered IDE (now Devin Desktop) with agentic flows for multi-step coding and refactoring.",
+    "description": "Developer editor combining autocomplete, repository understanding, and guided multi-step agent edits to build features across frontend and backend files. Formerly Windsurf; redirects to Devin Desktop.",
+    "official_url": "https://devin.ai/desktop",
+    "developer_url": "https://docs.windsurf.com",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Offers a free plan with starter AI credits and fast autocomplete; verify current credit allocations on windsurf.com.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Guided multi-step editing across related files",
+      "Smooth VS Code-compatible workflow",
+      "Responsive inline completions and terminal command help"
+    ],
+    "best_for": [
+      "agentic coding",
+      "feature implementation",
+      "codebase exploration",
+      "debugging"
+    ],
+    "keywords": [
+      "code",
+      "coding",
+      "windsurf",
+      "codeium",
+      "ide",
+      "editor",
+      "agent",
+      "developer",
+      "refactor",
+      "debug",
+      "frontend",
+      "backend",
+      "api",
+      "typescript",
+      "python"
+    ],
+    "limitations": [
+      "Desktop installation required",
+      "Premium models consume monthly free credits quickly"
+    ],
+    "prompt_template": "Plan and execute this coding task safely: {task}. Constraints: {constraints}. Keep architecture clean, avoid unnecessary dependencies, and confirm how to verify the result.",
+    "usage_steps": [
+      "Install Windsurf from windsurf.com and sign in.",
+      "Start with a clear task brief naming the files or modules involved.",
+      "Review generated edits and run local tests to confirm behavior."
+    ],
+    "verification_note": "Official product page at devin.ai/desktop (windsurf.com redirects here following transition to Devin Desktop)."
+  },
+  {
+    "slug": "tabnine",
+    "name": "Tabnine (Tricentis)",
+    "vendor": "Tricentis (formerly Tabnine)",
+    "category": "AI Coding & Development",
+    "subcategory": "Privacy-Focused Code Assistant",
+    "secondary_categories": [],
+    "tagline": "Enterprise privacy-first AI coding assistant now offered under Tricentis.",
+    "description": "Enterprise-oriented coding assistant supporting autocomplete, chat, and unit test assistance with strict privacy controls. Note: tabnine.com currently redirects to Tricentis's products hub.",
+    "official_url": "https://www.tricentis.com/products",
+    "developer_url": "https://docs.tabnine.com",
+    "has_web_interface": true,
+    "pricing_model": "Paid",
+    "has_free_tier": false,
+    "free_tier_note": "Primarily paid plans (often with a short trial); verify current pricing and trial availability on tabnine.com.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Strong code privacy and zero-retention posture for teams",
+      "Broad IDE support (VS Code, JetBrains, Eclipse, Vim)",
+      "Consistent style-matched completions"
+    ],
+    "best_for": [
+      "enterprise teams",
+      "privacy-sensitive code",
+      "IDE autocomplete"
+    ],
+    "keywords": [
+      "code",
+      "coding",
+      "tabnine",
+      "privacy",
+      "enterprise",
+      "ide",
+      "jetbrains",
+      "vscode",
+      "autocomplete",
+      "security",
+      "developer"
+    ],
+    "limitations": [
+      "No permanent full-featured free tier for most individual users",
+      "Less focused on autonomous full-app generation"
+    ],
+    "prompt_template": "Assist with this secure coding task: {task}. Constraints: {constraints}. Follow repository conventions, avoid leaking secrets, and suggest unit tests.",
+    "usage_steps": [
+      "Check current trial/plan options on tabnine.com.",
+      "Install the IDE plugin matching your editor.",
+      "Review privacy settings and verify generated code with tests."
+    ],
+    "verification_note": "Official destination at tricentis.com/products (tabnine.com redirects there)."
+  },
+  {
+    "slug": "aider",
+    "name": "Aider",
+    "vendor": "Aider",
+    "category": "AI Coding & Development",
+    "subcategory": "Terminal AI Pair Programmer",
+    "secondary_categories": [
+      "Local AI & Privacy"
+    ],
+    "tagline": "Open-source terminal pair programmer that edits local git repos with clear diffs.",
+    "description": "CLI coding tool that integrates directly with Git and supports local Ollama models or user-supplied API keys for reviewable, commit-friendly edits.",
+    "official_url": "https://aider.chat",
+    "developer_url": "https://github.com/Aider-AI/aider",
+    "has_web_interface": false,
+    "pricing_model": "Free & Open Source",
+    "has_free_tier": true,
+    "free_tier_note": "Tool is free and open-source; costs ₹0 with local Ollama models or depends on your own API key if using cloud LLMs.",
+    "requires_signup": false,
+    "runs_locally": true,
+    "strengths": [
+      "Automatic clean Git commits with easy undo",
+      "Works with local models (Ollama) for ₹0 offline coding",
+      "Strong multi-file diff editing right from the terminal"
+    ],
+    "best_for": [
+      "terminal workflows",
+      "git-tracked refactoring",
+      "open-source local coding"
+    ],
+    "keywords": [
+      "code",
+      "coding",
+      "cli",
+      "terminal",
+      "aider",
+      "git",
+      "ollama",
+      "local",
+      "open source",
+      "opensource",
+      "private",
+      "python",
+      "refactor"
+    ],
+    "limitations": [
+      "No hosted web interface—requires Python/CLI setup and terminal comfort",
+      "Quality depends heavily on the connected local or API model"
+    ],
+    "prompt_template": "Refactor or implement in this git repository: {task}. Constraints: {constraints}. Make minimal scoped edits and run tests before committing.",
+    "usage_steps": [
+      "Install Aider following the instructions at aider.chat.",
+      "Point it to a local Ollama model (₹0) or your own API key.",
+      "Run inside your git repo, review diffs, and test after each commit."
+    ],
+    "verification_note": "Official product site at aider.chat (no hosted web app; CLI tool)."
+  },
+  {
+    "slug": "opencode",
+    "name": "OpenCode",
+    "vendor": "OpenCode",
+    "category": "AI Coding & Development",
+    "subcategory": "Open-Source Coding Agent",
+    "secondary_categories": [
+      "Local AI & Privacy"
+    ],
+    "tagline": "Open-source terminal coding agent flexible across local and cloud AI providers.",
+    "description": "Developer-focused CLI coding agent that helps inspect repositories, plan edits, and execute tasks using the model provider of your choice.",
+    "official_url": "https://opencode.ai",
+    "developer_url": "https://github.com/sst/opencode",
+    "has_web_interface": false,
+    "pricing_model": "Free & Open Source",
+    "has_free_tier": true,
+    "free_tier_note": "Open-source software; model cost depends on whether you use a local runtime (₹0) or your own provider key.",
+    "requires_signup": false,
+    "runs_locally": true,
+    "strengths": [
+      "Provider-agnostic architecture for local or API models",
+      "Fast terminal-native codebase workflow",
+      "Open-source and transparent execution"
+    ],
+    "best_for": [
+      "terminal coding agents",
+      "open-source workflows",
+      "custom LLM setups"
+    ],
+    "keywords": [
+      "code",
+      "coding",
+      "opencode",
+      "cli",
+      "terminal",
+      "agent",
+      "open source",
+      "opensource",
+      "local",
+      "developer",
+      "automation"
+    ],
+    "limitations": [
+      "No hosted web app—requires terminal installation and a configured model",
+      "Less beginner-friendly than browser-based builders"
+    ],
+    "prompt_template": "Task for terminal coding agent: {task}. Constraints: {constraints}. Inspect existing files before changing code and provide verification steps.",
+    "usage_steps": [
+      "Follow setup docs at opencode.ai.",
+      "Connect your preferred local or API model provider.",
+      "Review all edits and git diffs before accepting changes."
+    ],
+    "verification_note": "Official website at opencode.ai (terminal tool, no hosted web UI)."
+  },
+  {
+    "slug": "lovable",
+    "name": "Lovable",
+    "vendor": "Lovable",
+    "category": "AI Website & App Builders",
+    "subcategory": "Full-Stack App Builder",
+    "secondary_categories": [
+      "AI Coding & Development",
+      "AI Design & UI/UX"
+    ],
+    "tagline": "Prompt-to-web-app builder that generates polished React UIs and full-stack prototypes.",
+    "description": "Browser-based platform turning natural-language descriptions into live, editable web apps with instant preview, visual tweaks, and optional GitHub export.",
+    "official_url": "https://lovable.dev",
+    "developer_url": "https://docs.lovable.dev",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Includes limited daily/monthly free generation credits; production apps or higher limits require paid plans.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Generates modern responsive web apps from plain English prompts",
+      "Live interactive browser preview for quick iteration",
+      "Clean React/Tailwind code export options"
+    ],
+    "best_for": [
+      "MVP prototypes",
+      "SaaS landing pages",
+      "non-coder web apps",
+      "interactive demos"
+    ],
+    "keywords": [
+      "website",
+      "web app",
+      "app builder",
+      "builder",
+      "lovable",
+      "saas",
+      "landing page",
+      "prototype",
+      "mvp",
+      "no-code",
+      "nocode",
+      "react",
+      "frontend",
+      "portfolio",
+      "startup"
+    ],
+    "limitations": [
+      "Free credits run out fast during heavy iterative editing",
+      "Complex backend logic and security rules still require manual review"
+    ],
+    "prompt_template": "Build a clean, responsive web app for: {task}. Constraints: {constraints}. Define key sections, navigation, sample empty states, and accessibility essentials.",
+    "usage_steps": [
+      "Describe the app purpose, target users, and main screens clearly.",
+      "Test every button and mobile viewport inside the live preview.",
+      "Export or inspect generated code before deploying publicly."
+    ],
+    "verification_note": "Official web application at lovable.dev."
+  },
+  {
+    "slug": "bolt-new",
+    "name": "Bolt.new",
+    "vendor": "StackBlitz",
+    "category": "AI Website & App Builders",
+    "subcategory": "Browser Full-Stack Sandbox",
+    "secondary_categories": [
+      "AI Coding & Development"
+    ],
+    "tagline": "Browser IDE that prompts, runs, installs packages, and previews full-stack apps live.",
+    "description": "Powered by WebContainers in the browser, Bolt.new lets you generate web applications, edit code directly, run terminals, and share live prototypes with zero local setup.",
+    "official_url": "https://bolt.new",
+    "developer_url": "https://support.bolt.new",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free starter token allowance available; larger apps typically require paid token plans. Check current limits on bolt.new.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Instant zero-setup dev server running directly in the browser",
+      "Direct access to generated source code and package terminal",
+      "Great for rapid full-stack hackathon and MVP builds"
+    ],
+    "best_for": [
+      "rapid web prototypes",
+      "browser full-stack apps",
+      "landing pages",
+      "hackathons"
+    ],
+    "keywords": [
+      "website",
+      "web app",
+      "app builder",
+      "builder",
+      "bolt",
+      "bolt.new",
+      "stackblitz",
+      "prototype",
+      "mvp",
+      "landing page",
+      "portfolio",
+      "react",
+      "vite",
+      "nextjs",
+      "frontend"
+    ],
+    "limitations": [
+      "Free tokens can be consumed quickly by large refactors or debug loops",
+      "Review dependencies and security before production launch"
+    ],
+    "prompt_template": "Generate a responsive web application for: {task}. Constraints: {constraints}. Use clean component architecture, sensible defaults, and clear loading/error states.",
+    "usage_steps": [
+      "Enter a scoped prompt outlining screens, style, and core features.",
+      "Make small targeted follow-up edits to conserve free tokens.",
+      "Download/export the code and test locally before deploying."
+    ],
+    "verification_note": "Official web application at bolt.new."
+  },
+  {
+    "slug": "v0",
+    "name": "v0",
+    "vendor": "Vercel",
+    "category": "AI Website & App Builders",
+    "subcategory": "UI Component & App Generator",
+    "secondary_categories": [
+      "AI Design & UI/UX",
+      "AI Coding & Development"
+    ],
+    "tagline": "Vercel's AI UI generator for turning prompts or screenshots into React/Tailwind code.",
+    "description": "Fast web tool specializing in clean, accessible UI sections, dashboards, landing pages, and starter React/Next.js applications with instant previews.",
+    "official_url": "https://v0.app",
+    "developer_url": "https://vercel.com/docs",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free starter credits available with Vercel account; verify current monthly allowance on v0.app.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Very strong modern UI polish using Tailwind and clean components",
+      "Accepts screenshots or wireframes to recreate layouts",
+      "Easy copy/export into React and Next.js projects"
+    ],
+    "best_for": [
+      "UI components",
+      "SaaS dashboards",
+      "landing pages",
+      "React/Tailwind prototypes"
+    ],
+    "keywords": [
+      "website",
+      "web app",
+      "v0",
+      "vercel",
+      "ui",
+      "ux",
+      "component",
+      "landing page",
+      "dashboard",
+      "tailwind",
+      "react",
+      "nextjs",
+      "frontend",
+      "prototype",
+      "builder"
+    ],
+    "limitations": [
+      "Output leans heavily toward Next.js/shadcn conventions",
+      "Free monthly message/credit limits apply"
+    ],
+    "prompt_template": "Design and build a polished UI for: {task}. Constraints: {constraints}. Prioritize responsive layout, strong hierarchy, keyboard accessibility, and clean React components.",
+    "usage_steps": [
+      "Sign in with Vercel at v0.app and describe the screen or upload a sketch.",
+      "Preview desktop and mobile layouts right in the workspace.",
+      "Copy or export the generated component code into your project."
+    ],
+    "verification_note": "Official web application at v0.app (formerly v0.dev)."
+  },
+  {
+    "slug": "replit",
+    "name": "Replit",
+    "vendor": "Replit",
+    "category": "AI Website & App Builders",
+    "subcategory": "Cloud Coding & Deployment Platform",
+    "secondary_categories": [
+      "AI Coding & Development",
+      "AI Education & Learning"
+    ],
+    "tagline": "Cloud workspace and AI Agent for building, running, and hosting apps from the browser.",
+    "description": "All-in-one browser coding platform combining editor, terminal, databases, hosting, and AI Agent assistance for students, beginners, and solo makers.",
+    "official_url": "https://replit.com",
+    "developer_url": "https://docs.replit.com",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free starter plan allows creating basic projects with limited AI Agent access; always-on hosting requires paid plans.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Zero local installation—code, run, and preview from any laptop",
+      "Supports dozens of languages beyond JavaScript (Python, Go, etc.)",
+      "Good for classroom demos and beginner full-stack projects"
+    ],
+    "best_for": [
+      "learning to code",
+      "quick cloud apps",
+      "Python web demos",
+      "beginners"
+    ],
+    "keywords": [
+      "website",
+      "web app",
+      "app builder",
+      "replit",
+      "cloud ide",
+      "python",
+      "coding",
+      "beginner",
+      "student",
+      "deploy",
+      "host",
+      "agent",
+      "prototype"
+    ],
+    "limitations": [
+      "Public free projects sleep when idle and have compute/AI limits",
+      "Production apps often migrate to dedicated hosting for cost control"
+    ],
+    "prompt_template": "Build a beginner-friendly project in Replit for: {task}. Constraints: {constraints}. Structure the files clearly and include simple instructions for running it.",
+    "usage_steps": [
+      "Create a free account at replit.com and pick a template or Agent prompt.",
+      "Test your app in the live webview as you iterate.",
+      "Check deployment tier limits before sharing publicly."
+    ],
+    "verification_note": "Official web application at replit.com."
+  },
+  {
+    "slug": "midjourney",
+    "name": "Midjourney",
+    "vendor": "Midjourney",
+    "category": "AI Image Generation & Editing",
+    "subcategory": "Artistic Image Generation",
+    "secondary_categories": [
+      "AI Design & UI/UX",
+      "AI Marketing & Business"
+    ],
+    "tagline": "Leading AI image generator known for cinematic lighting, editorial style, and art quality.",
+    "description": "Web-based image generation studio prized by designers, marketers, and creators for highly aesthetic illustrations, concept art, product moodboards, and visual storytelling.",
+    "official_url": "https://www.midjourney.com",
+    "developer_url": "https://docs.midjourney.com",
+    "has_web_interface": true,
+    "pricing_model": "Paid",
+    "has_free_tier": false,
+    "free_tier_note": "Paid subscription required for regular generation. Verify current plan tiers directly on midjourney.com.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Top-tier artistic coherence, lighting, and visual polish",
+      "Rich style references, aspect-ratio controls, and inpainting editor",
+      "Strong community inspiration gallery"
+    ],
+    "best_for": [
+      "concept art",
+      "editorial visuals",
+      "campaign imagery",
+      "moodboards",
+      "posters"
+    ],
+    "keywords": [
+      "image",
+      "images",
+      "image generation",
+      "text-to-image",
+      "art",
+      "illustration",
+      "midjourney",
+      "cinematic",
+      "concept art",
+      "poster",
+      "visual",
+      "photo",
+      "branding",
+      "creative"
+    ],
+    "limitations": [
+      "No permanent free tier—requires a paid subscription",
+      "Less suited for exact editable vector logos or dense embedded typography"
+    ],
+    "prompt_template": "Midjourney image direction for: {task}. Constraints: {constraints}. Describe subject, composition, camera lens, lighting mood, color palette, and aspect ratio cleanly (avoid bloated buzzwords).",
+    "usage_steps": [
+      "Confirm your active plan at midjourney.com.",
+      "Draft concise visual prompts specifying subject, lighting, style, and aspect ratio.",
+      "Refine your favorite output using Vary, Pan, or Editor tools."
+    ],
+    "verification_note": "Official web application at midjourney.com (paid service)."
+  },
+  {
+    "slug": "adobe-firefly",
+    "name": "Adobe Firefly",
+    "vendor": "Adobe",
+    "category": "AI Image Generation & Editing",
+    "subcategory": "Commercially Safe Generation & Editing",
+    "secondary_categories": [
+      "AI Design & UI/UX",
+      "AI Marketing & Business"
+    ],
+    "tagline": "Generative AI image studio designed with commercial safety and photo editing tools.",
+    "description": "Browser-based creative AI platform offering text-to-image, generative fill, object removal, text effects, and seamless workflows alongside Adobe Creative Cloud.",
+    "official_url": "https://firefly.adobe.com",
+    "developer_url": "https://helpx.adobe.com/firefly.html",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free Adobe account includes limited monthly generative credits; exports may include Content Credentials or plan caps.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Trained on licensed Adobe Stock & public domain content for safer commercial use",
+      "Built-in Generative Fill to edit/expand existing photos",
+      "Consistent style and composition reference controls"
+    ],
+    "best_for": [
+      "commercial marketing visuals",
+      "photo editing",
+      "generative fill",
+      "product mockups"
+    ],
+    "keywords": [
+      "image",
+      "photo editing",
+      "generative fill",
+      "adobe",
+      "firefly",
+      "commercial",
+      "marketing",
+      "retouch",
+      "remove object",
+      "design",
+      "poster",
+      "text-to-image",
+      "background"
+    ],
+    "limitations": [
+      "Monthly free generative credits are modest",
+      "High-resolution commercial workflows often push users toward paid Adobe plans"
+    ],
+    "prompt_template": "Adobe Firefly creative brief: {task}. Constraints: {constraints}. Specify visual subject, photo vs. illustration style, lighting, framing, and safe negative space for marketing text.",
+    "usage_steps": [
+      "Sign in with a free Adobe ID at firefly.adobe.com.",
+      "Use Text to Image for fresh concepts or Generative Fill for photo edits.",
+      "Export cleanly and add crisp headlines in Canva or Figma."
+    ],
+    "verification_note": "Official web application at firefly.adobe.com."
+  },
+  {
+    "slug": "leonardo-ai",
+    "name": "Leonardo.Ai",
+    "vendor": "Leonardo Interactive (Canva)",
+    "category": "AI Image Generation & Editing",
+    "subcategory": "Image Generation & Creative Studio",
+    "secondary_categories": [
+      "AI Design & UI/UX",
+      "AI Video Generation & Editing"
+    ],
+    "tagline": "Feature-rich AI image studio with fine-tuned styles, daily free tokens, and canvas editing.",
+    "description": "Popular creative generation suite offering diverse visual models, style presets, image-to-image control, upscaling, and game/marketing asset creation.",
+    "official_url": "https://leonardo.ai",
+    "developer_url": "https://docs.leonardo.ai",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free tier provides daily regenerating generation tokens; outputs on free plans may be public.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Daily free token allowance great for regular experimentation",
+      "Multiple curated visual styles (photoreal, game art, product shots)",
+      "Built-in upscaling and image editing tools"
+    ],
+    "best_for": [
+      "marketing assets",
+      "game art",
+      "product photography concepts",
+      "illustrations"
+    ],
+    "keywords": [
+      "image",
+      "image generation",
+      "leonardo",
+      "text-to-image",
+      "art",
+      "illustration",
+      "game asset",
+      "upscale",
+      "design",
+      "thumbnail",
+      "product photo",
+      "free tokens"
+    ],
+    "limitations": [
+      "Free-tier generations are typically visible in the public community feed",
+      "Private generation and faster queues require paid plans"
+    ],
+    "prompt_template": "Leonardo.Ai image prompt for: {task}. Constraints: {constraints}. Include clear subject details, visual style, lighting, background simplicity, and exact aspect ratio.",
+    "usage_steps": [
+      "Sign up at leonardo.ai and pick a preset suited to your aesthetic.",
+      "Generate 2–4 drafts first before spending tokens on upscaling.",
+      "Avoid uploading private client images on public free plans."
+    ],
+    "verification_note": "Official web application at leonardo.ai."
+  },
+  {
+    "slug": "ideogram",
+    "name": "Ideogram",
+    "vendor": "Ideogram AI",
+    "category": "AI Image Generation & Editing",
+    "subcategory": "Typography & Poster Generation",
+    "secondary_categories": [
+      "AI Design & UI/UX",
+      "AI Marketing & Business"
+    ],
+    "tagline": "AI image generator renowned for accurate, legible text inside posters, logos, and graphics.",
+    "description": "Excels where many image generators struggle—rendering clean spelling, stylish typography, social banners, t-shirt designs, and graphic layouts directly in generated images.",
+    "official_url": "https://ideogram.ai",
+    "developer_url": "https://docs.ideogram.ai",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free plan includes limited weekly credits with slower queues and public creations. Check current caps on ideogram.ai.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Industry-leading text rendering accuracy inside generated images",
+      "Strong poster, flyer, logo concept, and social graphic layouts",
+      "Built-in Magic Prompt helps refine simple ideas"
+    ],
+    "best_for": [
+      "posters with text",
+      "logo concepts",
+      "YouTube thumbnails",
+      "social banners",
+      "flyers"
+    ],
+    "keywords": [
+      "image",
+      "logo",
+      "typography",
+      "text",
+      "poster",
+      "flyer",
+      "thumbnail",
+      "banner",
+      "ideogram",
+      "branding",
+      "graphic",
+      "t-shirt",
+      "text-to-image",
+      "social"
+    ],
+    "limitations": [
+      "Outputs are raster images, not editable vector SVGs",
+      "Free-tier images are public and queue more slowly"
+    ],
+    "prompt_template": "Ideogram visual layout prompt: {task}. Constraints: {constraints}. Put exact text inside quotation marks, specify typography style, color palette, layout balance, and aspect ratio.",
+    "usage_steps": [
+      "Wrap any exact headline or brand name in double quotes inside your prompt.",
+      "Choose an aspect ratio matching your target channel (e.g., 16:9 thumbnail or 1:1 post).",
+      "Inspect every letter for typos and recreate final brand logos as clean vectors."
+    ],
+    "verification_note": "Official web application at ideogram.ai."
+  },
+  {
+    "slug": "recraft",
+    "name": "Recraft",
+    "vendor": "Recraft",
+    "category": "AI Image Generation & Editing",
+    "subcategory": "Vector, Icon & Brand Graphics",
+    "secondary_categories": [
+      "AI Design & UI/UX",
+      "AI Marketing & Business"
+    ],
+    "tagline": "AI design generator built for consistent brand styles, icons, illustrations, and SVG vectors.",
+    "description": "Tailored to designers needing editable vector graphics, matching icon sets, brand-consistent illustrations, and clean product mockups rather than one-off art images.",
+    "official_url": "https://www.recraft.ai",
+    "developer_url": "https://www.recraft.ai/docs",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free plan provides daily credits; commercial ownership of free-tier outputs may differ from paid tiers—verify terms on recraft.ai.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Generates true scalable SVG vectors and matching icon sets",
+      "Consistent brand color palette and style locking across assets",
+      "Clean mockups and minimal editorial illustration styles"
+    ],
+    "best_for": [
+      "logos & branding",
+      "vector icons",
+      "consistent web illustrations",
+      "product mockups"
+    ],
+    "keywords": [
+      "image",
+      "logo",
+      "branding",
+      "vector",
+      "svg",
+      "icon",
+      "icons",
+      "illustration",
+      "recraft",
+      "brand kit",
+      "design",
+      "mockup",
+      "graphic"
+    ],
+    "limitations": [
+      "Check license/ownership terms on free-plan images before commercial trademark use",
+      "Daily free credits limit bulk asset batches"
+    ],
+    "prompt_template": "Recraft vector/brand brief for: {task}. Constraints: {constraints}. Specify style (minimal flat vector / line icon / editorial), exact brand hex colors, and clean background.",
+    "usage_steps": [
+      "Select Vector Art or Icon style at recraft.ai.",
+      "Set a consistent 2–3 color palette so multiple assets match.",
+      "Export SVG files directly into Figma, Canva, or your website."
+    ],
+    "verification_note": "Official web application at recraft.ai."
+  },
+  {
+    "slug": "krea-ai",
+    "name": "Krea AI",
+    "vendor": "Krea",
+    "category": "AI Image Generation & Editing",
+    "subcategory": "Real-Time Canvas & Image Enhancement",
+    "secondary_categories": [
+      "AI Video Generation & Editing",
+      "AI Design & UI/UX"
+    ],
+    "tagline": "Creative AI suite for real-time image generation, upscaling, and visual enhancement.",
+    "description": "Combines a live drawing-to-image canvas, AI image upscaler/enhancer for sharper details, logo illusion tools, and quick video generation in one browser workspace.",
+    "official_url": "https://www.krea.ai",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free account offers limited daily compute/generations; high-resolution batch upscaling requires paid plans.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Excellent image enhancer/upscaler for rescuing soft or low-res visuals",
+      "Real-time visual feedback while sketching layouts",
+      "Clean browser UI combining image and short video experiments"
+    ],
+    "best_for": [
+      "image enhancement",
+      "upscaling",
+      "real-time concepting",
+      "creative visuals"
+    ],
+    "keywords": [
+      "image",
+      "enhance",
+      "enhancement",
+      "upscale",
+      "upscaler",
+      "sharpen",
+      "restore",
+      "krea",
+      "photo editing",
+      "real-time",
+      "sketch",
+      "canvas",
+      "creative"
+    ],
+    "limitations": [
+      "Heavy upscaling quickly consumes free daily allowance",
+      "Over-enhancing faces or text can introduce subtle AI artifacts"
+    ],
+    "prompt_template": "Krea AI enhancement/generation direction for: {task}. Constraints: {constraints}. Keep textures natural, preserve original structure, and describe desired resolution and lighting.",
+    "usage_steps": [
+      "Sign in at krea.ai and open Enhancer (for upscaling) or Realtime/Flux.",
+      "Adjust AI Strength conservatively to keep details faithful.",
+      "Compare before/after side-by-side before downloading."
+    ],
+    "verification_note": "Official web application at krea.ai."
+  },
+  {
+    "slug": "photopea",
+    "name": "Photopea",
+    "vendor": "Ivan Kutskir",
+    "category": "AI Image Generation & Editing",
+    "subcategory": "Browser Photo Editor",
+    "secondary_categories": [
+      "AI Design & UI/UX"
+    ],
+    "tagline": "Free browser-based Photoshop alternative with layers, masks, PSD support, and smart edits.",
+    "description": "Powerful client-side image editor running right in your browser without installation—great for refining AI-generated images, removing backgrounds, and fixing layouts.",
+    "official_url": "https://www.photopea.com",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Core editor is completely free with ads (no signup required); optional paid plan removes ads.",
+    "requires_signup": false,
+    "runs_locally": false,
+    "strengths": [
+      "Zero signup and zero install—works directly in the browser",
+      "Opens and exports PSD, PNG, JPG, SVG, and PDF files",
+      "Essential precision touch-ups after generating AI images"
+    ],
+    "best_for": [
+      "photo editing",
+      "removing backgrounds",
+      "polishing AI images",
+      "fixing text on graphics",
+      "free Photoshop alternative"
+    ],
+    "keywords": [
+      "image",
+      "photo",
+      "photo editing",
+      "editor",
+      "photopea",
+      "photoshop",
+      "psd",
+      "layers",
+      "retouch",
+      "crop",
+      "resize",
+      "background",
+      "remove background",
+      "free",
+      "no signup"
+    ],
+    "limitations": [
+      "Ad-supported sidebar on the free version",
+      "Primarily a manual pro editor with lighter AI features than dedicated generators"
+    ],
+    "prompt_template": "Manual photo-editing plan for Photopea: {task}. Constraints: {constraints}. List layer setup, adjustment steps, clean export dimensions, and file format (PNG/JPG/WebP).",
+    "usage_steps": [
+      "Open photopea.com directly (no account needed).",
+      "Drag in your image or AI-generated draft to edit layers, masks, or text.",
+      "Use File → Export As to download optimized PNG/JPG/WebP output."
+    ],
+    "verification_note": "Official web application at photopea.com."
+  },
+  {
+    "slug": "upscale-media",
+    "name": "Upscale.media",
+    "vendor": "PixelBin",
+    "category": "AI Image Generation & Editing",
+    "subcategory": "AI Image Upscaling",
+    "secondary_categories": [],
+    "tagline": "Simple one-click AI image upscaler to enlarge and sharpen blurry photos in the browser.",
+    "description": "Quick browser utility for increasing image resolution (up to 4×), reducing compression artifacts, and preparing crisp visuals for slides, websites, or print.",
+    "official_url": "https://www.upscale.media",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free starter credits for personal upscaling; bulk API/high-volume processing requires paid credits.",
+    "requires_signup": false,
+    "runs_locally": false,
+    "strengths": [
+      "Instant drag-and-drop workflow with zero learning curve",
+      "Clean side-by-side comparison slider",
+      "Useful for sharpening low-res product photos or slide graphics"
+    ],
+    "best_for": [
+      "image enhancement",
+      "upscaling blurry photos",
+      "preparing print/slide images"
+    ],
+    "keywords": [
+      "image",
+      "upscale",
+      "enhance",
+      "enhancement",
+      "sharpen",
+      "blurry",
+      "resolution",
+      "photo editing",
+      "hd",
+      "4k",
+      "upscale.media"
+    ],
+    "limitations": [
+      "Limited free credits per account/session",
+      "Cannot recreate true photographic details absent from tiny originals"
+    ],
+    "prompt_template": "Image enhancement checklist for Upscale.media: {task}. Constraints: {constraints}. Recommend target scale (2x or 4x), enhance-quality toggle, and final export format.",
+    "usage_steps": [
+      "Upload your low-resolution JPG/PNG at upscale.media.",
+      "Select 2× or 4× upscale and compare the preview carefully.",
+      "Download and inspect text/faces closely for artifacts."
+    ],
+    "verification_note": "Official web application at upscale.media."
+  },
+  {
+    "slug": "figma",
+    "name": "Figma",
+    "vendor": "Figma",
+    "category": "AI Design & UI/UX",
+    "subcategory": "Interface Design & Prototyping",
+    "secondary_categories": [
+      "AI Website & App Builders",
+      "AI Presentations & Documents"
+    ],
+    "tagline": "Collaborative UI/UX design tool for wireframes, design systems, and interactive prototypes.",
+    "description": "Industry-standard browser workspace for designing websites, mobile apps, reusable component libraries, and clickable user flows before writing code.",
+    "official_url": "https://www.figma.com",
+    "developer_url": "https://help.figma.com",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free Starter plan covers personal files and learning with limits on active team files and dev mode.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Precision Auto Layout for responsive web and mobile screens",
+      "Clickable prototypes and easy share links for feedback",
+      "Massive community library of free UI kits and plugins"
+    ],
+    "best_for": [
+      "UI wireframes",
+      "app mockups",
+      "design systems",
+      "prototypes",
+      "handoff"
+    ],
+    "keywords": [
+      "design",
+      "ui",
+      "ux",
+      "figma",
+      "wireframe",
+      "mockup",
+      "prototype",
+      "website",
+      "app",
+      "interface",
+      "layout",
+      "design system",
+      "homepage",
+      "landing page",
+      "component"
+    ],
+    "limitations": [
+      "Starter plan limits number of editable team project files",
+      "Learning curve for beginners compared with template tools like Canva"
+    ],
+    "prompt_template": "UI/UX design plan for Figma: {task}. Constraints: {constraints}. List key screens, desktop/mobile grid, typography/color tokens, and primary user flow.",
+    "usage_steps": [
+      "Create a free Starter account at figma.com.",
+      "Draft low-fidelity greyscale frames first to lock hierarchy and flow.",
+      "Apply Auto Layout and link buttons in Prototype mode to test usability."
+    ],
+    "verification_note": "Official web application at figma.com."
+  },
+  {
+    "slug": "framer",
+    "name": "Framer",
+    "vendor": "Framer",
+    "category": "AI Design & UI/UX",
+    "subcategory": "Visual Website Design & Publishing",
+    "secondary_categories": [
+      "AI Website & App Builders",
+      "AI Marketing & Business"
+    ],
+    "tagline": "No-code web design canvas to build, animate, and publish modern marketing websites.",
+    "description": "Combines a Figma-like visual editor with responsive breakpoints, smooth animations, CMS support, and one-click hosting for portfolios and startup landing pages.",
+    "official_url": "https://www.framer.com",
+    "developer_url": "https://www.framer.com/developers/",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free plan lets you design and publish on a Framer subdomain with branding; custom domains require paid plans.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "High visual craft with responsive breakpoints and smooth motion",
+      "Familiar layout controls for Figma designers",
+      "Instant publishing and built-in SEO settings"
+    ],
+    "best_for": [
+      "startup landing pages",
+      "portfolios",
+      "animated marketing sites",
+      "no-code design"
+    ],
+    "keywords": [
+      "design",
+      "website",
+      "framer",
+      "landing page",
+      "portfolio",
+      "no-code",
+      "nocode",
+      "ui",
+      "ux",
+      "animation",
+      "web design",
+      "marketing site"
+    ],
+    "limitations": [
+      "Custom domain and removing Framer badge require paid plans",
+      "Not designed for complex backend web applications"
+    ],
+    "prompt_template": "Website layout brief for Framer: {task}. Constraints: {constraints}. Define hero headline, sections, responsive mobile rules, subtle motion cues, and primary CTA.",
+    "usage_steps": [
+      "Start with a blank canvas or free Framer template at framer.com.",
+      "Configure desktop, tablet, and phone breakpoints early.",
+      "Publish on the free preview link to test performance on real phones."
+    ],
+    "verification_note": "Official web application at framer.com."
+  },
+  {
+    "slug": "uizard",
+    "name": "Uizard",
+    "vendor": "Uizard (Miro)",
+    "category": "AI Design & UI/UX",
+    "subcategory": "AI Wireframing & Mockups",
+    "secondary_categories": [],
+    "tagline": "Beginner-friendly AI wireframing tool that turns text prompts or sketches into UI mockups.",
+    "description": "Designed for founders, PMs, and non-designers to quickly visualize app concepts, convert hand-drawn sketches into digital screens, and iterate on clickable flows.",
+    "official_url": "https://uizard.io",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free tier includes limited projects and AI generations; team exports and full libraries require paid plans.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Turns rough paper sketches or screenshots into editable wireframes",
+      "Fast learning curve for non-designers",
+      "Helpful for validating app ideas before engineering"
+    ],
+    "best_for": [
+      "early wireframes",
+      "sketch-to-UI",
+      "founder mockups",
+      "quick app concepts"
+    ],
+    "keywords": [
+      "design",
+      "ui",
+      "ux",
+      "uizard",
+      "wireframe",
+      "mockup",
+      "sketch",
+      "prototype",
+      "app idea",
+      "no-code",
+      "product manager"
+    ],
+    "limitations": [
+      "Less design precision and control than Figma",
+      "Free tier caps project count and AI generations"
+    ],
+    "prompt_template": "Uizard UI wireframe brief for: {task}. Constraints: {constraints}. Describe target platform (mobile/web), core screens, visual vibe, and essential actions per screen.",
+    "usage_steps": [
+      "Create an account at uizard.io and launch Autodesigner or upload a sketch.",
+      "Trim unnecessary widgets so the core user flow stays simple.",
+      "Share a preview link for stakeholder feedback before coding."
+    ],
+    "verification_note": "Official web application at uizard.io."
+  },
+  {
+    "slug": "whimsical",
+    "name": "Whimsical",
+    "vendor": "Whimsical",
+    "category": "AI Design & UI/UX",
+    "subcategory": "Diagrams, Flowcharts & Wireframes",
+    "secondary_categories": [
+      "AI Automation & Productivity",
+      "AI Presentations & Documents"
+    ],
+    "tagline": "Fast collaborative workspace for flowcharts, mind maps, sequence diagrams, and wireframes.",
+    "description": "Lightweight visual thinking app featuring AI-assisted diagram generation for product specs, system architectures, user journeys, and brainstorming boards.",
+    "official_url": "https://whimsical.com",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free workspace allows a small number of shared boards and starter AI actions.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Exceptionally clean flowcharts, mind maps, and architecture diagrams",
+      "Quick AI diagram scaffolding from short prompts",
+      "Easy embedding inside docs and project presentations"
+    ],
+    "best_for": [
+      "user flows",
+      "mind maps",
+      "system diagrams",
+      "early wireframes",
+      "product planning"
+    ],
+    "keywords": [
+      "design",
+      "diagram",
+      "flowchart",
+      "mind map",
+      "whimsical",
+      "wireframe",
+      "architecture",
+      "ux",
+      "user flow",
+      "brainstorm",
+      "planning",
+      "visual"
+    ],
+    "limitations": [
+      "Free plan limits total board items",
+      "Not meant for high-fidelity final UI graphics"
+    ],
+    "prompt_template": "Diagram outline for Whimsical: {task}. Constraints: {constraints}. Break into labeled nodes, decision branches, and concise labels suitable for a clean flowchart.",
+    "usage_steps": [
+      "Open a new board at whimsical.com and pick Flowchart or Wireframe.",
+      "Generate an initial skeleton with concise labels.",
+      "Export PNG/SVG to drop directly into your docs or slides."
+    ],
+    "verification_note": "Official web application at whimsical.com."
+  },
+  {
+    "slug": "perplexity",
+    "name": "Perplexity",
+    "vendor": "Perplexity AI",
+    "category": "AI Research & Knowledge",
+    "subcategory": "Cited Web Answer Engine",
+    "secondary_categories": [
+      "AI Chatbots & Assistants",
+      "AI Marketing & Business"
+    ],
+    "tagline": "AI search and answer engine combining live web research with clickable inline citations.",
+    "description": "Fast research companion for comparing tools, verifying up-to-date facts, checking official documentation, and compiling linked reading lists.",
+    "official_url": "https://www.perplexity.ai",
+    "developer_url": "https://docs.perplexity.ai",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free access includes unlimited standard searches and limited daily Pro searches. No mandatory signup for basic queries.",
+    "requires_signup": false,
+    "runs_locally": false,
+    "strengths": [
+      "Inline clickable citations make fact-checking effortless",
+      "Great for comparing pricing, docs, and recent developments",
+      "Works immediately without forcing account creation"
+    ],
+    "best_for": [
+      "cited research",
+      "fact-checking",
+      "competitor research",
+      "tool comparison",
+      "market research"
+    ],
+    "keywords": [
+      "research",
+      "search",
+      "perplexity",
+      "citation",
+      "cite",
+      "source",
+      "sources",
+      "verify",
+      "fact check",
+      "market",
+      "competitor",
+      "compare",
+      "news",
+      "latest",
+      "docs",
+      "literature"
+    ],
+    "limitations": [
+      "Always click through primary cited links—summaries can misread fine print",
+      "Pro deep-research searches are capped on the free tier"
+    ],
+    "prompt_template": "Research this question with primary official sources: {task}. Constraints: {constraints}. Separate verified facts from unknowns, cite direct links, and flag items needing manual verification.",
+    "usage_steps": [
+      "Visit perplexity.ai and frame a specific, verifiable question.",
+      "Click cited primary sources to confirm numbers, dates, and pricing.",
+      "Ask follow-up questions to narrow comparisons or risks."
+    ],
+    "verification_note": "Official web application at perplexity.ai."
+  },
+  {
+    "slug": "notebooklm",
+    "name": "NotebookLM",
+    "vendor": "Google",
+    "category": "AI Research & Knowledge",
+    "subcategory": "Source-Grounded Research Notebook",
+    "secondary_categories": [
+      "AI Education & Learning",
+      "AI Presentations & Documents"
+    ],
+    "tagline": "Source-grounded AI notebook that answers, summarizes, and teaches strictly from your files.",
+    "description": "Upload PDFs, lecture notes, Google Docs, or URLs and ask focused questions with direct passage citations, study guides, FAQs, and audio overviews.",
+    "official_url": "https://notebook.google.com",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free with a Google account; limits apply to notebooks and sources per notebook. Check current quotas on notebooklm.google.com.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Stays strictly grounded in your uploaded sources with passage citations",
+      "Generates study guides, timelines, FAQs, and audio overviews",
+      "Excellent for PDF synthesis, exam prep, and research review"
+    ],
+    "best_for": [
+      "PDF to notes",
+      "exam study guides",
+      "literature review",
+      "grounded Q&A",
+      "lecture synthesis"
+    ],
+    "keywords": [
+      "research",
+      "notebooklm",
+      "pdf",
+      "pdfs",
+      "notes",
+      "study",
+      "exam",
+      "exams",
+      "lecture",
+      "syllabus",
+      "book",
+      "paper",
+      "papers",
+      "document",
+      "summarize",
+      "synthesis",
+      "source",
+      "faq",
+      "audio overview"
+    ],
+    "limitations": [
+      "Answers only from provided sources—not a replacement for live web search",
+      "Very large or poorly scanned PDFs may parse imperfectly"
+    ],
+    "prompt_template": "Using only the uploaded sources, help me with: {task}. Constraints: {constraints}. Cite the exact passage for each point and highlight any gaps where the sources lack answers.",
+    "usage_steps": [
+      "Create a notebook at notebooklm.google.com and upload clean PDFs or notes.",
+      "Ask for structured summaries, exam quizzes, or contradictions across docs.",
+      "Click inline citations to inspect original source passages."
+    ],
+    "verification_note": "Official web application at notebooklm.google.com."
+  },
+  {
+    "slug": "elicit",
+    "name": "Elicit",
+    "vendor": "Elicit",
+    "category": "AI Research & Knowledge",
+    "subcategory": "Academic Literature Assistant",
+    "secondary_categories": [
+      "AI Education & Learning"
+    ],
+    "tagline": "AI research assistant that finds peer-reviewed papers and extracts findings into structured tables.",
+    "description": "Purpose-built for systematic literature reviews—search academic papers by research question, compare methodology and sample size, and screen PDFs quickly.",
+    "official_url": "https://elicit.com",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free tier includes basic paper discovery and limited PDF/data extraction credits.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Searches academic papers semantically, not just exact keywords",
+      "Builds side-by-side comparison tables of methodology and outcomes",
+      "Speeds up literature review screening for theses and papers"
+    ],
+    "best_for": [
+      "literature reviews",
+      "academic research",
+      "evidence synthesis",
+      "thesis prep"
+    ],
+    "keywords": [
+      "research",
+      "elicit",
+      "academic",
+      "paper",
+      "papers",
+      "literature review",
+      "thesis",
+      "citation",
+      "journal",
+      "scientific",
+      "evidence",
+      "systematic review"
+    ],
+    "limitations": [
+      "Full-text extraction depends on open-access PDFs or manual uploads",
+      "Always read the original paper before citing conclusions"
+    ],
+    "prompt_template": "Academic literature query for Elicit: {task}. Constraints: {constraints}. Frame as a clear research question and list key table columns to extract (method, sample, key finding, limitations).",
+    "usage_steps": [
+      "Enter a clear research question at elicit.com.",
+      "Filter by year, study type, or open-access availability.",
+      "Download original PDFs to verify exact figures before citing."
+    ],
+    "verification_note": "Official web application at elicit.com."
+  },
+  {
+    "slug": "consensus",
+    "name": "Consensus",
+    "vendor": "Consensus",
+    "category": "AI Research & Knowledge",
+    "subcategory": "Evidence-Based Scientific Search",
+    "secondary_categories": [
+      "AI Education & Learning"
+    ],
+    "tagline": "AI search engine that surfaces answers directly from peer-reviewed scientific research.",
+    "description": "Queries millions of academic papers to show consensus meters, key claims, study design filters, and direct paper citations.",
+    "official_url": "https://consensus.app",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free tier allows unlimited basic searches with limited monthly Pro analyses and Copilot summaries.",
+    "requires_signup": false,
+    "runs_locally": false,
+    "strengths": [
+      "Consensus meter summarizes whether studies generally agree or conflict",
+      "Filters by study design (RCT, meta-analysis, human study)",
+      "Direct links to peer-reviewed DOIs and abstracts"
+    ],
+    "best_for": [
+      "science fact-checking",
+      "evidence-based essays",
+      "health/psychology research",
+      "quick paper lookups"
+    ],
+    "keywords": [
+      "research",
+      "consensus",
+      "science",
+      "scientific",
+      "paper",
+      "papers",
+      "study",
+      "evidence",
+      "peer reviewed",
+      "academic",
+      "citation",
+      "thesis",
+      "journal"
+    ],
+    "limitations": [
+      "Not meant for real-time news, product pricing, or software docs",
+      "Abstract summaries may miss nuances inside full-text methods"
+    ],
+    "prompt_template": "Frame this as a testable scientific question for Consensus: {task}. Constraints: {constraints}. Ask for meta-analyses first and note conflicting study findings.",
+    "usage_steps": [
+      "Ask a yes/no or relationship question at consensus.app.",
+      "Filter to strong study types and recent publication years.",
+      "Open original papers for exact quotes and limitations."
+    ],
+    "verification_note": "Official web application at consensus.app."
+  },
+  {
+    "slug": "semantic-scholar",
+    "name": "Semantic Scholar",
+    "vendor": "Allen Institute for AI (Ai2)",
+    "category": "AI Research & Knowledge",
+    "subcategory": "Free Scholarly Search Engine",
+    "secondary_categories": [
+      "AI Education & Learning"
+    ],
+    "tagline": "Free AI-powered academic search engine with TLDR summaries and citation graphs.",
+    "description": "Non-profit scholarly discovery platform indexing over 200M research papers with semantic recommendations, influential citation tracking, and open-access PDF links.",
+    "official_url": "https://www.semanticscholar.org",
+    "developer_url": "https://api.semanticscholar.org",
+    "has_web_interface": true,
+    "pricing_model": "Free",
+    "has_free_tier": true,
+    "free_tier_note": "100% free scholarly search engine maintained by the non-profit Allen Institute for AI.",
+    "requires_signup": false,
+    "runs_locally": false,
+    "strengths": [
+      "Completely free with zero paywalls for search, TLDRs, and citation graphs",
+      "Highlights influential citations rather than raw count alone",
+      "Links straight to open-access PDFs when available"
+    ],
+    "best_for": [
+      "finding research papers",
+      "citation tracking",
+      "computer science & biomed research",
+      "free academic discovery"
+    ],
+    "keywords": [
+      "research",
+      "semantic scholar",
+      "paper",
+      "papers",
+      "academic",
+      "free",
+      "citation",
+      "scholar",
+      "science",
+      "literature",
+      "thesis",
+      "journal",
+      "pdf"
+    ],
+    "limitations": [
+      "Interface is geared toward discovery rather than interactive chat",
+      "Publisher-paywalled full texts still require institutional access"
+    ],
+    "prompt_template": "Search strategy for Semantic Scholar: {task}. Constraints: {constraints}. Provide 3–5 targeted academic keywords, date filters, and seed-paper selection criteria.",
+    "usage_steps": [
+      "Search topics or author names directly at semanticscholar.org (no account required).",
+      "Skim TLDR snippets and check Influential Citations to find landmark papers.",
+      "Save bibtex/APA citations directly for your bibliography."
+    ],
+    "verification_note": "Official web platform at semanticscholar.org."
+  },
+  {
+    "slug": "connected-papers",
+    "name": "Connected Papers",
+    "vendor": "Connected Papers",
+    "category": "AI Research & Knowledge",
+    "subcategory": "Visual Citation Graph Explorer",
+    "secondary_categories": [
+      "AI Education & Learning"
+    ],
+    "tagline": "Visual graph tool that maps related academic papers around any single seed paper.",
+    "description": "Helps researchers and students quickly discover prior foundational work and newer derivative papers using an interactive similarity graph.",
+    "official_url": "https://www.connectedpapers.com",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free tier allows generating a small number of visual graphs per month (no signup needed for initial exploration).",
+    "requires_signup": false,
+    "runs_locally": false,
+    "strengths": [
+      "Intuitive visual map of an entire research subfield",
+      "Quickly identifies foundational prior works and latest derivative studies",
+      "Great companion after finding one strong paper in Semantic Scholar"
+    ],
+    "best_for": [
+      "mapping a research field",
+      "literature discovery",
+      "finding foundational papers"
+    ],
+    "keywords": [
+      "research",
+      "connected papers",
+      "citation graph",
+      "paper",
+      "papers",
+      "academic",
+      "literature",
+      "visual",
+      "thesis",
+      "discovery"
+    ],
+    "limitations": [
+      "Free monthly graph cap is small",
+      "Requires a good starting seed paper (DOI, title, or URL)"
+    ],
+    "prompt_template": "Literature mapping plan using Connected Papers: {task}. Constraints: {constraints}. Explain how to select the seed paper, identify clusters, and shortlist 5 key works.",
+    "usage_steps": [
+      "Paste one strong paper title or DOI at connectedpapers.com.",
+      "Inspect the brightest clusters and check Prior Works / Derivative Works.",
+      "Export references to your bibliography manager."
+    ],
+    "verification_note": "Official web application at connectedpapers.com."
+  },
+  {
+    "slug": "julius-ai",
+    "name": "Julius AI",
+    "vendor": "Julius AI",
+    "category": "AI Data Analysis & Visualization",
+    "subcategory": "Conversational Spreadsheet & Data Analyst",
+    "secondary_categories": [
+      "AI Research & Knowledge",
+      "AI Automation & Productivity"
+    ],
+    "tagline": "AI data analyst that inspects CSV/Excel files, runs Python stats, and builds charts.",
+    "description": "Upload spreadsheets or datasets and ask plain-English questions to clean columns, compute trends, run regressions, and generate downloadable charts without writing code.",
+    "official_url": "https://julius.ai",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free plan includes a modest number of monthly messages; heavier analysis and large datasets require paid plans.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Runs real Python/pandas analysis behind the scenes for reliable math",
+      "Generates clean charts and cleaned CSV downloads",
+      "Low barrier for non-coders working with Excel or CSV reports"
+    ],
+    "best_for": [
+      "CSV & Excel analysis",
+      "business reporting",
+      "sales trends",
+      "statistical summaries",
+      "charts"
+    ],
+    "keywords": [
+      "data",
+      "data analysis",
+      "analyze",
+      "analysis",
+      "csv",
+      "excel",
+      "spreadsheet",
+      "chart",
+      "charts",
+      "graph",
+      "julius",
+      "statistics",
+      "stats",
+      "sales",
+      "report",
+      "visualization",
+      "pandas"
+    ],
+    "limitations": [
+      "Free monthly message cap runs out quickly on multi-step cleaning",
+      "Avoid uploading confidential PII or unredacted financial records"
+    ],
+    "prompt_template": "Data analysis prompt for Julius AI: {task}. Constraints: {constraints}. First check missing values and column types, compute key metrics, build 2 clear labeled charts, and summarize caveats.",
+    "usage_steps": [
+      "Anonymize sensitive names/IDs before uploading your CSV or XLSX at julius.ai.",
+      "Ask Julius to show the summary stats and data quality checks first.",
+      "Spot-check key totals against Excel before putting charts in a deck."
+    ],
+    "verification_note": "Official web application at julius.ai."
+  },
+  {
+    "slug": "flourish",
+    "name": "Flourish",
+    "vendor": "Canva",
+    "category": "AI Data Analysis & Visualization",
+    "subcategory": "Interactive Charts & Data Storytelling",
+    "secondary_categories": [
+      "AI Presentations & Documents"
+    ],
+    "tagline": "No-code data visualization studio for interactive charts, maps, and animated stories.",
+    "description": "Upload clean CSV/Excel data to build publication-quality bar chart races, maps, scatter plots, and scrollytelling visuals ready to embed or drop into slides.",
+    "official_url": "https://flourish.studio",
+    "developer_url": "https://developers.flourish.studio",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free plan lets you create and publish public visualizations; private projects require paid plans.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Beautiful interactive charts with zero coding required",
+      "Great animated storytelling templates (bar races, maps, hierarchies)",
+      "Embeds cleanly into websites, articles, and Canva decks"
+    ],
+    "best_for": [
+      "interactive charts",
+      "data storytelling",
+      "maps",
+      "report visuals",
+      "journalism graphics"
+    ],
+    "keywords": [
+      "data",
+      "visualization",
+      "chart",
+      "charts",
+      "graph",
+      "flourish",
+      "interactive",
+      "storytelling",
+      "map",
+      "csv",
+      "excel",
+      "dashboard",
+      "report",
+      "infographic"
+    ],
+    "limitations": [
+      "Visualizations published on the free tier are publicly visible",
+      "Data should be cleaned first (pair with Julius AI or Excel)"
+    ],
+    "prompt_template": "Visualization plan for Flourish: {task}. Constraints: {constraints}. Recommend the clearest chart type, required CSV columns, title/subtitle insight, and annotation cues.",
+    "usage_steps": [
+      "Clean and reshape your CSV/spreadsheet columns first.",
+      "Pick a chart template at flourish.studio and map columns to axes/labels.",
+      "Write an insight-driven headline and avoid publishing private data on free plans."
+    ],
+    "verification_note": "Official web application at flourish.studio."
+  },
+  {
+    "slug": "datawrapper",
+    "name": "Datawrapper",
+    "vendor": "Datawrapper",
+    "category": "AI Data Analysis & Visualization",
+    "subcategory": "Clean Publication Charts & Maps",
+    "secondary_categories": [
+      "AI Presentations & Documents"
+    ],
+    "tagline": "Fast, accessible chart, map, and table builder trusted by newsrooms and analysts.",
+    "description": "Paste data straight from spreadsheets to produce crisp, mobile-friendly charts, choropleth maps, and sortable tables with strong readability defaults.",
+    "official_url": "https://www.datawrapper.de",
+    "developer_url": "https://developer.datawrapper.de",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Generous free tier allows unlimited charts, maps, and tables with small attribution and PNG/embed export.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Exceptionally crisp typography, colorblind-safe palettes, and mobile legibility",
+      "Built-in regional/world map templates for geographic data",
+      "Fast paste-from-Excel workflow with zero clutter"
+    ],
+    "best_for": [
+      "clean charts",
+      "maps",
+      "report tables",
+      "academic & news visuals"
+    ],
+    "keywords": [
+      "data",
+      "visualization",
+      "chart",
+      "charts",
+      "map",
+      "table",
+      "datawrapper",
+      "csv",
+      "excel",
+      "report",
+      "analytics",
+      "publication",
+      "graph"
+    ],
+    "limitations": [
+      "Designed for static/lightly interactive editorial charts rather than live BI dashboards",
+      "Exports include Datawrapper attribution on the free plan"
+    ],
+    "prompt_template": "Datawrapper chart brief for: {task}. Constraints: {constraints}. Suggest optimal chart/map type, clean column headers, accessible colors, and concise takeaway headline.",
+    "usage_steps": [
+      "Paste table rows directly from Google Sheets or Excel at datawrapper.de.",
+      "Check automatic number formatting, units, and source credit.",
+      "Export PNG/SVG for presentations or copy responsive embed code."
+    ],
+    "verification_note": "Official web application at datawrapper.de."
+  },
+  {
+    "slug": "khanmigo",
+    "name": "Khanmigo",
+    "vendor": "Khan Academy",
+    "category": "AI Education & Learning",
+    "subcategory": "Socratic AI Tutor",
+    "secondary_categories": [],
+    "tagline": "Guided Socratic AI tutor built by Khan Academy to help students learn instead of copying answers.",
+    "description": "Designed around safe pedagogy—coaches learners step by step through math, science, coding, and writing while also providing free tools for teachers.",
+    "official_url": "https://www.khanmigo.ai",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free for eligible teachers (check region availability); learners typically require a low-cost subscription/donation. Verify on khanmigo.ai.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Asks guiding questions so students genuinely understand concepts",
+      "Directly grounded inside Khan Academy's vetted curriculum",
+      "Dedicated lesson-planning tools for educators"
+    ],
+    "best_for": [
+      "math tutoring",
+      "exam coaching",
+      "teaching lesson plans",
+      "guided learning"
+    ],
+    "keywords": [
+      "education",
+      "learn",
+      "learning",
+      "tutor",
+      "khanmigo",
+      "khan academy",
+      "study",
+      "math",
+      "science",
+      "student",
+      "teacher",
+      "exam",
+      "homework",
+      "coaching"
+    ],
+    "limitations": [
+      "Regional availability varies outside the US/select countries",
+      "Learner access is generally paid—free primarily for verified teachers"
+    ],
+    "prompt_template": "Socratic study session plan for Khanmigo: {task}. Constraints: {constraints}. List the prerequisite topics to confirm, practice problem types, and common misconceptions to check.",
+    "usage_steps": [
+      "Check regional eligibility and current pricing at khanmigo.ai.",
+      "Bring a specific concept or practice problem rather than asking for final answers.",
+      "Explain each step in your own words to lock in retention."
+    ],
+    "verification_note": "Official product site at khanmigo.ai."
+  },
+  {
+    "slug": "quizlet",
+    "name": "Quizlet",
+    "vendor": "Quizlet",
+    "category": "AI Education & Learning",
+    "subcategory": "Flashcards & Active Recall",
+    "secondary_categories": [],
+    "tagline": "Study platform turning notes into interactive flashcards, practice quizzes, and spaced repetition.",
+    "description": "Popular among students preparing for exams—create or explore flashcard sets, test yourself with active recall modes, and turn lecture notes into study quizzes.",
+    "official_url": "https://quizlet.com",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Core flashcards are free; unlimited AI Learn/Test rounds and ad-free study require Quizlet Plus.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Fast active-recall study loops across web and mobile",
+      "Huge library of existing community decks for common exams",
+      "Helps memorize definitions, terms, and formulas efficiently"
+    ],
+    "best_for": [
+      "exam memorization",
+      "flashcards",
+      "vocabulary",
+      "practice tests"
+    ],
+    "keywords": [
+      "education",
+      "learn",
+      "study",
+      "exam",
+      "exams",
+      "flashcard",
+      "flashcards",
+      "quiz",
+      "quizlet",
+      "memorize",
+      "revision",
+      "student",
+      "test prep"
+    ],
+    "limitations": [
+      "AI-generated Learn/Test rounds are capped tightly on free accounts",
+      "Community decks can contain errors—double-check against your syllabus"
+    ],
+    "prompt_template": "Flashcard deck outline for Quizlet: {task}. Constraints: {constraints}. Create concise Term → Definition pairs focused on high-yield exam concepts and tricky distinctions.",
+    "usage_steps": [
+      "Generate a clean term/definition list from your notes (e.g., via NotebookLM).",
+      "Import into a new set at quizlet.com.",
+      "Practice in short spaced sessions instead of cramming once."
+    ],
+    "verification_note": "Official web application at quizlet.com."
+  },
+  {
+    "slug": "duolingo",
+    "name": "Duolingo",
+    "vendor": "Duolingo",
+    "category": "AI Education & Learning",
+    "subcategory": "Gamified Language Learning",
+    "secondary_categories": [],
+    "tagline": "Habit-driven language learning app offering bite-sized daily lessons and optional AI practice.",
+    "description": "Accessible web and mobile platform teaching 40+ languages (plus math and music) through short interactive drills, streak mechanics, and spaced review.",
+    "official_url": "https://www.duolingo.com",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Core courses are free with ads and energy/heart limits; AI Roleplay/Video Call features require Duolingo Max (paid).",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Low-friction 5-minute daily practice builds strong consistency",
+      "Free access to dozens of language courses",
+      "Clear audio, reading, and speaking drills on web and phone"
+    ],
+    "best_for": [
+      "learning a new language",
+      "daily vocabulary habit",
+      "beginner speaking practice"
+    ],
+    "keywords": [
+      "education",
+      "learn",
+      "language",
+      "duolingo",
+      "spanish",
+      "french",
+      "german",
+      "japanese",
+      "english",
+      "vocabulary",
+      "speaking",
+      "beginner",
+      "habit"
+    ],
+    "limitations": [
+      "Advanced AI conversation practice sits behind the paid Max tier",
+      "Best paired with real listening/speaking practice for fluency"
+    ],
+    "prompt_template": "Language learning routine pairing Duolingo with real practice: {task}. Constraints: {constraints}. Outline daily drills, grammar checkpoints, and speaking practice goals.",
+    "usage_steps": [
+      "Choose your target language and daily goal at duolingo.com.",
+      "Pair short Duolingo lessons with real podcasts or short writing prompts.",
+      "Review weak vocabulary regularly instead of chasing streaks alone."
+    ],
+    "verification_note": "Official web application at duolingo.com."
+  },
+  {
+    "slug": "runway",
+    "name": "Runway",
+    "vendor": "Runway AI",
+    "category": "AI Video Generation & Editing",
+    "subcategory": "AI Video Generation & VFX",
+    "secondary_categories": [
+      "AI 3D & Animation",
+      "AI Marketing & Business"
+    ],
+    "tagline": "AI filmmaking and video generation studio for text-to-video, image-to-video, and VFX.",
+    "description": "Creative video platform offering cinematic text-to-video and image-to-video models, motion brush controls, background removal, and browser-based timeline editing.",
+    "official_url": "https://runway.com",
+    "developer_url": "https://docs.dev.runwayml.com",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free account grants limited one-time starter credits (with watermarks on some exports). Ongoing generation requires paid plans.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "High-quality cinematic text-to-video and image-to-video clips",
+      "Built-in creative tools like background removal and inpainting",
+      "Camera motion controls tailored for promotional shots"
+    ],
+    "best_for": [
+      "promotional video clips",
+      "AI video generation",
+      "creative b-roll",
+      "short film scenes"
+    ],
+    "keywords": [
+      "video",
+      "video generation",
+      "runway",
+      "text-to-video",
+      "image-to-video",
+      "promo",
+      "promotional",
+      "commercial",
+      "ad",
+      "b-roll",
+      "film",
+      "cinematic",
+      "vfx",
+      "animation",
+      "reel",
+      "shorts"
+    ],
+    "limitations": [
+      "Free starter credits do not renew monthly and run out fast",
+      "Best suited for short clips assembled in an editor like CapCut or Descript"
+    ],
+    "prompt_template": "Runway video shot prompt for: {task}. Constraints: {constraints}. Describe single clear camera move, subject action, lighting mood, environment, and 5–10 second pacing.",
+    "usage_steps": [
+      "Sign up at runwayml.com and plan a shot list of short 5-second clips.",
+      "Generate key images first if you want consistent brand visuals before image-to-video.",
+      "Download clips and assemble with music/voiceover in CapCut or Descript."
+    ],
+    "verification_note": "Official product website at runwayml.com."
+  },
+  {
+    "slug": "kling-ai",
+    "name": "Kling AI",
+    "vendor": "Kuaishou",
+    "category": "AI Video Generation & Editing",
+    "subcategory": "AI Video Generation",
+    "secondary_categories": [
+      "AI 3D & Animation",
+      "AI Marketing & Business"
+    ],
+    "tagline": "AI video generator producing smooth, realistic motion for product ads and storytelling.",
+    "description": "Web platform supporting text-to-video and image-to-video with natural physics, camera movement controls, and strong visual consistency for marketing clips.",
+    "official_url": "https://kling.ai",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Offers limited free generation credits with slower queues and watermarks; verify current allowances on klingai.com.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Smooth realistic physics and natural human/object motion",
+      "Supports both text-to-video and product image-to-video",
+      "Good visual quality for social ads and creative teasers"
+    ],
+    "best_for": [
+      "realistic AI video",
+      "product promos",
+      "social reels",
+      "image-to-video"
+    ],
+    "keywords": [
+      "video",
+      "video generation",
+      "kling",
+      "text-to-video",
+      "image-to-video",
+      "promo",
+      "promotional",
+      "product video",
+      "ad",
+      "realistic",
+      "motion",
+      "reel",
+      "shorts"
+    ],
+    "limitations": [
+      "Free queues can be slow during high traffic",
+      "Free exports include watermarking and resolution limits"
+    ],
+    "prompt_template": "Kling AI video prompt for: {task}. Constraints: {constraints}. Keep one focal subject, specify smooth camera angle, physical motion, lighting, and vertical or landscape framing.",
+    "usage_steps": [
+      "Open klingai.com and pick Image-to-Video for higher product consistency.",
+      "Keep prompts concise and focused on one action per clip.",
+      "Export clips and edit together with narration and captions."
+    ],
+    "verification_note": "Official product website at klingai.com."
+  },
+  {
+    "slug": "pika",
+    "name": "Pika",
+    "vendor": "Pika Labs",
+    "category": "AI Video Generation & Editing",
+    "subcategory": "Stylized Video & Effects",
+    "secondary_categories": [
+      "AI 3D & Animation"
+    ],
+    "tagline": "Playful AI video creator for animated clips, stylized effects, and quick social visuals.",
+    "description": "Browser-based video generator built for rapid creative iteration, stylized animations, scene modifications, and fun social-ready effects.",
+    "official_url": "https://pika.art",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free starter credits available with lower resolution and watermarks; verify current limits on pika.art.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Fast turnaround for creative short clips and effects",
+      "Intuitive controls for modifying objects or styles in video",
+      "Great for playful reels, memes, and animated teasers"
+    ],
+    "best_for": [
+      "animated shorts",
+      "social effects",
+      "stylized promos",
+      "quick video experiments"
+    ],
+    "keywords": [
+      "video",
+      "video generation",
+      "pika",
+      "animation",
+      "shorts",
+      "reels",
+      "creative",
+      "effects",
+      "text-to-video",
+      "image-to-video",
+      "social"
+    ],
+    "limitations": [
+      "Less suited for long-form polished corporate videos",
+      "Free plan carries watermarks and strict monthly credits"
+    ],
+    "prompt_template": "Pika creative video brief for: {task}. Constraints: {constraints}. Specify visual style, single dynamic action, framing, and mood for a short social-ready clip.",
+    "usage_steps": [
+      "Sign in at pika.art and upload a reference frame or write a short prompt.",
+      "Use effect presets carefully so output fits your brand tone.",
+      "Combine multiple short clips in CapCut with captions and audio."
+    ],
+    "verification_note": "Official web application at pika.art."
+  },
+  {
+    "slug": "capcut",
+    "name": "CapCut",
+    "vendor": "ByteDance",
+    "category": "AI Video Generation & Editing",
+    "subcategory": "Social Video Editing & Captions",
+    "secondary_categories": [
+      "AI Marketing & Business",
+      "AI Transcription & Translation"
+    ],
+    "tagline": "Accessible video editor with AI auto-captions, templates, and reels/shorts tools.",
+    "description": "Popular web, desktop, and mobile editor designed for small businesses and creators assembling promotional videos, TikTok/Reels/Shorts, subtitles, and voiceovers quickly.",
+    "official_url": "https://www.capcut.com",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Core editor is free; many Pro templates, effects, and auto-caption exports increasingly require CapCut Pro.",
+    "requires_signup": false,
+    "runs_locally": false,
+    "strengths": [
+      "Fast vertical (9:16) and widescreen (16:9) editing for promos and reels",
+      "Built-in auto-captions, text-to-speech, and background removal",
+      "Beginner-friendly templates for small business ads"
+    ],
+    "best_for": [
+      "promotional videos",
+      "reels and shorts",
+      "video editing",
+      "social ads",
+      "auto-captions"
+    ],
+    "keywords": [
+      "video",
+      "video editing",
+      "editor",
+      "capcut",
+      "reels",
+      "shorts",
+      "tiktok",
+      "instagram",
+      "youtube",
+      "promo",
+      "promotional",
+      "small business",
+      "ad",
+      "commercial",
+      "captions",
+      "subtitles",
+      "edit"
+    ],
+    "limitations": [
+      "Pro-badged effects/assets block free export unless swapped out",
+      "Check commercial music licensing before running paid ads"
+    ],
+    "prompt_template": "CapCut video editing blueprint for: {task}. Constraints: {constraints}. Provide a 30–60s storyboard with hook (0–3s), scene cuts, on-screen text overlays, caption style, and CTA.",
+    "usage_steps": [
+      "Open capcut.com (or desktop app) and select 9:16 for Reels/Shorts or 16:9 for YouTube.",
+      "Filter for Free-only assets/templates before assembling clips and voiceover.",
+      "Review auto-captions for typos and export in 1080p MP4."
+    ],
+    "verification_note": "Official product website at capcut.com."
+  },
+  {
+    "slug": "descript",
+    "name": "Descript",
+    "vendor": "Descript",
+    "category": "AI Video Generation & Editing",
+    "subcategory": "Transcript-Based Video & Podcast Editing",
+    "secondary_categories": [
+      "AI Audio, Music & Voice",
+      "AI Transcription & Translation"
+    ],
+    "tagline": "Edit videos and podcasts like a text document—with Studio Sound and filler removal.",
+    "description": "Innovative editor that transcribes footage so you can cut video by deleting words, remove filler words, enhance audio quality, and repurpose long videos into clips.",
+    "official_url": "https://www.descript.com",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free tier includes limited monthly media/transcription hours and 720p watermarked exports on some plans.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Edit talking-head videos and podcasts simply by editing text",
+      "One-click filler word ('um', 'uh') removal and Studio Sound audio polish",
+      "Creates short social clips and burned-in captions quickly"
+    ],
+    "best_for": [
+      "talking-head video editing",
+      "podcasts",
+      "tutorials",
+      "product demos",
+      "repurposing clips"
+    ],
+    "keywords": [
+      "video",
+      "video editing",
+      "podcast",
+      "descript",
+      "transcript",
+      "audio",
+      "studio sound",
+      "filler words",
+      "youtube",
+      "tutorial",
+      "demo",
+      "captions",
+      "edit"
+    ],
+    "limitations": [
+      "Free tier export resolution and monthly media minutes are capped",
+      "Less suited for heavy VFX or cinematic timeline compositing"
+    ],
+    "prompt_template": "Video editing & script polish plan for Descript: {task}. Constraints: {constraints}. Structure the talking points, cuts to remove fluff, caption callouts, and short clip highlights.",
+    "usage_steps": [
+      "Upload your recorded footage or screen demo at descript.com.",
+      "Delete rambling phrases directly from the generated transcript.",
+      "Run Studio Sound and export horizontal or vertical highlight clips."
+    ],
+    "verification_note": "Official product website at descript.com."
+  },
+  {
+    "slug": "heygen",
+    "name": "HeyGen",
+    "vendor": "HeyGen",
+    "category": "AI Video Generation & Editing",
+    "subcategory": "AI Avatar & Spokesperson Video",
+    "secondary_categories": [
+      "AI Marketing & Business",
+      "AI Transcription & Translation"
+    ],
+    "tagline": "Create spokesperson, product explainer, and translated videos with realistic AI avatars.",
+    "description": "Web platform converting written scripts into presenter-led promotional, onboarding, and multilingual marketing videos without cameras or studio lighting.",
+    "official_url": "https://www.heygen.com",
+    "developer_url": "https://docs.heygen.com",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free tier allows a very small number of short watermarked videos per month; regular business usage requires paid plans.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Turns marketing or training scripts into presenter videos in minutes",
+      "Strong multilingual video translation and lip-sync",
+      "No camera, lighting, or recording studio needed"
+    ],
+    "best_for": [
+      "small business promo videos",
+      "product explainers",
+      "onboarding videos",
+      "multilingual ads"
+    ],
+    "keywords": [
+      "video",
+      "avatar",
+      "spokesperson",
+      "heygen",
+      "promo",
+      "promotional",
+      "business",
+      "marketing",
+      "explainer",
+      "presenter",
+      "translate",
+      "lip sync",
+      "commercial",
+      "ad"
+    ],
+    "limitations": [
+      "Free tier is tightly capped with HeyGen watermark",
+      "Overly polished AI avatars should be disclosed transparently where appropriate"
+    ],
+    "prompt_template": "Write a natural 45–60 second spokesperson script for HeyGen: {task}. Constraints: {constraints}. Use short conversational sentences, a clear opening hook, value proof, and one crisp CTA.",
+    "usage_steps": [
+      "Draft and tighten your spoken script first to avoid wasting free video minutes.",
+      "Pick a stock avatar and clean background layout at heygen.com.",
+      "Preview pronunciation carefully before rendering the final video."
+    ],
+    "verification_note": "Official web application at heygen.com."
+  },
+  {
+    "slug": "synthesia",
+    "name": "Synthesia",
+    "vendor": "Synthesia",
+    "category": "AI Video Generation & Editing",
+    "subcategory": "Corporate Training & Presenter Video",
+    "secondary_categories": [
+      "AI Education & Learning",
+      "AI Marketing & Business"
+    ],
+    "tagline": "AI video platform for training modules, SOP walkthroughs, and business explainers.",
+    "description": "Browser studio combining AI presenters, slide-like layouts, screen recordings, and localization across dozens of languages for teams and educators.",
+    "official_url": "https://www.synthesia.io",
+    "developer_url": "https://docs.synthesia.io",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Offers a limited free plan with a few minutes of monthly video generation; business features require paid plans.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Clean slide + presenter format great for tutorials and onboarding",
+      "Supports easy script edits without re-filming",
+      "Strong multi-language narration options"
+    ],
+    "best_for": [
+      "training videos",
+      "SOP tutorials",
+      "product explainers",
+      "course lessons"
+    ],
+    "keywords": [
+      "video",
+      "synthesia",
+      "training",
+      "corporate",
+      "explainer",
+      "avatar",
+      "presenter",
+      "course",
+      "education",
+      "tutorial",
+      "business",
+      "onboarding"
+    ],
+    "limitations": [
+      "Free allowance covers only a couple minutes of video",
+      "Formal corporate tone—less flexible for dynamic viral reels"
+    ],
+    "prompt_template": "Synthesia explainer video storyboard for: {task}. Constraints: {constraints}. Break into 4–5 short scenes with slide text (under 15 words) and natural presenter narration.",
+    "usage_steps": [
+      "Write concise scene scripts and pick matching visuals at synthesia.io.",
+      "Keep on-screen text short so viewers focus on narration.",
+      "Review pacing and pronunciation before generating final output."
+    ],
+    "verification_note": "Official web application at synthesia.io."
+  },
+  {
+    "slug": "luma-dream-machine",
+    "name": "Luma Dream Machine",
+    "vendor": "Luma AI",
+    "category": "AI Video Generation & Editing",
+    "subcategory": "Cinematic Video & Keyframes",
+    "secondary_categories": [
+      "AI 3D & Animation"
+    ],
+    "tagline": "Fast AI video creator for cinematic motion, camera transitions, and keyframe loops.",
+    "description": "Web platform turning text descriptions or start/end keyframe images into smooth, realistic video shots ideal for storytelling, moodboards, and visual promos.",
+    "official_url": "https://lumalabs.ai/dream-machine",
+    "developer_url": "https://docs.lumalabs.ai",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free access offers limited monthly/queued generations; commercial watermark-free use requires paid tiers.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Start and end keyframe control creates seamless transitions",
+      "Smooth realistic camera sweeps and product reveals",
+      "Simple browser UI for quick creative tests"
+    ],
+    "best_for": [
+      "cinematic transitions",
+      "product reveal clips",
+      "video moodboards",
+      "short promos"
+    ],
+    "keywords": [
+      "video",
+      "video generation",
+      "luma",
+      "dream machine",
+      "keyframe",
+      "cinematic",
+      "transition",
+      "animation",
+      "product reveal",
+      "promo",
+      "b-roll"
+    ],
+    "limitations": [
+      "Free tier is queued and may include watermarks",
+      "Short clips only—combine scenes in a video editor"
+    ],
+    "prompt_template": "Luma Dream Machine shot description for: {task}. Constraints: {constraints}. Detail start frame, camera sweep, lighting shift, and realistic motion.",
+    "usage_steps": [
+      "Sign in at lumalabs.ai/dream-machine.",
+      "Supply a clean starting image (or start + end frames) for stronger control.",
+      "Download selected takes and sequence them with audio in an editor."
+    ],
+    "verification_note": "Official product page at lumalabs.ai/dream-machine."
+  },
+  {
+    "slug": "meshy",
+    "name": "Meshy",
+    "vendor": "Meshy",
+    "category": "AI 3D & Animation",
+    "subcategory": "Text/Image to 3D Models",
+    "secondary_categories": [
+      "AI Design & UI/UX"
+    ],
+    "tagline": "AI 3D generator turning text prompts or reference images into textured 3D assets.",
+    "description": "Browser-based 3D workspace helping indie game developers, designers, and educators create draft 3D props, characters, and textures exported as GLB/OBJ/FBX.",
+    "official_url": "https://www.meshy.ai",
+    "developer_url": "https://docs.meshy.ai",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free plan provides limited monthly generation credits and download restrictions; verify license terms on meshy.ai.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Fast text-to-3D and image-to-3D mesh creation in the browser",
+      "Automatic PBR texturing and standard exports (GLB, FBX, OBJ)",
+      "Includes basic auto-rigging features for simple characters"
+    ],
+    "best_for": [
+      "3D game props",
+      "rapid 3D prototyping",
+      "textured concept assets",
+      "product mockups"
+    ],
+    "keywords": [
+      "3d",
+      "3d model",
+      "meshy",
+      "text-to-3d",
+      "image-to-3d",
+      "animation",
+      "game asset",
+      "glb",
+      "fbx",
+      "obj",
+      "texture",
+      "rigging"
+    ],
+    "limitations": [
+      "Generated topology often needs cleanup in Blender for hero assets",
+      "Free monthly credits restrict high-poly downloads"
+    ],
+    "prompt_template": "3D asset brief for Meshy: {task}. Constraints: {constraints}. Describe object silhouette, style (low-poly / stylized / realistic), material finishes, and clean symmetry.",
+    "usage_steps": [
+      "Sign in at meshy.ai and choose Text to 3D or Image to 3D.",
+      "Review the untextured preview mesh before spending credits on texturing.",
+      "Export GLB/OBJ and refine topology or lighting in Blender or Spline."
+    ],
+    "verification_note": "Official web application at meshy.ai."
+  },
+  {
+    "slug": "tripo3d",
+    "name": "Tripo3D",
+    "vendor": "Tripo AI",
+    "category": "AI 3D & Animation",
+    "subcategory": "Fast 3D Asset Generation",
+    "secondary_categories": [],
+    "tagline": "Fast AI 3D studio for turning single images or text into ready-to-preview 3D models.",
+    "description": "Specializes in rapid generation of clean 3D meshes from images or prompts, useful for AR demos, interactive web embeds, and concept visualizations.",
+    "official_url": "https://www.tripo3d.ai",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Offers free starter credits with export limits; check current usage terms on tripo3d.ai.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Very quick turnaround from 2D concept image to 3D preview",
+      "Clean browser viewer for inspecting angles and materials",
+      "Supports standard 3D file exports for game engines and web"
+    ],
+    "best_for": [
+      "image-to-3D assets",
+      "AR/VR drafts",
+      "indie game prototyping",
+      "3D product mockups"
+    ],
+    "keywords": [
+      "3d",
+      "3d model",
+      "tripo",
+      "tripo3d",
+      "image-to-3d",
+      "text-to-3d",
+      "game",
+      "ar",
+      "vr",
+      "mesh",
+      "animation",
+      "modeling"
+    ],
+    "limitations": [
+      "Complex mechanical parts or fine faces require manual cleanup",
+      "Free credits cap downloads and HD textures"
+    ],
+    "prompt_template": "Tripo3D generation brief for: {task}. Constraints: {constraints}. Specify clean neutral pose, main materials, polygon style, and intended use (web, game, or print).",
+    "usage_steps": [
+      "Upload a clear front-facing concept image or write a short prompt at tripo3d.ai.",
+      "Inspect mesh geometry from all angles in the 3D viewer.",
+      "Export and polish inside Blender or Spline."
+    ],
+    "verification_note": "Official web application at tripo3d.ai."
+  },
+  {
+    "slug": "spline",
+    "name": "Spline",
+    "vendor": "Spline",
+    "category": "AI 3D & Animation",
+    "subcategory": "Interactive Web 3D Design",
+    "secondary_categories": [
+      "AI Design & UI/UX",
+      "AI Website & App Builders"
+    ],
+    "tagline": "Browser-based 3D design tool for interactive website scenes, animations, and embeds.",
+    "description": "Allows designers and frontend developers to build lightweight 3D scenes, hover interactions, and AI-assisted textures that embed cleanly into modern websites.",
+    "official_url": "https://spline.design",
+    "developer_url": "https://docs.spline.design",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free plan supports personal files and public web embeds (with Spline branding); watermark removal requires paid plans.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Friendly Figma-like 3D workspace right in the browser",
+      "Direct React/HTML embed codes for interactive hero visuals",
+      "Smooth state animations and camera events"
+    ],
+    "best_for": [
+      "interactive 3D websites",
+      "product hero animations",
+      "UI motion scenes"
+    ],
+    "keywords": [
+      "3d",
+      "animation",
+      "spline",
+      "interactive 3d",
+      "website",
+      "webgl",
+      "design",
+      "hero visual",
+      "react",
+      "motion",
+      "scene"
+    ],
+    "limitations": [
+      "Heavy 3D scenes can slow down low-end mobile devices if unoptimized",
+      "Removing branding and unlocking advanced AI features requires paid plans"
+    ],
+    "prompt_template": "Interactive 3D scene plan for Spline: {task}. Constraints: {constraints}. Define minimal geometry, 2–3 brand lights, hover/scroll motion, and mobile performance budget.",
+    "usage_steps": [
+      "Start from a lightweight template at spline.design.",
+      "Limit polygon count and heavy blur effects for smooth browser FPS.",
+      "Export as viewer embed or React component and test on mobile."
+    ],
+    "verification_note": "Official web application at spline.design."
+  },
+  {
+    "slug": "blender",
+    "name": "Blender",
+    "vendor": "Blender Foundation",
+    "category": "AI 3D & Animation",
+    "subcategory": "Open-Source 3D Creation Suite",
+    "secondary_categories": [
+      "AI Video Generation & Editing",
+      "Local AI & Privacy"
+    ],
+    "tagline": "Free, open-source 3D suite for modeling, animation, rendering, and video editing.",
+    "description": "Full professional desktop studio for refining AI-generated 3D assets, animating scenes, compositing VFX, and rendering unlimited watermark-free output locally.",
+    "official_url": "https://www.blender.org",
+    "developer_url": "https://docs.blender.org",
+    "has_web_interface": false,
+    "pricing_model": "Free & Open Source",
+    "has_free_tier": true,
+    "free_tier_note": "100% free and open-source (GPL) for personal and commercial work. Runs locally on your computer.",
+    "requires_signup": false,
+    "runs_locally": true,
+    "strengths": [
+      "Completely free with zero watermarks, quotas, or licensing fees",
+      "Industry-grade modeling, rigging, animation, rendering, and compositing",
+      "Ideal companion for cleaning up meshes from Meshy or Tripo3D"
+    ],
+    "best_for": [
+      "3D animation",
+      "cleaning AI 3D models",
+      "product rendering",
+      "local VFX"
+    ],
+    "keywords": [
+      "3d",
+      "animation",
+      "blender",
+      "render",
+      "modeling",
+      "rigging",
+      "vfx",
+      "free",
+      "open source",
+      "opensource",
+      "local",
+      "offline",
+      "product render",
+      "video"
+    ],
+    "limitations": [
+      "Desktop install required (no browser editor); steeper learning curve",
+      "Rendering speed depends heavily on local GPU/CPU hardware"
+    ],
+    "prompt_template": "Blender workflow plan for: {task}. Constraints: {constraints}. Outline scene setup, lighting rig, animation keyframes, and fast Eevee/Cycles render settings.",
+    "usage_steps": [
+      "Download Blender free from blender.org.",
+      "Import generated GLB/OBJ meshes or start from basic primitives.",
+      "Use Eevee for quick real-time previews before final rendering."
+    ],
+    "verification_note": "Official product site at blender.org (desktop software, no browser app)."
+  },
+  {
+    "slug": "gamma",
+    "name": "Gamma",
+    "vendor": "Gamma",
+    "category": "AI Presentations & Documents",
+    "subcategory": "AI Presentation & Deck Generator",
+    "secondary_categories": [
+      "AI Writing & Content",
+      "AI Design & UI/UX"
+    ],
+    "tagline": "Fast AI generator for polished slide decks, pitch decks, and interactive one-pagers.",
+    "description": "Transforms a short prompt, pasted notes, or PDF/outline into a structured, modern presentation with clean card layouts ready to customize and export.",
+    "official_url": "https://gamma.app",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free starter credits included with signup and 'Made with Gamma' badge on exports. Check current credit terms on gamma.app.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Converts rough outlines or PDFs into sleek decks in seconds",
+      "Modern flexible card layouts that avoid rigid PowerPoint clutter",
+      "Exports to PDF and PowerPoint (PPTX)"
+    ],
+    "best_for": [
+      "business pitch decks",
+      "academic presentations",
+      "PDF to PPT",
+      "one-pagers",
+      "project proposals"
+    ],
+    "keywords": [
+      "presentation",
+      "presentations",
+      "ppt",
+      "powerpoint",
+      "slide",
+      "slides",
+      "deck",
+      "pitch deck",
+      "academic",
+      "pdf to ppt",
+      "document",
+      "gamma",
+      "proposal",
+      "one-pager",
+      "keynote"
+    ],
+    "limitations": [
+      "Free credits are limited (one-time/starter pool unless referred or upgraded)",
+      "Complex PPTX animations may flatten slightly during export"
+    ],
+    "prompt_template": "Create a focused 8-slide presentation outline for: {task}. Constraints: {constraints}. Include title, core problem, key insights, visuals/chart cues, and closing takeaway—keeping every slide under 35 words.",
+    "usage_steps": [
+      "Prepare clean bullet notes first so you spend fewer free AI credits.",
+      "Choose 'Generate' or 'Paste in text' at gamma.app.",
+      "Verify all stats, trim wordy slides, and export as PDF or PPTX."
+    ],
+    "verification_note": "Official web application at gamma.app."
+  },
+  {
+    "slug": "canva",
+    "name": "Canva",
+    "vendor": "Canva",
+    "category": "AI Presentations & Documents",
+    "subcategory": "Templates, Presentations & Visual Design",
+    "secondary_categories": [
+      "AI Design & UI/UX",
+      "AI Marketing & Business",
+      "AI Image Generation & Editing"
+    ],
+    "tagline": "Accessible visual studio for presentations, posters, resumes, social posts, and docs.",
+    "description": "Drag-and-drop design platform loaded with free templates, Magic Design AI helpers, brand kits, and effortless PNG/PDF/PPTX exports for students and small businesses.",
+    "official_url": "https://www.canva.com",
+    "developer_url": "https://www.canva.dev",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Generous free editor and templates; AI Magic tools and crown-badged Pro elements require Canva Pro.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Very low learning curve with thousands of free presentation and social templates",
+      "Works smoothly for decks, posters, flyers, thumbnails, and pitch graphics",
+      "Easy team sharing and PPTX/PDF/MP4 export"
+    ],
+    "best_for": [
+      "presentation design",
+      "academic slides",
+      "social graphics",
+      "marketing posters",
+      "resumes"
+    ],
+    "keywords": [
+      "presentation",
+      "presentations",
+      "ppt",
+      "slides",
+      "deck",
+      "canva",
+      "design",
+      "poster",
+      "flyer",
+      "banner",
+      "thumbnail",
+      "social",
+      "instagram",
+      "linkedin",
+      "infographic",
+      "resume",
+      "marketing",
+      "academic",
+      "logo"
+    ],
+    "limitations": [
+      "Crown-marked Pro stock photos and elements block free downloads",
+      "Heavy AI generation features have tight free usage caps"
+    ],
+    "prompt_template": "Design brief for Canva: {task}. Constraints: {constraints}. Define a clean 2-color palette, bold title hierarchy, concise slide or poster copy, and generous whitespace.",
+    "usage_steps": [
+      "Filter specifically for Free templates at canva.com.",
+      "Draft short headlines and key bullets before tweaking layout or icons.",
+      "Check color contrast and readability before exporting PDF/PPTX/PNG."
+    ],
+    "verification_note": "Official web application at canva.com."
+  },
+  {
+    "slug": "beautiful-ai",
+    "name": "Beautiful.ai",
+    "vendor": "Beautiful.ai",
+    "category": "AI Presentations & Documents",
+    "subcategory": "Automated Slide Layout Design",
+    "secondary_categories": [
+      "AI Marketing & Business"
+    ],
+    "tagline": "Smart presentation builder that automatically aligns and formats slides as you edit.",
+    "description": "Applies professional designer rules automatically to charts, timelines, comparison tables, and pitch slides so business decks always look cohesive and board-ready.",
+    "official_url": "https://www.beautiful.ai",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Paid",
+    "has_free_tier": false,
+    "free_tier_note": "Paid subscription after a short free trial (verify current trial/cancel policy on beautiful.ai before signing up).",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Auto-adjusting smart slide templates prevent messy alignment",
+      "Clean built-in business charts, funnels, and timeline slides",
+      "Fast team brand styling for consistent pitch decks"
+    ],
+    "best_for": [
+      "business pitch decks",
+      "executive updates",
+      "board presentations",
+      "sales decks"
+    ],
+    "keywords": [
+      "presentation",
+      "presentations",
+      "ppt",
+      "slides",
+      "deck",
+      "pitch deck",
+      "business",
+      "beautiful.ai",
+      "corporate",
+      "sales deck",
+      "powerpoint"
+    ],
+    "limitations": [
+      "No permanent free tier—paid subscription required after trial",
+      "Smart templates are less freeform than Figma or Canva"
+    ],
+    "prompt_template": "Executive pitch deck structure for Beautiful.ai: {task}. Constraints: {constraints}. Recommend smart slide types (chart, timeline, comparison, KPI callout) and short copy per slide.",
+    "usage_steps": [
+      "Review trial and pricing terms at beautiful.ai first.",
+      "Pick smart slide templates matching each message (KPI, timeline, comparison).",
+      "Export PPTX or PDF once finalized."
+    ],
+    "verification_note": "Official web application at beautiful.ai (paid product)."
+  },
+  {
+    "slug": "napkin-ai",
+    "name": "Napkin AI",
+    "vendor": "Napkin AI",
+    "category": "AI Presentations & Documents",
+    "subcategory": "Text-to-Visual Diagrams & Infographics",
+    "secondary_categories": [
+      "AI Design & UI/UX",
+      "AI Data Analysis & Visualization"
+    ],
+    "tagline": "Turns plain text paragraphs into clean, editable visual diagrams, charts, and slide graphics.",
+    "description": "Paste a section of a report, essay, or script and Napkin AI automatically generates visual explainers, flow diagrams, and infographics ready to drop into PPT or docs.",
+    "official_url": "https://www.napkin.ai",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free starter plan offers limited weekly AI visual credits and standard branding options.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Transforms dense bullet lists into presentation-ready visuals in one click",
+      "Editable text, icons, and color palettes inside every generated diagram",
+      "Exports clean SVG, PNG, and PDF graphics"
+    ],
+    "best_for": [
+      "slide visuals",
+      "infographics",
+      "document diagrams",
+      "academic explanations"
+    ],
+    "keywords": [
+      "presentation",
+      "diagram",
+      "infographic",
+      "visual",
+      "napkin",
+      "ppt",
+      "slides",
+      "document",
+      "report",
+      "chart",
+      "flowchart",
+      "academic"
+    ],
+    "limitations": [
+      "Best for conceptual visuals rather than statistical data charts from CSVs",
+      "Free tier carries weekly generation limits"
+    ],
+    "prompt_template": "Concise structured text to feed into Napkin AI: {task}. Constraints: {constraints}. Write 3–5 clear points or sequential steps with short labels so generated diagrams stay readable.",
+    "usage_steps": [
+      "Paste a clean paragraph or bullet list at napkin.ai.",
+      "Click the spark icon beside a section to pick your favorite visual layout.",
+      "Customize colors and export PNG/SVG directly into Canva, Gamma, or PowerPoint."
+    ],
+    "verification_note": "Official web application at napkin.ai."
+  },
+  {
+    "slug": "grammarly",
+    "name": "Grammarly",
+    "vendor": "Grammarly",
+    "category": "AI Writing & Content",
+    "subcategory": "Editing, Grammar & Clarity",
+    "secondary_categories": [
+      "AI Education & Learning"
+    ],
+    "tagline": "Real-time AI writing assistant for grammar, clarity, conciseness, and tone adjustment.",
+    "description": "Works across browsers, email, and document editors to catch errors, sharpen phrasing, adapt tone, and speed up professional correspondence.",
+    "official_url": "https://www.grammarly.com",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free tier covers core grammar, spelling, punctuation, and limited generative AI prompts.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Seamless inline editing inside Gmail, Docs, and web forms",
+      "Strong clarity and conciseness suggestions for busy writers",
+      "Helpful tone detection before sending important emails"
+    ],
+    "best_for": [
+      "emails",
+      "proofreading",
+      "academic essays",
+      "business writing",
+      "tone checks"
+    ],
+    "keywords": [
+      "write",
+      "writing",
+      "grammar",
+      "proofread",
+      "edit",
+      "email",
+      "essay",
+      "grammarly",
+      "clarity",
+      "tone",
+      "spell check",
+      "content",
+      "blog"
+    ],
+    "limitations": [
+      "Full-sentence rewrites, plagiarism check, and style guides require paid plans",
+      "Always verify technical terms so edits don't alter intended meaning"
+    ],
+    "prompt_template": "Editing goals for Grammarly: {task}. Constraints: {constraints}. Target tone, audience, and clarity priorities to apply during revision.",
+    "usage_steps": [
+      "Open the web editor or browser extension at grammarly.com.",
+      "Set audience, formality, and tone goals for the piece.",
+      "Accept suggestions selectively—preserve your authentic voice."
+    ],
+    "verification_note": "Official web application at grammarly.com."
+  },
+  {
+    "slug": "quillbot",
+    "name": "QuillBot",
+    "vendor": "QuillBot (Learneo)",
+    "category": "AI Writing & Content",
+    "subcategory": "Paraphrasing & Academic Writing",
+    "secondary_categories": [
+      "AI Education & Learning"
+    ],
+    "tagline": "Paraphrasing, summarizing, and citation helper tailored for students and researchers.",
+    "description": "Browser-based writing suite offering rewording modes, grammar checks, concise summarizer, and quick citation generator for essays and reports.",
+    "official_url": "https://quillbot.com",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free tier allows paraphrasing short passages (word limit per input) with Standard/Fluency modes.",
+    "requires_signup": false,
+    "runs_locally": false,
+    "strengths": [
+      "Fast rephrasing and clarity tightening for student drafts",
+      "Built-in free citation generator (APA, MLA, Chicago)",
+      "Simple side-by-side comparison of original vs. revised text"
+    ],
+    "best_for": [
+      "paraphrasing",
+      "academic editing",
+      "summarizing short text",
+      "citations"
+    ],
+    "keywords": [
+      "write",
+      "writing",
+      "paraphrase",
+      "rewrite",
+      "quillbot",
+      "essay",
+      "academic",
+      "student",
+      "citation",
+      "summarize",
+      "grammar"
+    ],
+    "limitations": [
+      "Free tier limits words per paraphrase and locks advanced tone modes",
+      "Always rewrite in your own understanding and cite sources properly"
+    ],
+    "prompt_template": "Revision checklist for QuillBot: {task}. Constraints: {constraints}. Clarify which passages need tighter phrasing and double-check all citations.",
+    "usage_steps": [
+      "Paste a short paragraph at quillbot.com.",
+      "Choose Standard or Fluency mode and review synonym swaps carefully.",
+      "Verify factual accuracy and academic integrity before submitting."
+    ],
+    "verification_note": "Official web application at quillbot.com."
+  },
+  {
+    "slug": "jasper",
+    "name": "Jasper",
+    "vendor": "Jasper AI",
+    "category": "AI Writing & Content",
+    "subcategory": "Brand & Marketing Copywriting",
+    "secondary_categories": [
+      "AI Marketing & Business"
+    ],
+    "tagline": "Marketing-focused AI content platform with brand voice controls and campaign workflows.",
+    "description": "Built for marketing teams creating consistent ad copy, product descriptions, landing page messaging, email sequences, and multi-channel brand campaigns.",
+    "official_url": "https://www.jasper.ai",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Paid",
+    "has_free_tier": false,
+    "free_tier_note": "Paid subscription required (usually includes a short trial). Check current pricing on jasper.ai.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Dedicated Brand Voice and campaign consistency features",
+      "Structured templates for ads, landing pages, SEO briefs, and emails",
+      "Team collaboration and marketing workflow focus"
+    ],
+    "best_for": [
+      "marketing campaigns",
+      "brand copywriting",
+      "ad copy",
+      "content teams"
+    ],
+    "keywords": [
+      "writing",
+      "content",
+      "marketing",
+      "jasper",
+      "copywriting",
+      "ad copy",
+      "campaign",
+      "seo",
+      "blog",
+      "brand voice",
+      "business",
+      "email campaign"
+    ],
+    "limitations": [
+      "No permanent free tier—overkill for occasional solo writers",
+      "General assistants (ChatGPT/Claude) cover similar needs at ₹0"
+    ],
+    "prompt_template": "Campaign copy brief for Jasper: {task}. Constraints: {constraints}. Define target customer, brand voice, core value proposition, proof points, and CTA.",
+    "usage_steps": [
+      "Check trial/plan details at jasper.ai.",
+      "Upload brand voice guidelines before generating campaign copy.",
+      "Edit outputs with concrete customer proof and metrics."
+    ],
+    "verification_note": "Official web application at jasper.ai (paid product)."
+  },
+  {
+    "slug": "copy-ai",
+    "name": "Copy.ai",
+    "vendor": "Copy.ai",
+    "category": "AI Writing & Content",
+    "subcategory": "Marketing Copy & GTM Workflows",
+    "secondary_categories": [
+      "AI Marketing & Business",
+      "AI Automation & Productivity"
+    ],
+    "tagline": "AI copywriting and go-to-market workflow platform for blogs, outreach, and social posts.",
+    "description": "Helps small businesses and marketing teams draft social hooks, cold emails, landing page headlines, and repeatable content workflows rapidly.",
+    "official_url": "https://www.copy.ai",
+    "developer_url": "",
+    "has_web_interface": true,
+    "pricing_model": "Freemium",
+    "has_free_tier": true,
+    "free_tier_note": "Free starter plan offers limited chat words/credits for individuals; automated GTM workflows require paid plans.",
+    "requires_signup": true,
+    "runs_locally": false,
+    "strengths": [
+      "Fast brainstorming of ad hooks, product blurbs, and social captions",
+      "Built-in marketing frameworks (AIDA, PAS, value props)",
+      "Expandable into team content and sales workflows"
+    ],
+    "best_for": [
+      "social captions",
+      "ad copy",
+      "email outreach",
+      "product descriptions",
+      "SEO blog drafts"
+    ],
+    "keywords": [
+      "write",
+      "writing",
+      "copywriting",
+      "copy.ai",
+      "marketing",
+      "small business",
+      "ad",
+      "promo",
+      "social",
+      "caption",
+      "blog",
+      "seo",
+      "email",
+      "content"
+    ],
+    "limitations": [
+      "Free tier word cap fills up quickly on long blog posts",
+      "Needs human editing to avoid generic marketing clichés"
+    ],
+    "prompt_template": "Copy.ai marketing brief for: {task}. Constraints: {constraints}. Generate 3 distinct hooks, concise body copy, and one clear call-to-action tailored to the target audience.",
+    "usage_steps": [
+      "Sign up at copy.ai and supply concrete product details and customer pain points.",
+      "Generate multiple angles and merge the strongest lines.",
+      "Remove fluff and verify claims before publishing ads."
+    ],
+    "verification_note": "Official web application at copy.ai."
+  }
+]
